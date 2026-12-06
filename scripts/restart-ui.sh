@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
 set -u
 
-pkill -x waybar 2>/dev/null || true
 pkill -x swaybg 2>/dev/null || true
 
-"$HOME/.config/swirldesk/scripts/ui-start.sh"
+"$HOME/.config/swirldesk/scripts/ui-start.sh" restart || exit $?
 
 # Do not use dunstctl as the only readiness probe: on some Debian/Wayland
 # sessions Dunst serves org.freedesktop.Notifications while its private control

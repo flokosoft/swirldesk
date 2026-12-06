@@ -1,13 +1,13 @@
-# SwirlDesk 1.0.0 — Master
+# SwirlDesk 1.1.2 — monitor resilience
 
-Debian 13 · Hyprland · optional KDE Plasma 6. Themes: Debian, Graphite, FIELD and MATRIX. The full MATRIX chain through 0.9.1 and FIELD Plasma 0.9.3.7 is already integrated. No historical enable scripts are needed. Font files are deliberately not shipped. Final consolidated release based on RC2. The user confirmed the RC2 dry-run and live upgrade on the ThinkPad; real fresh Debian/APT and bundled Plasma activation are still unverified. No theme or installer behavior changes since RC2.
+Debian 13 · Hyprland · optional KDE Plasma 6. Themes: Debian, Graphite, FIELD and MATRIX. The full MATRIX chain through 0.9.1 and FIELD Plasma 0.9.3.7 is already integrated. No historical enable scripts are needed. Font files are deliberately not shipped. Final consolidated release based on RC2. The user confirmed the RC2 dry-run and live upgrade on the ThinkPad; real fresh Debian/APT and bundled Plasma activation are still unverified. Version 1.1.1 adds the FIELD workspace and shared Waybar hotplug fix to 1.1.0, which integrates native monitor ownership and the locally validated dock manager; the user reported successful local upgrades and monitor operation; comprehensive all-theme and fresh-install validation remains open. 1.1.2 adds monitor watcher recovery, persistent diagnostics and bounded Waybar startup retries. The user confirmed 1.1.2 works on the ThinkPad and approved preparing publication. A transient slow MATRIX login was not reproducible after reboot. See docs/MONITORS.md.
 
 ## Fresh installation
 
 Extract the archive into a separate directory (e.g. Downloads) or clone the clean source repository. Run as the normal desktop user, **not** with sudo:
 
 ```bash
-cd swirldesk-1.0.0
+cd swirldesk-1.1.2
 ./install.sh --fresh
 ```
 
@@ -22,7 +22,7 @@ Extract into a **separate directory**, never directly over the running repositor
 ./install.sh --upgrade --no-packages
 ```
 
-Remove `--no-packages` only if you explicitly want to check/install/upgrade packages. Dry run is read-only. Unknown changed project files cause a preflight conflict; reconcile them manually, never force overwrite. Existing Hyprland keybindings, monitor profiles, idle settings, shell config, current theme, saved preferences, backups, Git metadata and existing home configuration links are retained. The installer updates known released versions, adds missing files, does not delete obsolete files, and writes a timestamped backup of changed source files plus a changed-file journal to `~/.local/state/swirldesk/master-backups/`. A source-copy error triggers rollback of that copy phase. Apt, later link setup and other user-directory changes are not a single transaction. Use a fresh shell and reselect the active theme after upgrade. For a live Plasma session keep its installed working QML until you explicitly reapply the relevant theme. No automatic apply or restart.
+Remove `--no-packages` only if you explicitly want to check/install/upgrade packages. Dry run is read-only. Unknown changed project files cause a preflight conflict; reconcile them manually, never force overwrite. Existing local settings are retained except the four explicitly migrated monitor-related Hyprland files: exact known versions are migrated; unknown edits stop the upgrade. Local dock JSON/conf, idle settings, shell config, current theme, saved preferences, backups and Git metadata are retained. The installer updates known released versions, adds missing files, retires known obsolete monitor files with backup (modified copies remain inactive), and writes a timestamped backup of changed source files plus a changed-file journal to `~/.local/state/swirldesk/master-backups/`. A source-copy error triggers rollback of that copy phase. Apt, later link setup and other user-directory changes are not a single transaction. Use a fresh shell and reselect the active theme after upgrade. For a live Plasma session keep its installed working QML until you explicitly reapply the relevant theme. No automatic apply or restart.
 
 ## Plasma activation (optional)
 
@@ -56,6 +56,6 @@ This read-only inventory checks the installed manifest, protected local configur
 
 ## GitHub and portability
 
-Use the source ZIP or extract this source tree into a **separate** checkout for review and commit. No `.git`, fonts, personal runtime state, generated backups, actual VM credentials or private keys are packaged. Old rollback scripts/templates remain as development history, not master upgrade commands; do not run old enable/disable scripts on the integrated master. Monitor profiles for a fresh machine are generic; existing ones are protected. The KVM addon and FIELD greetd setup remain explicit opt-in operations, not part of master installation. The VM, RDP secret, VPN connection, display manager, and user-specific system settings are external to this release. Review wallpaper asset rights before publishing publicly; no new license is asserted for the original archive. See `docs/HANDOFF.md` and `docs/PROJECT_STATE.md`.
+Use the source ZIP or extract this source tree into a **separate** checkout for review and commit. No `.git`, fonts, personal runtime state, generated backups, actual VM credentials or private keys are packaged. Old rollback scripts/templates remain as development history, not master upgrade commands; do not run old enable/disable scripts on the integrated master. Fresh monitor fallback is generic; optional dock profiles stay local. The user confirmed 1.1.2 works on the ThinkPad and approved preparing publication. A transient slow MATRIX login was not reproducible after reboot. See docs/MONITORS.md. The KVM addon and FIELD greetd setup remain explicit opt-in operations, not part of master installation. The VM, RDP secret, VPN connection, display manager, and user-specific system settings are external to this release. Review wallpaper asset rights before publishing publicly; no new license is asserted for the original archive. See `docs/HANDOFF.md` and `docs/PROJECT_STATE.md`.
 
 For a later development session, provide the clean source ZIP or a GitHub checkout and start with `docs/HANDOFF.md`. Detailed code map, regression/release workflow and backup guidance: `docs/DEVELOPMENT.md`, `docs/INSTALLATION.md`.

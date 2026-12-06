@@ -433,7 +433,7 @@ class FieldControl(Gtk.Window):
     def toggle_wg(self, *_): spawn(str(SCRIPTS / "wireguard-toggle.sh")); self.schedule_refresh(700)
     def open_bt(self, *_): spawn("command -v blueman-manager >/dev/null && blueman-manager || notify-send 'FIELD // BT' 'blueman-manager not installed'")
     def audio_cmd(self, cmd): spawn(cmd); self.schedule_refresh(250)
-    def open_display(self, *_): spawn("command -v swirl-monitors >/dev/null && swirl-monitors || nwg-displays -m ~/.config/hypr/monitors-nwg.conf")
+    def open_display(self, *_): spawn("~/.config/swirldesk/bin/swirl-monitors")
     def open_status(self, *_): spawn(str(SCRIPTS / "field-status-toggle.sh"))
     def open_wallpaper(self, *_): spawn(str(SCRIPTS / "wallpaper-select.sh"))
 

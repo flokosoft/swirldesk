@@ -1,3 +1,11 @@
+# 1.1.2 monitor resilience
+
+`master/test_monitors.py` tests the real WatchState logic with simulated compositor responses, including recoverable errors, partial topology, reconnect limit and bounded UI retries. `master/test_waybar.py` tests bounded child startup retries. `master/test_resilience_upgrade.py /path/to/1.1.1` tests upgrade using disposable HOME.
+
+# 1.1.1 Waybar hotfix development
+
+`master/test_waybar.py` mocks process control and IPC; `master/test_waybar_upgrade.py /path/to/1.1.0` runs as unprivileged user in a disposable HOME. The shared `scripts/waybar-restart.py` uses Linux pidfds, Python 3 and per-display runtime lock/log. Historical overlay scripts remain historical.
+
 # Developer map and release workflow
 
 ## Entry points
@@ -6,7 +14,7 @@
 |---|---|
 | install.sh, master/install.py, master/manifest.json | source integrity, preflight, preserved configuration, known historical signatures, backup and links |
 | bin/swirldesk-doctor, master/doctor.py | read-only release/installed inventory; --source for pristine checkout |
-| hypr/hyprland.conf, hypr/conf/*, hypr/monitors/* | shared compositor includes, input, keybinds, rules, startup, machine profiles |
+| hypr/hyprland.conf, hypr/conf/*, scripts/monitor-manager.py | shared compositor includes, input, keybinds, rules, startup, native monitor manager (local profiles outside Git) |
 | scripts/theme-switcher.sh | active theme symlink, GTK/Kitty/Fuzzel/Waybar links, wallpaper & theme transition |
 | scripts/control-center.sh, scripts/power-menu.sh, bin/swirlfetch | shared dispatch to theme-specific functionality |
 | scripts/wallpaper-restore.sh, scripts/ui-start.sh | session startup/visual restoration |
@@ -39,3 +47,5 @@ Legacy non-theme directories under themes/ are retained; only the four named the
 From clean tree (not live config), set `PYTHONDONTWRITEBYTECODE=1`. Run `python3 matrix-support/rain/tests/test_rain.py`, `python3 matrix-support/crt/tests/test_crt.py`, `python3 matrix-support/digital-session/tests/test_session.py`, `python3 matrix-support/settings/tests/test_settings.py` separately. `python3 master/test_rc2.py` runs disposable HOME and must be unprivileged. Historical tests for older overlay managers may target their specific files and not current consolidated state. Never run real power commands during automated tests. Run shell syntax checks and Python AST parse; validate JSON/GLSL when affected. Master doctor is inventory only; separately run `bash ~/.config/swirldesk/matrix-support/master-doctor.sh` in Hyprland and Plasma component doctors in Plasma. Older textual doctors may return zero despite warnings; inspect output.
 
 For next release (e.g. 1.1.0): work in a separate clean Git checkout, review changes and preserve public/private boundaries. Update VERSION, README, HANDOFF, PROJECT_STATE, DECISIONS, CHANGELOG, VALIDATION and RELEASE_NOTES; use `python3 master/update_manifest.py` after edits (only adds new explicitly approved files via `--add PATH`; never run on installed tree). It retains previous and new signatures for upgrades. Review changes; source doctor; run isolated fresh + upgrade + conflict + regression tests and document results. Build tar.gz and ZIP with Unix symlinks/modes preserved; verify parity and SHA256. Use Git tag and release notes after user validation, not an automatic push. For v1.0.0 no modification of RC2 installer or visual files was necessary. No font files or private data in packages.
+
+Monitor regression: `python3 master/test_monitors.py` (mocked IPC, no power actions); `python3 master/test_monitor_upgrade.py` (non-root disposable HOME; tests known/unknown protected config and retired files). See MONITORS.md.

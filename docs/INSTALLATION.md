@@ -1,3 +1,11 @@
+# 1.1.2 TEST upgrade
+
+Stop a manually started 0.3 watcher with Ctrl+C before logging out. Extract separately, source doctor, dry-run, upgrade if conflict-free, then log out and back in. Check `pgrep -af '[m]onitor-manager.py watch'` and `tail -n 80 ~/.local/state/swirldesk/monitor-manager.log`. Do not start a second watcher. Test repeated dock/undock in DEBIAN and FIELD first.
+
+# 1.1.1 TEST upgrade
+
+Extract separately, source doctor, `./install.sh --upgrade --no-packages --dry-run`, then actual upgrade after reviewing conflicts. Restart session to load new monitor watcher. A semantically identical manual FIELD JSON fix is accepted; unrelated edits are not overwritten. Test at least two dock/undock cycles in all themes.
+
 # Installation, upgrade and recovery
 
 Use README.md as the command reference. Run the central installer as the desktop user (not sudo); it uses sudo only for optional apt actions. Extract the archive in Downloads or another separate directory. Do not copy release files directly over ~/.config/swirldesk. For the source ZIP use Linux `unzip` (preserves Unix symlinks and permissions); avoid tools that dereference symlinks. `./bin/swirldesk-doctor --source` detects changed contents/types.
@@ -24,3 +32,7 @@ Run second command only if dry run succeeded. KEEP means protected local files; 
 - External settings: VM/libvirt storage and definitions, RDP and VPN credentials, network connections, installed apps, SSH keys, fonts, user files. Maintain separate secure backups, never include them in public release source.
 
 Master source backup is `~/.local/state/swirldesk/master-backups/<timestamp>/` with `changed.json` and previous source files under `files/`; existing home files replaced during fresh link setup may be under `home/`. Source-copy failures roll back that phase. APT, links and wallpaper setup are not a single transaction. For recovery inspect journal, restore old changed files (preserving symlinks), remove newly added files only if unchanged and after review, restore matching manifest/version, and restore personal state if needed. No automated full system rollback is implied. Keep previous release archive and checksums.
+
+## 1.1.0 monitor migration
+
+Read MONITORS.md. Back up local files, log out of Hyprland for the apply step, and run dry-run first. Unknown edits to the four monitor-related includes or separate home config files stop the upgrade before writes. Known retired files are backed up and deleted; modified retired profiles remain inactive. Do not launch nwg-displays after migration. Local dock JSON/conf are retained. Fresh install creates only the empty native rules file; no automatic machine-specific profile.

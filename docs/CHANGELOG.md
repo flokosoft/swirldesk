@@ -1,3 +1,28 @@
+# 1.1.2 — publication preparation (2026-12-06)
+
+- Promote 1.1.2 TEST unchanged in runtime behavior following user confirmation. Refresh documentation and manifest only.
+- Record transient, non-reproducible slow MATRIX login; no speculative startup changes.
+- Greetd theme support planned separately.
+
+# 1.1.2 TEST — 2026-12-06
+
+- Monitor watcher 0.4: recover from transient monitor/IPC errors with delay; reconnect to the same compositor instance for up to 30 seconds; retain dock allocation in memory.
+- Rotating diagnostic log under ~/.local/state/swirldesk/monitor-manager.log.
+- Independent bounded wallpaper and Waybar retries; startup ensures a Waybar process, genuine hotplug restarts once then ensures on retry; normal reload does not restart.
+- Waybar start waits two seconds for child survival and retries failed starts up to three times per helper call. No forced kill, no graphical readiness guarantee.
+
+# 1.1.1 TEST — 2026-12-06
+
+- Remove FIELD per-monitor persistent workspace buttons, matching other Hyprland themes.
+- Central serialized Waybar stop/wait/start, session scoped, no SIGUSR2 or forced kill; only restart after actual managed topology change, not ordinary configuration reload. Startup ensures one process; explicit UI/theme actions restart.
+- Installer accepts a manually applied semantically identical FIELD fix (including whitespace differences); other local edits still conflict.
+
+# 1.1.0 TEST — 2026-12-06
+
+- Integrated native dock/mobile monitor manager, removal of competing xfsettingsd startup and lid-based layouts, existing visual restore, reserved workspace rules.
+- Installer migrates known affected includes and retires known obsolete files with backup; unknown edits stop or remain inactive (retired only). Hardware profile stays outside source. Display entry no longer launches nwg-displays.
+- Source manifest reconciled with uploaded Git baseline (including canonical FIELD symlinks). No theme assets changed. Composer path in default zsh config generalized; installed local shell/package list preserved.
+
 # Changelog
 
 ## 1.0.0 — 2026-11-28

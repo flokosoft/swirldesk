@@ -1,4 +1,20 @@
-# SwirlDesk 1.0.0 — authoritative handoff
+# SwirlDesk 1.1.2 — publication handoff
+
+2026-12-06: user confirmed 1.1.2 works, reported a transient slow MATRIX login that did not recur even after reboot, and requested GitHub publication. Promote tested code unchanged; no startup performance fix. Full graphical test matrix, fresh Debian/APT and optional Plasma validation not independently completed. Publication patch targets the original handoff commit d8f9c92e8a70fe61d76f7a968e0cefefa3a327e1; remote HEAD must be verified before applying. Next feature: optional theme-aware greetd/tuigreet, separate from 1.1.2; preserve authentication and recovery TTY. No system greeter changes in this release.
+
+# SwirlDesk 1.1.2 TEST — current handoff
+
+2026-12-06: user confirmed 1.1.1 upgrade after manual FIELD config reconciliation. DEBIAN Waybar disappeared once after undock/reconnect, later not reproducible. The monitor manager was absent despite the correct exec-once. Manually started 0.3 processed three dock/undock cycles in DEBIAN/FIELD without recorded failure; actual initial exit cause unknown. This release adds recoverable layout/IPC errors, bounded reconnect and UI retry, rolling diagnostic log. Live 1.1.2 verification required. No GitHub push.
+
+# SwirlDesk 1.1.1 TEST — current handoff
+
+2026-12-06: 1.1.0 dry-run accepted; user reported FIELD shows 18 workspace buttons after docking and duplicate Waybars after SIGUSR2. Manual removal of persistent-workspaces and full stop/start fixed the reported symptoms. 1.1.1 incorporates these fixes; real 1.1.1 upgrade, repeated dock/undock in all themes and graphical checks still pending. Use this archive, not historical overlays. No GitHub push.
+
+# SwirlDesk 1.1.0 TEST — authoritative handoff
+
+2026-12-06: use this source, MONITORS.md, PROJECT_STATE.md, VALIDATION.md, RELEASE_NOTES.md and INSTALLATION.md. Local v0.2 integration works per user. Final master upgrade and fresh install require live verification; do not claim final release. Base Git commit d8f9c92e8a70fe61d76f7a968e0cefefa3a327e1. Preserve private local JSON/conf. Next: backup, dry-run, apply while logged out, source/installed doctor, dock/undock, visual/workspace/GTK/lock/suspend tests, review Git diff and only then commit/push. See MONITORS.md for retired files and migration constraints.
+
+## Historical 1.0.0 handoff
 
 Stand: 2026-11-28. This is the entry point for a new chat or developer with no prior conversation. The clean source tree in this package is authoritative. The installed ThinkPad may contain additional local changes deliberately excluded from the release. Do not reconstruct from snippets or replay historical overlay packages.
 

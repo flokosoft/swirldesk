@@ -201,7 +201,7 @@ case $- in
         fi
         ;;
 esac
-export PATH="/home/floo/.config/composer/vendor/bin:$PATH"
+export PATH="$HOME/.config/composer/vendor/bin:$PATH"
 
 # Node Version Manager
 export NVM_DIR="$HOME/.nvm"

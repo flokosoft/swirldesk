@@ -19,5 +19,4 @@ ROOT="$HOME/.config/swirldesk"
 # Bring up the visible desktop immediately.
 "$ROOT/scripts/wallpaper-restore.sh" >/dev/null 2>&1 &
 
-pkill -x waybar 2>/dev/null || true
-waybar &
+python3 "$ROOT/scripts/waybar-restart.py" "${1:-ensure}"

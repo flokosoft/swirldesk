@@ -7,6 +7,10 @@ ROOT=Path(__file__).resolve().parents[1]
 HOME=Path.home(); TARGET=HOME/'.config/swirldesk'
 MANIFEST=ROOT/'master/manifest.json'
 PRESERVE=('hypr/monitors/','hypr/conf/','hypr/hyprland.conf','hypr/hypridle.conf','hypr/hyprlock.conf','zsh/.zshrc')
+# Only these protected files need an exact-version migration. Unknown edits stop
+# the upgrade rather than silently retaining obsolete monitor ownership.
+MONITOR_MIGRATION={'hypr/hyprland.conf','hypr/conf/monitors.conf','hypr/conf/autostart.conf','hypr/conf/keybinds.conf'}
+RETIRED_MONITORS={'hypr/monitors/open.conf','hypr/monitors/docked.conf','scripts/monitor-hotplug-watch.sh'}
 def signature(p):
     if p.is_symlink(): return 'link:'+os.readlink(p)
     if p.is_file(): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -37,7 +41,7 @@ FIELD_ALIASES.update({FIELD_ALIAS_ROOTS[1]+'apps/'+name+'.svg':
                       for name in ('start-here','start-here-kde')})
 
 def equivalent_field_alias(rel, src, dst):
-    if rel not in FIELD_ALIASES or not dst.is_symlink() or src.is_symlink():
+    if rel not in FIELD_ALIASES or not dst.is_symlink():
         return False
     canonical=TARGET/FIELD_ALIASES[rel]
     try:
@@ -45,9 +49,26 @@ def equivalent_field_alias(rel, src, dst):
         # Only the expected, internal canonical file; never follow arbitrary links.
         if raw.is_absolute() or '..' in raw.parts or not within(canonical,TARGET): return False
         if dst.resolve(strict=True)!=canonical or canonical.is_symlink() or not canonical.is_file(): return False
-        return signature(canonical)==signature(src)
+        return signature(canonical)==signature(src.resolve(strict=True))
     except (OSError,RuntimeError,ValueError):
         return False
+
+def equivalent_field_workspace_fix(rel, src, dst):
+    # Accept only the already applied, semantically identical FIELD hotfix.
+    # Other local changes (including different workspace preferences) conflict.
+    if rel != 'themes/swirldesk-field/waybar/config' or dst.is_symlink() or not dst.is_file():
+        return False
+    def unique(pairs):
+        out = {}
+        for k, v in pairs:
+            if k in out: raise ValueError('duplicate JSON key')
+            out[k] = v
+        return out
+    try:
+        return json.dumps(json.loads(src.read_text(), object_pairs_hook=unique), sort_keys=True) == json.dumps(json.loads(dst.read_text(), object_pairs_hook=unique), sort_keys=True)
+    except (OSError, ValueError):
+        return False
+
 
 def run(*args): subprocess.run(args,check=True)
 def deps(plasma, enable_backports):
@@ -74,7 +95,7 @@ def deps(plasma, enable_backports):
         run('sudo','apt-get','install','-y','-t',suite,'hyprland','hyprlock','hypridle')
     run('sudo','apt-get','install','-y',*core)
     opt=[s.strip() for s in (ROOT/'packages/debian.txt').read_text().splitlines() if s.strip() and not s.lstrip().startswith('#')]
-    excluded={'greetd','tuigreet','unrar'}
+    excluded={'greetd','tuigreet','unrar','nwg-displays','xfsettingsd'}
     failed=[]
     for p in dict.fromkeys(opt+['xdg-desktop-portal-hyprland','policykit-1-gnome','util-linux','firefox-esr']):
         if p in core or p in excluded: continue
@@ -120,14 +141,28 @@ def main():
         if not within(dst,TARGET): conflicts.append(rel+' (Symlink-Pfad)');continue
         old=signature(dst)
         if exists(dst) and old is None: conflicts.append(rel+' (kein regulärer Dateityp)');continue
-        if a.upgrade and exists(dst) and protected(rel): kept.append(rel);continue
+        if a.upgrade and exists(dst) and protected(rel) and rel not in MONITOR_MIGRATION: kept.append(rel);continue
         if a.upgrade and rel=='packages/debian.txt' and dst.is_file() and not dst.is_symlink():
             kept.append(rel);continue
+        if a.upgrade and rel in FIELD_ALIASES and dst.is_symlink():
+            if equivalent_field_alias(rel,src,dst): aliases.append(rel);continue
+            conflicts.append(rel);continue
         if old==want: continue
-        if a.upgrade and equivalent_field_alias(rel,src,dst):
-            aliases.append(rel);continue
-        if exists(dst) and old not in known.get(rel,[]): conflicts.append(rel);continue
+        if exists(dst) and old not in known.get(rel,[]) and not equivalent_field_workspace_fix(rel,src,dst): conflicts.append(rel);continue
         plan.append((src,dst,old))
+    # Verify the actual compositor include paths before changing managed source.
+    # Never overwrite a separate personal config or follow a foreign symlink.
+    if a.upgrade:
+        for rel in sorted(MONITOR_MIGRATION):
+            active=HOME/'.config'/rel
+            if exists(active) and (not active.is_symlink() or active.resolve()!=(TARGET/rel).resolve()):
+                conflicts.append(str(active)+' (local Hyprland include; manual merge required)')
+        for rel in sorted(RETIRED_MONITORS):
+            dst=TARGET/rel; old=signature(dst)
+            if not exists(dst): continue
+            if within(dst,TARGET) and old in known.get(rel,[]) and dst.is_file() and not dst.is_symlink():
+                plan.append((None,dst,old))
+            else: kept.append(rel+' (retired, local copy retained)')
     # Manifest itself is intentionally not self-hashed.
     md=TARGET/'master/manifest.json'
     if not inplace and signature(md)!=signature(MANIFEST):
@@ -151,6 +186,8 @@ def main():
         if signature(dst)!=old: raise RuntimeError('Datei während Installation verändert: '+str(dst))
         if old is not None:
             b=backup/'files'/dst.relative_to(TARGET);b.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(dst,b,follow_symlinks=False)
+        if src is None:
+            dst.unlink();done.append((dst,old));return
         temp=dst.parent/('.swirldesk-master-'+stamp)
         try:
             if src.is_symlink(): temp.symlink_to(os.readlink(src))
@@ -172,8 +209,9 @@ def main():
     if not exists(state/'current_theme'):
         if exists(state/'current_theme_name'): raise RuntimeError('Theme-State unvollständig; bitte manuell prüfen.')
         (state/'current_theme').symlink_to(TARGET/'themes/swirldesk-debian');(state/'current_theme_name').write_text('swirldesk-debian\n')
-    monitor=HOME/'.local/state/swirldesk/monitors-active.conf';monitor.parent.mkdir(parents=True,exist_ok=True)
-    if not exists(monitor): monitor.symlink_to(TARGET/'hypr/monitors/open.conf')
+    monitor=HOME/'.config/hypr/swirldesk-dock.conf';monitor.parent.mkdir(parents=True,exist_ok=True)
+    if not exists(monitor):
+        fd=os.open(monitor,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
     for dst,src in links().items():
         if not src.exists(): print('WARN Quelle fehlt',src);continue
         if exists(dst):
@@ -187,7 +225,6 @@ def main():
             dst=wall/p.relative_to(TARGET/'wallpapers');dst.parent.mkdir(parents=True,exist_ok=True)
             if not exists(dst): shutil.copy2(p,dst)
     (HOME/'Bilder/Screenshots').mkdir(parents=True,exist_ok=True)
-    (HOME/'.config/hypr/monitors-nwg.conf').touch(exist_ok=True) if not exists(HOME/'.config/hypr/monitors-nwg.conf') else None
     if shutil.which('fc-list'):
         families=subprocess.run(['fc-list',':','family'],capture_output=True,text=True).stdout
         if 'JetBrainsMono Nerd Font' not in families: print('INFO JetBrainsMono Nerd Font separat installieren.')

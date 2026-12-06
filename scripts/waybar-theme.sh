@@ -35,7 +35,6 @@ ln -sf "$selected/style.css" "$WAYBAR_DIR/style.css"
 mkdir -p "$HOME/.config/swirldesk/state"
 echo "$choice" > "$CACHE_FILE"
 
-pkill waybar 2>/dev/null
-waybar &
+python3 "$HOME/.config/swirldesk/scripts/waybar-restart.py" restart || exit 1
 
 notify-send "Waybar Theme gesetzt" "$choice"

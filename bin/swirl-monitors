@@ -1,2 +1,15 @@
 #!/usr/bin/env bash
-exec nwg-displays -m "$HOME/.config/hypr/monitors-nwg.conf" "$@"
+set -euo pipefail
+ROOT="$HOME/.config/swirldesk"
+if [ "${1:-}" = "status" ]; then
+    exec hyprctl -j monitors
+fi
+if [ "${1:-}" = "sync" ]; then
+    exec python3 "$ROOT/scripts/monitor-manager.py" sync
+fi
+message='SwirlDesk: Native Hyprland monitor rules. Local profile: ~/.config/hypr/swirldesk-dock.json and swirldesk-dock.conf. See docs/MONITORS.md. Do not apply nwg-displays in a managed session.'
+if command -v yad >/dev/null 2>&1; then
+    exec yad --title='SwirlDesk // Displays' --text="$message" --width=560 --button=OK:0
+fi
+if command -v notify-send >/dev/null 2>&1; then notify-send 'SwirlDesk // Displays' "$message"; fi
+printf '%s\n' "$message"

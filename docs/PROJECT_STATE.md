@@ -1,4 +1,20 @@
-# Project state — 2026-11-28
+# 1.1.2 — publication candidate, 2026-12-06
+
+User confirmed installed 1.1.2 works and requested publication. Sporadic slow MATRIX login not reproduced after reboot. No additional code changes; documentation and manifest promotion only. Complete all-theme graphical matrix and fresh install remain unverified. Next: optional system-level greetd theme selection (FIELD/MATRIX/DEBIAN/GRAPHITE), with explicit policy and safe fallback. GitHub push not yet performed.
+
+# 1.1.2 TEST — 2026-12-06
+
+1.1.1 installed per user; sporadic missing DEBIAN Waybar and absent watcher observed. Manual 0.3 watcher log shows successful dock/mobile transitions and requested UI operations, not graphical verification. Failure cause not reproduced. 1.1.2 hardens the known exit path; no geometry, workspace targets, theme designs or installer policy changed. Live upgrade and repeated dock/undock, autostart, suspend and all themes remain open.
+
+# 1.1.1 TEST — 2026-12-06
+
+User confirmed manual FIELD workspace and duplicate Waybar fixes. Shared session-scoped Waybar restart helper now used at login, UI restart, theme switch and managed topology change. Monitor geometry, local profile, workspace targets, visual assets and Plasma unchanged. No final release approval; live repeated dock/undock in all four themes pending.
+
+# Project state — 2026-12-06
+
+**1.1.0 TEST**: integrated native monitor management from the user-confirmed local v0.2 migration. Root issue isolated by minimal Hyprland test and disabling xfsettingsd in normal session. User confirmed local dock/undock, visual/workspace manager and final local integration (“läuft alles”); individual live checks not separately recorded. Source basis is user handoff commit d8f9c92e8a70fe61d76f7a968e0cefefa3a327e1 plus the supplied integration patch and manager. Final release installer changes require live validation. See MONITORS.md and VALIDATION.md. No GitHub push.
+
+## Historical 1.0.0 baseline
 
 Version: **1.0.0**, final consolidated baseline of RC2. RC2 live dry-run and actual upgrade confirmed by user. Final additions: read-only master doctor, release tooling and handoff documentation. Installer logic and visual assets unchanged.
 

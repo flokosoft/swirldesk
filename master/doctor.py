@@ -39,7 +39,7 @@ def main():
                 raw = Path(path.readlink())
                 if (not raw.is_absolute() and '..' not in raw.parts and engine.within(canonical, root)
                     and not canonical.is_symlink() and canonical.is_file() and path.resolve(strict=True) == canonical
-                    and engine.signature(canonical) == expected):
+                    and engine.signature(canonical) == m['files'].get(engine.FIELD_ALIASES[rel])):
                     print('KEEP verified FIELD alias', rel); keep += 1; continue
             except (OSError, RuntimeError, ValueError):
                 pass

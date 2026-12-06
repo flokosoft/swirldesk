@@ -31,7 +31,7 @@ case "$choice" in
     '07 // I/O         bluetooth')
         if command -v blueman-manager >/dev/null 2>&1; then blueman-manager; else notify-send 'FIELD // BT' 'blueman-manager not installed'; fi ;;
     '08 // DISPLAY     monitor setup')
-        if command -v swirl-monitors >/dev/null 2>&1; then swirl-monitors; else nwg-displays -m "$HOME/.config/hypr/monitors-nwg.conf"; fi ;;
+        "$HOME/.config/swirldesk/bin/swirl-monitors" ;;
     '09 // VISUAL      FIELD profile') "$HOME/.config/swirldesk/scripts/field-wallpaper-profile.sh" ;;
     '10 // DESKTOP     wallpaper') "$HOME/.config/swirldesk/scripts/wallpaper-select.sh" ;;
     '11 // DESKTOP     theme') "$HOME/.config/swirldesk/scripts/theme-switcher.sh" ;;

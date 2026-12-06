@@ -1,6 +1,6 @@
 {
   "files": {
-    ".gitignore": "266dd8a7f2b5e1ba0cf76ade075028a624ba1e3b3dee8edc64bd9983f3bdaa19",
+    ".gitignore": "596d187e87679a6ae48fcce47e6946f008c3b66107b53b47ba920bbc32eaf727",
     "FIELD-CHANGELOG.md": "91276625a2101c23dc5c02f52514ff8d1a1da2353b61b845e1bd204e404c690a",
     "FIELD-PLASMA-CHANGELOG.md": "3711546a1c63b2aabe272affc7b702cceba20c5033f62728aee2378ad813171e",
     "FIELD-README.md": "d7a14d73ae7ee137e2f30d33be3de5861db0aac48f9a2bd3764293645052d64b",
@@ -16,8 +16,8 @@
     "FIELD-v1.0.txt": "d9fa6c3571709019dbe0b9eb81b4ad6c73e8fbae961c54d05f45ea8375692e97",
     "FIELD-v1.1.txt": "17f416a247fd7bc47ec3bca8308d58157a15f8f81de0ab29839a81ab62d87ab0",
     "FIELD-v1.2.txt": "2267ec4a0d53b7c5e3932599a45aaac6a03c61a999d432bf0be09bff7d159867",
-    "README.md": "4ffe573af862cfba5115bb99d6ae9762644390f027b07f33408828d679d42e95",
-    "VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+    "README.md": "79a2fed693bfb88b801bfb0c7ded7072cc636c2012fea540cdab2c99a074e8d3",
+    "VERSION": "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca",
     "addons/kvm_windows11/README.md": "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
     "addons/kvm_windows11/config.example": "25d1a84c2b669496764c0ee009f5f68b721e0ef5fa052a4365963768a0dbba4c",
     "addons/kvm_windows11/install.sh": "56179b2587a50ddd327bbada397827f3bc21d59e11ae53e6f3b06a7f99e5415c",
@@ -31,22 +31,23 @@
     "bin/swirl-control": "c8850a76aac1032744d74d4ab5f290a848640e823e6058e1dd4571ee0593c258",
     "bin/swirl-field": "4d5df615e3543062f6bd2e697eb0e713b04b0966e1dd8210eb722da3cf81fa10",
     "bin/swirl-matrix": "b824d092245052322727540d739b9dad9e8b75d4261bddc15655d3416ca7a992",
-    "bin/swirl-monitors": "7ad5f6b4a47646749e4229f1981f226fa9c5c1548fdeea74799add095ca9dcba",
+    "bin/swirl-monitors": "ec9a31fcf622e08031869f21b86aa86af4af2f4fb01a1285f957a1e9bfdcc29c",
     "bin/swirl-mpv": "fc4e68135a73476143328673ae079b3beab606c865728132e10dc42340f0c43d",
     "bin/swirl-notify-toggle": "ff33a092615fcfc80c534a9b117f205c01a4c7cf22ddc1ccfd87d0bb40288b82",
     "bin/swirl-restart-ui": "a00adbe1d5c8b3ffd3199cc384b762a02cd46404966da639e69fc1d2a03919c9",
     "bin/swirldesk-doctor": "3389c7cbe33b743d9f2794eaab6d9380d47dd26e6492be9fdda2321be03f98ae",
     "bin/swirldesk-plasma": "d8aa1aecf640d0ec2d19d86d69b4e520d961637fbb8d49bf3e5d9b6813f84e23",
-    "bin/swirldesk-session": "c8d31db602d419dbc14ee98e835a5ae38e119036c972fefe773f623aa090ca89",
+    "bin/swirldesk-session": "30ac65cfc01229b6ffe27d5fe075be0996cb2c277c7d61dcec26881debc8321b",
     "bin/swirlfetch": "98247285d3eddeb5ec67e1d02b7ed3290ddde68a7ed66184b11dac6f466453dc",
-    "docs/CHANGELOG.md": "5e0361c8885f57897f540e2d53483dfe66e9659450c3cfe7c3c888c9ca0d3ef2",
-    "docs/DECISIONS.md": "a326d59fbeb8c6b03879376d4d03ffffcce70f2411b2396c293a3e91482f1403",
-    "docs/DEVELOPMENT.md": "44a90c2c413e90a4f641c84cce77050f0427a22330dec12f60f74b6aa0ea7655",
-    "docs/HANDOFF.md": "17d12311ea94cfe4d0e4bcc001c08047096b62d99303c7159d6213c9f400aa94",
-    "docs/INSTALLATION.md": "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23",
-    "docs/PROJECT_STATE.md": "3c1074aa8cb84bec28c941834b3e3ffe945890640433b496d73e8215b09d39bd",
-    "docs/RELEASE_NOTES.md": "c9446210e5f1bb98ac1278581f874f6b96be64f9f86b442838f1d1065be89712",
-    "docs/VALIDATION.md": "112ab09699be16c19614a677996856813f602db05f49906827002d2375a3b9ec",
+    "docs/CHANGELOG.md": "67cc3a5179b9c4f0f001ca421d0ff82cf5bab47d169f6ed49088e5d3bd113558",
+    "docs/DECISIONS.md": "f971e882f2d3ce58ed84c1361bd552c90c14ddfbedf094afbeaa8ca223070ece",
+    "docs/DEVELOPMENT.md": "fcb76c7a568020a3061b9cb4df32ade0f77f8c52a64759235cb969c9d3dd9274",
+    "docs/HANDOFF.md": "85b75374f4b3aa1f8882e9051ecbd6f5bdbe48ea15f0e01b69ade7d73b5a3064",
+    "docs/INSTALLATION.md": "100643469d290185a9f0f4d753dcbd74659cb3d1f97243baea760026c706ebaa",
+    "docs/MONITORS.md": "319cb99c1c06bff3b12d18ab606b06472bcecfaf7c4eb11d2628e0c610f65f71",
+    "docs/PROJECT_STATE.md": "3c5046f9621c8dd6baaa37e1b9cade8b0857a7794b0839b99e7550edc9a50970",
+    "docs/RELEASE_NOTES.md": "afef85ae71b5c03fcccd38c67369544804b5e3110ea006e89e92b5388b6674e8",
+    "docs/VALIDATION.md": "8ff68d5a8428e805f3323a5fac63b5bccefd9310a3e751422f899eb907706f06",
     "fastfetch/config.jsonc": "567a071ee6fd5e2b4508bebaf6a826c4d80ad1bc2fc2595c12a0a6f8eada3093",
     "greetd/README.md": "e45103f9e836e6442fde79e12c22d2641a38d55abf82101376c68db0d86cb625",
     "greetd/config.toml": "72468a83e116553c2cae3536cf50afd0c136eca234d65139ad15da9f6a8a331c",
@@ -54,22 +55,25 @@
     "greetd/swirldesk-field-greet": "aa5e691b23b7bebf3d5518d482a5e372cbc32f5e4be960a9ce22c0b25c9f30e6",
     "greetd/swirldesk-field.desktop": "4b5d684a0cc69a435ae5ba3fa98fca8c5f710373203aa4a570f0c51bf15e31f1",
     "greetd/swirldesk-session": "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8",
-    "hypr/conf/autostart.conf": "6bcf605c618a367e493d5f48f8bfb690285a49fa5d201f7c74a10ec457f6bdd0",
+    "hypr/conf/autostart.conf": "4974b535f912a9030e7c1f3729d313fe95733ecc616cce6fdaf5b23993b4901d",
     "hypr/conf/environment.conf": "8625fa212a0917f02526cddaf9e06f088e2c880ebf2a1fc8c25ddc6406bbbf59",
     "hypr/conf/input.conf": "b94276198c536ae4e4caa2635ad6845cf70784f2e1efbf44e9292e1e87bd906d",
-    "hypr/conf/keybinds.conf": "8ad0842e4fb7fcf5d675ae5637cd01ef5ec516f2735d743b7b2265bb0585ef7e",
-    "hypr/conf/monitors.conf": "939af74a552dfd3dd2a479b112db8d5702eefbd1ef0ae5914fbe87a5d1be63b1",
+    "hypr/conf/keybinds.conf": "045dfb5c4b770a79aa79564b698ef037bb35dba98155f9538ad7eecdc21697cd",
+    "hypr/conf/monitors.conf": "407afecd9cc01544e101b902fb3b1d3a602364350234bb98f3acd5f1158bcc42",
     "hypr/conf/windowrules.conf": "ff9d82249e5711943d4bc690fb5f9117bd7bf2b6f48503e7a4a8f267b9de4cbf",
     "hypr/hypridle.conf": "43bccae26b2ac180bf85807d058b1e2cab996161cc116292e5409070a828cbf2",
-    "hypr/hyprland.conf": "470ee0e4b6f8041c54065dc1d181ec0d5166a316cc20365d13e9b2acca5932c0",
+    "hypr/hyprland.conf": "03acbb5cce5f863db8aba117d5cf130e333c06d968674e7408558db8c7d1b4fe",
     "hypr/hyprlock.conf": "85faf0ec65ef1bc246e8ac110b46acdba2f12f0a261e57fbe693060209be9365",
-    "hypr/monitors/docked.conf": "8dd3600a13ed67dcf2a653dfc336a8b0d1022d8e1abfe008147d9eb34b4909c3",
-    "hypr/monitors/open.conf": "5f1b5c8b16b088debff322f73950068db77f2f12e0b21623a6bc8dede2c172da",
     "install.sh": "555185117b986aa58f932c07d3f1b8313d42bdb94cc38865310dba03618f43b0",
-    "link.sh": "1644cdab66bb6751061cf2183e536f7d70b46e2aa8a6ec1fe700b337f37a15a3",
-    "master/doctor.py": "ff507bd641d66957d5c221c765754eb362da7bb27ac3d53b1635801ec1e91883",
-    "master/install.py": "5c6d06fc1e0930b9cb3afdd28a22a999ed32989ed741cda75a504d5a96de7727",
-    "master/test_rc2.py": "4e1bd129c9963f56a969a4dea5eddf6b229b9c1c7ce7674aa9d754d202c6b0e4",
+    "link.sh": "9712477698be16674da69bd9591d854a43a3e085cdfaf744e0cffc0e4f69b70f",
+    "master/doctor.py": "b0bf70ba83b9310ebb9f1df9829b589792f3ed15385ae71244fb6d601d49ae70",
+    "master/install.py": "e3232975e37231f74e228007b2125e541847ea0f5770a78afa4a86064d99015f",
+    "master/test_monitor_upgrade.py": "c89db3513a994509379b7663671bead7e719c905a918db00ec2b3bc709c71df9",
+    "master/test_monitors.py": "1bd193a3c58ca99d9a73e4689b074f911479807905835511f26dbaefb9e5a52f",
+    "master/test_rc2.py": "634f13eea1e5c5ed7c22492ffdb09489f036cda38ef8162602139b03f5f1d127",
+    "master/test_resilience_upgrade.py": "0e541605e063d4c4b6036ca10a7c8fb8c56f482295b5b2e7e4aa801ca3b766a6",
+    "master/test_waybar.py": "13c46171692ead57613dbe0cba978c467526e7f18446bd5e018cf8e85301f496",
+    "master/test_waybar_upgrade.py": "4a42d054f047a6f452a8d7e29a2a84010fa3e7df81cadaa65d3e87136f85b822",
     "master/update_manifest.py": "a4caeea36797257851f1dd3dc2962fad38def37a848831ef597a25b8f29ff783",
     "matrix-support/CHANGELOG.md": "6f0842fed5d6c998ccd2836f108d719d2ad2c5657fd2a5cf4755f4037d8d26fc",
     "matrix-support/README.md": "f12da8550c71a1a6e024a9af992c84bf4d5f8b8758905ad1359baf01084b48e1",
@@ -204,7 +208,7 @@
     "matrix-support/theme-switcher.sh.matrix": "b38c676bdd033c5f3a8d82da514d9e37a36401cdd1761ca60c5c48ee56936a6e",
     "matrix-support/theme-switcher.sh.profiles": "a8c500253ca692d5418f963c911ae603ddb409bcb96da550834aa5335c33ca6c",
     "matrix-support/tray-identities.py": "59b141c22cc53d71520ce8bcce550979fc8fd68f5b1a7f2d5263ea6e30536ac5",
-    "packages/debian.txt": "0915ffabb11e562d11e2041730075a4f0e21b8d63b5877cfade2cd73acd3bd74",
+    "packages/debian.txt": "bea3f930962574181c070bacbe26609f3b8ac6e73d4ea26283bd5b1b24b6924a",
     "plasma/field/README.md": "d69e0c608669fada7a7c4f4df87fa72c7aa15d15b208067a75d0713cc362a350",
     "plasma/field/bin/field-launcher-dbus.py": "27c878adc2f1823b2c061b01c982626e24b4fea06a267f72c8df5b01daf55a8c",
     "plasma/field/colors/SwirlDeskFIELD.colors": "adede738c5df3327942677f14b51a75b5535bee14ce8e041adb1e2072a2449ea",
@@ -251,27 +255,27 @@
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/signal-desktop.svg": "link:field-chat.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/signal-symbolic.svg": "link:field-chat.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/signal.svg": "link:field-chat.svg",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here-kde.svg": "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here.svg": "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here-kde.svg": "link:swirldesk-field-launcher.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here.svg": "link:swirldesk-field-launcher.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/swirldesk-field-launcher.svg": "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/system-file-manager.svg": "link:field-files.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/utilities-terminal.svg": "link:field-terminal.svg",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/devices/drive-harddisk-system.svg": "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/devices/drive-harddisk-system.svg": "link:drive-harddisk.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/devices/drive-harddisk.svg": "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-documents.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-download.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-music.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-documents.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-download.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-music.svg": "link:folder.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-open.svg": "77d9389ca151c6897b8eb7163489857d7af51e1005c169735727675fa71b732d",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-pictures.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-publicshare.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-remote.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-templates.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-videos.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-pictures.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-publicshare.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-remote.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-templates.svg": "link:folder.svg",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-videos.svg": "link:folder.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/network-workgroup.svg": "20936c4d44971596845f818733040f3fd63da20798882ac2d0baf44b37dd8c74",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-desktop.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-desktop.svg": "link:folder.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-home.svg": "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de",
-    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-trash-full.svg": "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
+    "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-trash-full.svg": "link:user-trash.svg",
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-trash.svg": "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
     "plasma/field/install.sh": "9769fcd92f4a385db37e6649e0125364fbe8a280c53b08d49fc54ebe621ee1a7",
     "plasma/field/konsole/SwirlDesk FIELD.profile": "d7124557a0bf084f7b6f8fb0fe03d99dcf8137937f7db37233878c69c4ca2b07",
@@ -519,12 +523,12 @@
     "scripts/about.sh": "1ecd085daaddf398799385d0c0ba086814013e862e37a11080d12093de786aa3",
     "scripts/battery-waybar.sh": "6b26f28554be2ea4743092e88f8b33be04d63b9c5ed61394e9d68b40f870e4d4",
     "scripts/clipboard.sh": "36ef20e2fcd9e090047fcafceec04df3083d3610b5c52189e7222de34e97f90a",
-    "scripts/control-center-fallback.sh": "adbf7658421c8c975c5eeee0c274fffda911aaecf65b3073521cc65361b2e3c4",
+    "scripts/control-center-fallback.sh": "58782b446fb1ec61a492b725f22b3e061da41d399d41e139da777a8614b286e7",
     "scripts/control-center.sh": "f1f1e4614ba4519220bb5dd5588c74681b550a7928e91c40ac1c1ede00058999",
     "scripts/dunst-dbus-activate.sh": "88c5ae804f3e36749efb6e5a15ee95c12f245389a5d91bf86aae9bf718e191e2",
     "scripts/dunst-start.sh": "cfd8d7eb6bc4558931527a59d73d08198c414c42c614a834526a584fcdbbd5eb",
     "scripts/field-control-toggle.sh": "58ae1fec24e5dcded7212f7031c9f5e9f51b15a7c7b2c4f92cde005fd035c914",
-    "scripts/field-control.py": "3a829a696a4eb31f5321f8b638ee7979eb8b96897313394b0786e23f449c42aa",
+    "scripts/field-control.py": "e5fc0492944ffa929442837ec7fc85b6ffdc3f12f99f44f791efd702364f3d76",
     "scripts/field-doctor.sh": "435228b67bb8ab972f2c7bd8bb437283f83665c6df5b56e2b560e2bce179e77c",
     "scripts/field-greet-install.sh": "0633e0642045765d7b50b07e8e24e239e9db661db8f7a9fa13df80155f787f80",
     "scripts/field-keymap-toggle.sh": "da64c830253706318289edca80f673bd0152e908ffa587bb7ab04f708b6c408a",
@@ -555,8 +559,8 @@
     "scripts/keybinds-help-fallback.sh": "77100fa16d99391e5128ac742c1bb8c218738035dfea8090327c107f6d97f06e",
     "scripts/keybinds-help.sh": "35247ff5c1ba7ad3bc99d0a70c4ad7caf767e2c7a9450cce1b09555af6f3ce51",
     "scripts/launcher.sh": "9aaff7c971d11f6a737228de110b497b07850be4a282a6d7054224506ce43736",
-    "scripts/lid-monitor.sh": "d6c395243f7e9bbab4b9ce0f182e7d895850d1eeaef0a512a67d8c4b466a024f",
-    "scripts/monitor-hotplug-watch.sh": "aee3e4563eb1b1ec1c0e50efc6c4d05ce64cd86bab1753dfdd2be754fa7362ca",
+    "scripts/lid-monitor.sh": "8a1a525e540f69bd7e1519937733fcaa8f490da86cc16e6e3f9370b0332a7c4e",
+    "scripts/monitor-manager.py": "5f818c3382484a3c7e8f7d4eddd23714f9c1e6ab3196158c81898dfefdc1bb0f",
     "scripts/mpv-workspace.sh": "e69a18ae3cecdaea17e9fa782641b2ff280041275185510f6beb449ae2ddc7f0",
     "scripts/nextcloud-start.sh": "6bd62df0b992c274012c39f08229eae21009bc15b9f60ec543648f729d02b484",
     "scripts/notification-debug.sh": "484989463af827fcef4f2a627bf3b09c627b1887775d6c835023afbf9bb15212",
@@ -564,17 +568,18 @@
     "scripts/power-menu-fallback.sh": "e938708d793e1aaea4ac10dbe5661c5b5a2658d469c988590f58a2ad1f8d73c0",
     "scripts/power-menu.sh": "ccc91e74044bc0fbc704dc2380cd4e44521ac9e098d0d5b92d4ffcdd005e2226",
     "scripts/quick-menu.sh": "7a021fe80d7c7efee4752006bc25eb3b50eb3df750702ab793f11d12ca20f5b2",
-    "scripts/restart-ui.sh": "f63bf25a60a7cfc606d671f5a87410e407655cda8eece241da6698c3c1e14381",
+    "scripts/restart-ui.sh": "a6ff419d8c4c90b8b0d391cce30491db01bc4cbf9b88e86b4da63e7e9fc0b438",
     "scripts/screenshot.sh": "a2b80e45c17797731fb4fbf0eebba37efd6f5199242612e0e64651bc7bd4fc96",
     "scripts/set-display-name.sh": "2ed8965f2ba411df3217e2cb5e5d05b09ebbba38083731f96eedf9959bc642ef",
     "scripts/system-info.sh": "7fc52eae353485ff3dcba88aa97f294c709a35500622e99ccaf1183158068b50",
-    "scripts/theme-switcher.sh": "e04e3ffbfac17b34d882cdc05f03753782ad15c42b79653a1440fbbf99580c4f",
+    "scripts/theme-switcher.sh": "6d3af7922a9c52fd7cf31266f1b15d5a8105ec14f58b7b94a6cbda527de953bf",
     "scripts/toggle-notifications.sh": "513bd7f1f881f7beaf7c27827c3dc25be15aff2f98ed4aa4866bd0faf42809bb",
-    "scripts/ui-start.sh": "e1b802674efe225e6fe89d8112015b6b74b91751cbb5b8af4542dac92baf4416",
+    "scripts/ui-start.sh": "0002bcb52488351209153e7170be41b6862d0d33b1543dce8f06fc6a83c11d77",
     "scripts/wallpaper-random.sh": "c2d5bece4db719224d150346b41d7c78a49f594fabc85061b6fb246768309c45",
     "scripts/wallpaper-restore.sh": "525cae4052ecd2e8ca3fa925dba718c6dda45323e81769a6f1d88cc84a89f303",
     "scripts/wallpaper-select.sh": "2010c1bd1525a0397be57151d8d479bf024ad1fb8a7d7a011cdf93aed4a77e99",
-    "scripts/waybar-theme.sh": "7eb5bd3c9947b51661137fc76eb57738aaabac4a7ce17a002e4e173fb3620320",
+    "scripts/waybar-restart.py": "ba358f41c0d9822e046868f772a8944b43f55fd3894d56b5a98fc688d14e05dc",
+    "scripts/waybar-theme.sh": "bc98978db21a200a2619b204702f9ee7f472678d243698fad12709630b8cc3bd",
     "scripts/wg-status.sh": "98bcebe3eb7cc8f0546ce922f6fd24cc12ab61408761b3eca3a553e04b79c519",
     "scripts/wireguard-toggle.sh": "f027f71a22f8f74d1637914b22e1a7cbc8723a9e29c8da9cb3fa677789f3bbbe",
     "themes/dunst/dunstrc": "383ea8c0688306b1ea1c29aa76ab62b14d61e32382e63497ac94fb82730143e0",
@@ -601,27 +606,27 @@
     "themes/swirldesk-field/hyprlock/field-background.png": "c4e3e619ef100738b0e1db9cae6dd21d359f0f38fe0c6c9039a7e21cc9fdd674",
     "themes/swirldesk-field/hyprlock/hyprlock.conf": "f3b84f781aa675569dbbbe3dc2d6e31fb59118294720e6c4ace05ba70b87712e",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/index.theme": "4c91d30448a43b8f1a7a0f9de288f240e0c7d54cc74d72bd7ebb27fbf7e86f74",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk-system.svg": "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk-system.svg": "link:drive-harddisk.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk.svg": "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-documents.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-download.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-music.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-documents.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-download.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-music.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-open.svg": "77d9389ca151c6897b8eb7163489857d7af51e1005c169735727675fa71b732d",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-pictures.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-publicshare.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-remote.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-templates.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-videos.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-pictures.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-publicshare.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-remote.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-templates.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-videos.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/network-workgroup.svg": "20936c4d44971596845f818733040f3fd63da20798882ac2d0baf44b37dd8c74",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-desktop.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-desktop.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-home.svg": "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de",
-    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-trash-full.svg": "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-trash-full.svg": "link:user-trash.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-trash.svg": "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
     "themes/swirldesk-field/kitty/kitty.conf": "3c18600c879c508cdde176a33784a7a9ecc2de21183b70269ba4f4623716f43c",
     "themes/swirldesk-field/starship/starship.toml": "c415c2d7f33dd3c6f4c0fccfb9cad846c95c0bc05ba1e6219393d40d70e6b6c5",
     "themes/swirldesk-field/theme.conf": "1e5a31c3cba7fc5cca1c29b85de60bb50acb5492d3fc06883c5f8adc93a633bc",
-    "themes/swirldesk-field/waybar/config": "38b420b1f8d2143fe35754598388b1869da2e09d0408347344df100123982fa8",
+    "themes/swirldesk-field/waybar/config": "cdbc0cdddb8f5c3e5e2bea716bc894e002e5f5a1516e49683101259b53c4a2dc",
     "themes/swirldesk-field/waybar/style.css": "529817435aec4873350e1ca594611f972d0ef2a9a519ccea5470078714a86fd1",
     "themes/swirldesk-graphite/dunst/dunstrc": "3ba68c6cdddd37aa164b0b3bedc968092a0a7dea7feb581c30a15cdfb5ab082e",
     "themes/swirldesk-graphite/fuzzel/fuzzel.ini": "cf37e396463d73322c515a4219b92fda2123c098e44dfd92dcb8d69e6f4087f3",
@@ -827,7 +832,8 @@
   "known": {
     ".gitignore": [
       "266dd8a7f2b5e1ba0cf76ade075028a624ba1e3b3dee8edc64bd9983f3bdaa19",
-      "3cb5f486c5c010b6392e1e221056f62fac2628d24893da1b37a05ad732a093b4"
+      "3cb5f486c5c010b6392e1e221056f62fac2628d24893da1b37a05ad732a093b4",
+      "596d187e87679a6ae48fcce47e6946f008c3b66107b53b47ba920bbc32eaf727"
     ],
     "FIELD-CHANGELOG.md": [
       "91276625a2101c23dc5c02f52514ff8d1a1da2353b61b845e1bd204e404c690a"
@@ -880,13 +886,20 @@
     "README.md": [
       "137c24b0ff2b6f7308456e7d4792be0c0b3c77a4f2c16b4f382773718ebcd09a",
       "4ffe573af862cfba5115bb99d6ae9762644390f027b07f33408828d679d42e95",
+      "79a2fed693bfb88b801bfb0c7ded7072cc636c2012fea540cdab2c99a074e8d3",
+      "8417fc35cb39f2b9fa642084c2f5f6626dff350cf2169669433c5c10905ba0e4",
       "9e128eb59a0131ad80e2ec75e2981ae31e8f818d21ffb65f19606dfc9d264321",
+      "afdf0e1e7fb19b973a2d498a70d652f6509a3aafb0a56209d5fe2235a986bd41",
+      "c62682f5a86e9a64ce5711970ff4ef6d5fd10f9c7fd34b14c97f0a8b428c774f",
       "f46ca2e55808f2d985f1a01e404d13a31c44a7352b5435d42b44fde313cb8995"
     ],
     "VERSION": [
       "01c0f7d03b9babc6fef8d759c4202fdd1b0235a589c798e3b8e37accb06ad5ce",
+      "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
       "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
-      "627c3715dbd8d4505f82d6d11a9c6a4ddf7a5107360578e30ce6bafc1c150d56"
+      "627c3715dbd8d4505f82d6d11a9c6a4ddf7a5107360578e30ce6bafc1c150d56",
+      "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca",
+      "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989"
     ],
     "addons/kvm_windows11/README.md": [
       "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
@@ -932,7 +945,8 @@
       "b824d092245052322727540d739b9dad9e8b75d4261bddc15655d3416ca7a992"
     ],
     "bin/swirl-monitors": [
-      "7ad5f6b4a47646749e4229f1981f226fa9c5c1548fdeea74799add095ca9dcba"
+      "7ad5f6b4a47646749e4229f1981f226fa9c5c1548fdeea74799add095ca9dcba",
+      "ec9a31fcf622e08031869f21b86aa86af4af2f4fb01a1285f957a1e9bfdcc29c"
     ],
     "bin/swirl-mpv": [
       "fc4e68135a73476143328673ae079b3beab606c865728132e10dc42340f0c43d"
@@ -950,7 +964,9 @@
       "d8aa1aecf640d0ec2d19d86d69b4e520d961637fbb8d49bf3e5d9b6813f84e23"
     ],
     "bin/swirldesk-session": [
-      "c8d31db602d419dbc14ee98e835a5ae38e119036c972fefe773f623aa090ca89"
+      "30ac65cfc01229b6ffe27d5fe075be0996cb2c277c7d61dcec26881debc8321b",
+      "c8d31db602d419dbc14ee98e835a5ae38e119036c972fefe773f623aa090ca89",
+      "d47eb703bd2d8b06c6929325bf1bb91456d62e2da7aa9729626cd22961e590f4"
     ],
     "bin/swirlfetch": [
       "52ed7057bbbfaa6d63b6dafaa47979c14f6d07804b9198ca4586e513bfa30105",
@@ -958,38 +974,74 @@
     ],
     "docs/CHANGELOG.md": [
       "5e0361c8885f57897f540e2d53483dfe66e9659450c3cfe7c3c888c9ca0d3ef2",
+      "67cc3a5179b9c4f0f001ca421d0ff82cf5bab47d169f6ed49088e5d3bd113558",
       "7c7a2c5cb9b0252ec990537165df17241cf8ca996d5f50acee2dc7511e58275d",
-      "e0d73fc356f583859d020307fcca6bbb87cde997226f0c1ef2741ac184769517"
+      "ae6c1d01ead9f084ac3b6da893579a5233879818e979d1eaade3433b511a30ea",
+      "cffad1ea0584b206749a5cb1d0bdaf8142939bf32d7ce27d9f368d956100da9a",
+      "e0d73fc356f583859d020307fcca6bbb87cde997226f0c1ef2741ac184769517",
+      "e36c84e5ac84448e081c6b7431e2f446f2f7f7f7a1d489a430edd51fafcc2567"
     ],
     "docs/DECISIONS.md": [
+      "03a31a7dc88c80bf98599e83bcb5334be5b98adf0347ff1449e798dcfbbf9bf1",
       "7332507f9f3072e6690d272010334749f9ae073f4627d5c2bb78641a087840fa",
+      "916aeafb482a5fcf0c32423347eb9c07ceea26d6229ae8a14e22d3ef3b3713c7",
       "a326d59fbeb8c6b03879376d4d03ffffcce70f2411b2396c293a3e91482f1403",
-      "a73dfd238e0d459eecdda71ce7bcadaf925a1d1a90f466ddeb21ff7c97a283bc"
+      "a73dfd238e0d459eecdda71ce7bcadaf925a1d1a90f466ddeb21ff7c97a283bc",
+      "b4e65a23cc5a13de4b64e75ff216cb1b2209075e1ea9016ccfcdb82debf3363c",
+      "f971e882f2d3ce58ed84c1361bd552c90c14ddfbedf094afbeaa8ca223070ece"
     ],
     "docs/DEVELOPMENT.md": [
-      "44a90c2c413e90a4f641c84cce77050f0427a22330dec12f60f74b6aa0ea7655"
+      "44a90c2c413e90a4f641c84cce77050f0427a22330dec12f60f74b6aa0ea7655",
+      "7c47e40a3a29f4453e74ad7dcb2b047efc0ca207cf84f4c7b172f6b960ad3e88",
+      "98a1d22a3382b15e24559ee34b05be23aad94a760da13b6b0e754c73c591c7a7",
+      "fcb76c7a568020a3061b9cb4df32ade0f77f8c52a64759235cb969c9d3dd9274"
     ],
     "docs/HANDOFF.md": [
       "17d12311ea94cfe4d0e4bcc001c08047096b62d99303c7159d6213c9f400aa94",
+      "2274c0f8f000bcf6d4eb95b82d8a6f2de45879900aac8fefeb3e5b0a8031bd4d",
+      "4af26b28cb6adfb95f4159aeafe69dba11ffd46145eb56f6327f47291de17e38",
+      "85b75374f4b3aa1f8882e9051ecbd6f5bdbe48ea15f0e01b69ade7d73b5a3064",
       "c514744b269bd0c5efd80e4bc9153b573e65b2daeee80b97dfd878020b2c26db",
+      "d8dd5cb2ecc275518b5954bd7f623771d78bb7e4ec8fe315daba9b1f4d3c3ee5",
       "fe0ec64607b12183080a8eed0d2a9fea89645d8bce5f412493d08fcb7b468afa"
     ],
     "docs/INSTALLATION.md": [
-      "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23"
+      "100643469d290185a9f0f4d753dcbd74659cb3d1f97243baea760026c706ebaa",
+      "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23",
+      "df276fda2a9136d8cadbfb91adf19134aa772fe3b50b063ff65a747f7849fb59",
+      "f92ce2479d0d50b031f27d5989413d78add443f4b6aafd523e435c0671e75526"
+    ],
+    "docs/MONITORS.md": [
+      "2de43a949680227223c76ad0eb729e36be28717cbf3fc97ebe4bf0385548c3bb",
+      "319cb99c1c06bff3b12d18ab606b06472bcecfaf7c4eb11d2628e0c610f65f71",
+      "e0f25006dba530f87f6488ec9da435e12b71e47463832b94502469b73bd81f1f"
     ],
     "docs/PROJECT_STATE.md": [
+      "18b3ec653382206626bf7ff866df85b81eaa130f9250d1caee0a6f30676e1d46",
       "3b4c87e12ec2503a16379986b1eaada4ec403201aa93cf4457fd135d41a0164e",
       "3c1074aa8cb84bec28c941834b3e3ffe945890640433b496d73e8215b09d39bd",
-      "5e1c22749f5a15c6b1bae20877045bd7f995d48895731bab15114cd483b91ccd"
+      "3c5046f9621c8dd6baaa37e1b9cade8b0857a7794b0839b99e7550edc9a50970",
+      "5e1c22749f5a15c6b1bae20877045bd7f995d48895731bab15114cd483b91ccd",
+      "ed0864f73e8c462905194c8469dd7833487195be27220b4f69ad7bca17a67e7b",
+      "edfd29cc00c7a5394603f575d2d2d6fa740c9b41cf8052cdd670b4fb6a7ce143"
     ],
     "docs/RELEASE_NOTES.md": [
-      "c9446210e5f1bb98ac1278581f874f6b96be64f9f86b442838f1d1065be89712"
+      "91729abd374fd8c3cace9175d7ba567e436f185422f6aa2c7110a5090676965a",
+      "afef85ae71b5c03fcccd38c67369544804b5e3110ea006e89e92b5388b6674e8",
+      "c9446210e5f1bb98ac1278581f874f6b96be64f9f86b442838f1d1065be89712",
+      "cc1491f2fea69f557f2869fbbf3c18f7d4a62775f0c2abb8ad094a08153df189",
+      "e325fe845e94b9671d0a31892643966c9c2245e44c6035c410dc4d38c9995f86"
     ],
     "docs/VALIDATION.md": [
+      "0e1df85e5263f94f13d686b53fca69f353e18ca1d998f496951fd96e71537927",
       "112ab09699be16c19614a677996856813f602db05f49906827002d2375a3b9ec",
       "155087cecf3017833b48c1b648fa704043811377c0b65798f7f96af5235a4c1c",
       "4088babeb18643e059964faeb5f71f43929adc72ca7d39ddfe4dd249cbce2e88",
-      "dd323a72de2b3ae4bc53424589a0de5e99274f915eead0d8aa68ae95656e5f57"
+      "8ff68d5a8428e805f3323a5fac63b5bccefd9310a3e751422f899eb907706f06",
+      "db81728d134b21996c761307004465ac5b426b673346697a75862fc9d40c7d41",
+      "dd323a72de2b3ae4bc53424589a0de5e99274f915eead0d8aa68ae95656e5f57",
+      "ede9eb4e6a8cc6b4be7c2d9503f5ed24715c808211299257cab749cf16a0c87d",
+      "f08ab78a9588c775671fe681e5cd0638e202bb9fcc43bf297b37a1b43ca91e8f"
     ],
     "fastfetch/config.jsonc": [
       "567a071ee6fd5e2b4508bebaf6a826c4d80ad1bc2fc2595c12a0a6f8eada3093"
@@ -1013,6 +1065,7 @@
       "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8"
     ],
     "hypr/conf/autostart.conf": [
+      "4974b535f912a9030e7c1f3729d313fe95733ecc616cce6fdaf5b23993b4901d",
       "6bcf605c618a367e493d5f48f8bfb690285a49fa5d201f7c74a10ec457f6bdd0"
     ],
     "hypr/conf/environment.conf": [
@@ -1022,9 +1075,12 @@
       "b94276198c536ae4e4caa2635ad6845cf70784f2e1efbf44e9292e1e87bd906d"
     ],
     "hypr/conf/keybinds.conf": [
+      "045dfb5c4b770a79aa79564b698ef037bb35dba98155f9538ad7eecdc21697cd",
       "8ad0842e4fb7fcf5d675ae5637cd01ef5ec516f2735d743b7b2265bb0585ef7e"
     ],
     "hypr/conf/monitors.conf": [
+      "3f5797f9844399824c560c02a2c3aec22312d8797ba14c537c2998060bb5efcb",
+      "407afecd9cc01544e101b902fb3b1d3a602364350234bb98f3acd5f1158bcc42",
       "939af74a552dfd3dd2a479b112db8d5702eefbd1ef0ae5914fbe87a5d1be63b1"
     ],
     "hypr/conf/windowrules.conf": [
@@ -1034,35 +1090,61 @@
       "43bccae26b2ac180bf85807d058b1e2cab996161cc116292e5409070a828cbf2"
     ],
     "hypr/hyprland.conf": [
+      "03acbb5cce5f863db8aba117d5cf130e333c06d968674e7408558db8c7d1b4fe",
       "470ee0e4b6f8041c54065dc1d181ec0d5166a316cc20365d13e9b2acca5932c0"
     ],
     "hypr/hyprlock.conf": [
       "85faf0ec65ef1bc246e8ac110b46acdba2f12f0a261e57fbe693060209be9365"
     ],
     "hypr/monitors/docked.conf": [
+      "57eaaf104ce4d300fad2ef5b9bf0dd43837c612753536dde8ae7526689f3b8e2",
       "70c669814386d6c9a2bf22ceef38a9f00afbc5bd62a83dfebfd44a13b472cf28",
       "8dd3600a13ed67dcf2a653dfc336a8b0d1022d8e1abfe008147d9eb34b4909c3"
     ],
     "hypr/monitors/open.conf": [
       "5f1b5c8b16b088debff322f73950068db77f2f12e0b21623a6bc8dede2c172da",
-      "b83da561ab9308652ce68a55c395be4becdae7f1247fb61c3b447fd78f365729"
+      "b83da561ab9308652ce68a55c395be4becdae7f1247fb61c3b447fd78f365729",
+      "bea81d73af05ae3a301c1ae446c89d2060d1c6fe63d1c0fdaa684cfaf2303662"
     ],
     "install.sh": [
       "555185117b986aa58f932c07d3f1b8313d42bdb94cc38865310dba03618f43b0",
       "820dbd384cb528852676ec65e53b3037a4b9a22d1cb44d1d328f44b9c792a965"
     ],
     "link.sh": [
-      "1644cdab66bb6751061cf2183e536f7d70b46e2aa8a6ec1fe700b337f37a15a3"
+      "1644cdab66bb6751061cf2183e536f7d70b46e2aa8a6ec1fe700b337f37a15a3",
+      "9712477698be16674da69bd9591d854a43a3e085cdfaf744e0cffc0e4f69b70f"
     ],
     "master/doctor.py": [
+      "b0bf70ba83b9310ebb9f1df9829b589792f3ed15385ae71244fb6d601d49ae70",
       "ff507bd641d66957d5c221c765754eb362da7bb27ac3d53b1635801ec1e91883"
     ],
     "master/install.py": [
       "5c6d06fc1e0930b9cb3afdd28a22a999ed32989ed741cda75a504d5a96de7727",
-      "ae2318e80193aa89bb93699eebc6a2224b20da36025169d0c804551029e7ea28"
+      "889cb324d29d6ced1c9a41f85f847770f38654c36b8ca3c4fe08e21e354aac11",
+      "ae2318e80193aa89bb93699eebc6a2224b20da36025169d0c804551029e7ea28",
+      "e3232975e37231f74e228007b2125e541847ea0f5770a78afa4a86064d99015f"
+    ],
+    "master/test_monitor_upgrade.py": [
+      "58750ae301b4ef051f80761e5205118b38ff78fd4e454659a9f5eeccaca742d7",
+      "c89db3513a994509379b7663671bead7e719c905a918db00ec2b3bc709c71df9"
+    ],
+    "master/test_monitors.py": [
+      "1bd193a3c58ca99d9a73e4689b074f911479807905835511f26dbaefb9e5a52f",
+      "b61075ded87cdbd13a5c85e2e6b516e232141ea904218189ae2a6a3f0f3a0d8f"
     ],
     "master/test_rc2.py": [
-      "4e1bd129c9963f56a969a4dea5eddf6b229b9c1c7ce7674aa9d754d202c6b0e4"
+      "4e1bd129c9963f56a969a4dea5eddf6b229b9c1c7ce7674aa9d754d202c6b0e4",
+      "634f13eea1e5c5ed7c22492ffdb09489f036cda38ef8162602139b03f5f1d127"
+    ],
+    "master/test_resilience_upgrade.py": [
+      "0e541605e063d4c4b6036ca10a7c8fb8c56f482295b5b2e7e4aa801ca3b766a6"
+    ],
+    "master/test_waybar.py": [
+      "13c46171692ead57613dbe0cba978c467526e7f18446bd5e018cf8e85301f496",
+      "677c68e6774d39a56cf9bc7b4596985e0f42fab9870d1999d55b889b42e3da6e"
+    ],
+    "master/test_waybar_upgrade.py": [
+      "4a42d054f047a6f452a8d7e29a2a84010fa3e7df81cadaa65d3e87136f85b822"
     ],
     "master/update_manifest.py": [
       "a4caeea36797257851f1dd3dc2962fad38def37a848831ef597a25b8f29ff783"
@@ -1503,7 +1585,9 @@
     ],
     "packages/debian.txt": [
       "0915ffabb11e562d11e2041730075a4f0e21b8d63b5877cfade2cd73acd3bd74",
-      "79ad3c1c4a74e2ffbbe352d459d86fbe95f9e03d8ea9b995da947df2fb4d7fa1"
+      "79ad3c1c4a74e2ffbbe352d459d86fbe95f9e03d8ea9b995da947df2fb4d7fa1",
+      "89bc009d1eac59f4e92424ff9a9d7e2cdd72f6002b12073dd10751b5d9b37a3a",
+      "bea3f930962574181c070bacbe26609f3b8ac6e73d4ea26283bd5b1b24b6924a"
     ],
     "plasma/field/README.md": [
       "d69e0c608669fada7a7c4f4df87fa72c7aa15d15b208067a75d0713cc362a350"
@@ -1677,10 +1761,12 @@
       "link:field-chat.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here-kde.svg": [
-      "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93"
+      "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93",
+      "link:swirldesk-field-launcher.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/start-here.svg": [
-      "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93"
+      "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93",
+      "link:swirldesk-field-launcher.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/apps/swirldesk-field-launcher.svg": [
       "4a5a0335bccbe3023eec131b5a27f36ab723968ba47eab7664bf377e390e5b93"
@@ -1694,37 +1780,46 @@
       "link:field-terminal.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/devices/drive-harddisk-system.svg": [
-      "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b"
+      "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
+      "link:drive-harddisk.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/devices/drive-harddisk.svg": [
       "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-documents.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-download.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-music.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-open.svg": [
       "77d9389ca151c6897b8eb7163489857d7af51e1005c169735727675fa71b732d"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-pictures.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-publicshare.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-remote.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-templates.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder-videos.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/folder.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
@@ -1733,13 +1828,15 @@
       "20936c4d44971596845f818733040f3fd63da20798882ac2d0baf44b37dd8c74"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-desktop.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-home.svg": [
       "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-trash-full.svg": [
-      "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf"
+      "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
+      "link:user-trash.svg"
     ],
     "plasma/field/icons/SwirlDesk-FIELD-Plasma/scalable/places/user-trash.svg": [
       "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf"
@@ -2495,6 +2592,7 @@
       "36ef20e2fcd9e090047fcafceec04df3083d3610b5c52189e7222de34e97f90a"
     ],
     "scripts/control-center-fallback.sh": [
+      "58782b446fb1ec61a492b725f22b3e061da41d399d41e139da777a8614b286e7",
       "adbf7658421c8c975c5eeee0c274fffda911aaecf65b3073521cc65361b2e3c4"
     ],
     "scripts/control-center.sh": [
@@ -2511,7 +2609,8 @@
       "58ae1fec24e5dcded7212f7031c9f5e9f51b15a7c7b2c4f92cde005fd035c914"
     ],
     "scripts/field-control.py": [
-      "3a829a696a4eb31f5321f8b638ee7979eb8b96897313394b0786e23f449c42aa"
+      "3a829a696a4eb31f5321f8b638ee7979eb8b96897313394b0786e23f449c42aa",
+      "e5fc0492944ffa929442837ec7fc85b6ffdc3f12f99f44f791efd702364f3d76"
     ],
     "scripts/field-doctor.sh": [
       "435228b67bb8ab972f2c7bd8bb437283f83665c6df5b56e2b560e2bce179e77c"
@@ -2604,10 +2703,17 @@
       "9aaff7c971d11f6a737228de110b497b07850be4a282a6d7054224506ce43736"
     ],
     "scripts/lid-monitor.sh": [
+      "8a1a525e540f69bd7e1519937733fcaa8f490da86cc16e6e3f9370b0332a7c4e",
       "d6c395243f7e9bbab4b9ce0f182e7d895850d1eeaef0a512a67d8c4b466a024f"
     ],
     "scripts/monitor-hotplug-watch.sh": [
       "aee3e4563eb1b1ec1c0e50efc6c4d05ce64cd86bab1753dfdd2be754fa7362ca"
+    ],
+    "scripts/monitor-manager.py": [
+      "5f818c3382484a3c7e8f7d4eddd23714f9c1e6ab3196158c81898dfefdc1bb0f",
+      "67fbbb1db391321cf9c974d675ab555bdc1fc399136cfba1911afbb396f16501",
+      "be0b6f393d61ac7753ff8905b36457f38139b1bb3bccfbc8b0931693c58e82e8",
+      "d2cc8d4f9ca269b838f3feefa0515d3edad8a578359596db3fbf7aedf00c55aa"
     ],
     "scripts/mpv-workspace.sh": [
       "e69a18ae3cecdaea17e9fa782641b2ff280041275185510f6beb449ae2ddc7f0"
@@ -2632,6 +2738,7 @@
       "7a021fe80d7c7efee4752006bc25eb3b50eb3df750702ab793f11d12ca20f5b2"
     ],
     "scripts/restart-ui.sh": [
+      "a6ff419d8c4c90b8b0d391cce30491db01bc4cbf9b88e86b4da63e7e9fc0b438",
       "f63bf25a60a7cfc606d671f5a87410e407655cda8eece241da6698c3c1e14381"
     ],
     "scripts/screenshot.sh": [
@@ -2644,6 +2751,7 @@
       "7fc52eae353485ff3dcba88aa97f294c709a35500622e99ccaf1183158068b50"
     ],
     "scripts/theme-switcher.sh": [
+      "6d3af7922a9c52fd7cf31266f1b15d5a8105ec14f58b7b94a6cbda527de953bf",
       "a53074b5cf2acdbc02c98645d7cf89faebea00aba5b5afa92adfa0d843bb7e06",
       "a8c500253ca692d5418f963c911ae603ddb409bcb96da550834aa5335c33ca6c",
       "b38c676bdd033c5f3a8d82da514d9e37a36401cdd1761ca60c5c48ee56936a6e",
@@ -2653,6 +2761,7 @@
       "513bd7f1f881f7beaf7c27827c3dc25be15aff2f98ed4aa4866bd0faf42809bb"
     ],
     "scripts/ui-start.sh": [
+      "0002bcb52488351209153e7170be41b6862d0d33b1543dce8f06fc6a83c11d77",
       "e1b802674efe225e6fe89d8112015b6b74b91751cbb5b8af4542dac92baf4416"
     ],
     "scripts/wallpaper-random.sh": [
@@ -2664,8 +2773,13 @@
     "scripts/wallpaper-select.sh": [
       "2010c1bd1525a0397be57151d8d479bf024ad1fb8a7d7a011cdf93aed4a77e99"
     ],
+    "scripts/waybar-restart.py": [
+      "73469d0042d746105f9d405fa0835b22fbbde802f06ce27da2b6087e65fb4390",
+      "ba358f41c0d9822e046868f772a8944b43f55fd3894d56b5a98fc688d14e05dc"
+    ],
     "scripts/waybar-theme.sh": [
-      "7eb5bd3c9947b51661137fc76eb57738aaabac4a7ce17a002e4e173fb3620320"
+      "7eb5bd3c9947b51661137fc76eb57738aaabac4a7ce17a002e4e173fb3620320",
+      "bc98978db21a200a2619b204702f9ee7f472678d243698fad12709630b8cc3bd"
     ],
     "scripts/wg-status.sh": [
       "98bcebe3eb7cc8f0546ce922f6fd24cc12ab61408761b3eca3a553e04b79c519"
@@ -2746,37 +2860,46 @@
       "4c91d30448a43b8f1a7a0f9de288f240e0c7d54cc74d72bd7ebb27fbf7e86f74"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk-system.svg": [
-      "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b"
+      "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
+      "link:drive-harddisk.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk.svg": [
       "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-documents.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-download.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-music.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-open.svg": [
       "77d9389ca151c6897b8eb7163489857d7af51e1005c169735727675fa71b732d"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-pictures.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-publicshare.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-remote.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-templates.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-videos.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
@@ -2785,13 +2908,15 @@
       "20936c4d44971596845f818733040f3fd63da20798882ac2d0baf44b37dd8c74"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-desktop.svg": [
-      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+      "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-home.svg": [
       "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-trash-full.svg": [
-      "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf"
+      "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf",
+      "link:user-trash.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-trash.svg": [
       "b9a8298a2ec077b05257f8b950ccb8328d6221578fb6993525934cd242f6ffbf"
@@ -2806,7 +2931,8 @@
       "1e5a31c3cba7fc5cca1c29b85de60bb50acb5492d3fc06883c5f8adc93a633bc"
     ],
     "themes/swirldesk-field/waybar/config": [
-      "38b420b1f8d2143fe35754598388b1869da2e09d0408347344df100123982fa8"
+      "38b420b1f8d2143fe35754598388b1869da2e09d0408347344df100123982fa8",
+      "cdbc0cdddb8f5c3e5e2bea716bc894e002e5f5a1516e49683101259b53c4a2dc"
     ],
     "themes/swirldesk-field/waybar/style.css": [
       "529817435aec4873350e1ca594611f972d0ef2a9a519ccea5470078714a86fd1"
@@ -3460,5 +3586,5 @@
       "ae6ba8e053f1ee5249d8751f9f6fff0390516beb187099bf472add59c5106482"
     ]
   },
-  "version": "1.0.0"
+  "version": "1.1.2"
 }

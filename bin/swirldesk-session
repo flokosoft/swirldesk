@@ -2,14 +2,14 @@
 
 set -e
 
-SWIRL="$HOME/.config/swirldesk"
 STATE="${XDG_STATE_HOME:-$HOME/.local/state}/swirldesk"
 
 mkdir -p "$STATE"
 
-# Bei JEDEM Login zunächst das sichere Laptop-Profil verwenden.
-ln -sfn \
-    "$SWIRL/hypr/monitors/open.conf" \
-    "$STATE/monitors-active.conf"
+mkdir -p "$HOME/.config/hypr"
+local_config="$HOME/.config/hypr/swirldesk-dock.conf"
+if [ ! -e "$local_config" ] && [ ! -L "$local_config" ]; then
+    (umask 077; set -o noclobber; : > "$local_config")
+fi
 
 exec /usr/bin/start-hyprland

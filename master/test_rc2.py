@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory(prefix='swirldesk-rc2-test-') as tmp:
         p=target/alias; q=target/canonical
         p.unlink(); p.symlink_to(os.path.relpath(q,p.parent))
     local=target/'packages/debian.txt'; local.write_text('# local list\nexample-package\n')
-    marker=target/'hypr/conf/keybinds.conf'; marker.write_text('# local test\n')
+    marker=target/'hypr/hypridle.conf'; marker.write_text('# local test\n')
     out=run(home,'--upgrade','--no-packages','--dry-run')
     assert out.count('KEEP ALIAS ')==24 and 'KEEP packages/debian.txt' in out and 'CONFLICT' not in out,out
     run(home,'--upgrade','--no-packages')

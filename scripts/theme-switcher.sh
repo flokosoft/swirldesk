@@ -204,10 +204,9 @@ fi
 
 hyprctl reload 2>/dev/null
 
-pkill waybar 2>/dev/null || true
 pkill -x dunst 2>/dev/null || true
 "$HOME/.config/swirldesk/scripts/dunst-start.sh" >/dev/null 2>&1 || true
-waybar &
+python3 "$HOME/.config/swirldesk/scripts/waybar-restart.py" restart || notify-send "SwirlDesk" "Waybar-Neustart fehlgeschlagen"
 
 # dunst-start.sh already verifies ownership of org.freedesktop.Notifications.
 # Avoid dunstctl here because its private control interface can race with D-Bus
