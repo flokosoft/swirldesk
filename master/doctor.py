@@ -53,7 +53,7 @@ def main():
             print('OK active Hyprland theme:', name)
         except (OSError, ValueError, RuntimeError) as e:
             print('MISMATCH theme state:', e); bad += 1
-        for command in ('hyprctl','waybar','fuzzel','kitty','hyprlock','hypridle','swaybg','swayidle','paplay','fastfetch','plasmashell','qdbus6'):
+        for command in ('hyprctl','waybar','fuzzel','kitty','hyprlock','hypridle','swaybg','swayidle','paplay','fastfetch','busctl','gdbus'):
             print('INFO', command, shutil.which(command) or 'not found (check applicable session/dependencies)')
         print('INFO component runtime checks are separate; no compositor or power commands executed.')
     print(f'MASTER // {ok} matching / {keep} local retained / {bad} issue(s)')

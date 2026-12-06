@@ -26,7 +26,7 @@ case "$1" in
  logout)
     D=$(cd -- "$(dirname -- "$0")" && pwd)
     if [[ -x "$D/digital/ctl.sh" ]]; then timeout 10 "$D/digital/ctl.sh" exit || true; fi
-    run hyprctl dispatch exit ;;
+    run "$ROOT/scripts/session-logout.sh" ;;
  reboot) run systemctl reboot ;;
  shutdown) run systemctl poweroff ;;
 esac

@@ -1,3 +1,39 @@
+# 1.3.1 — publication preparation (2026-12-06)
+
+- Promote the owner-tested 1.3.1 TEST runtime without code changes.
+- Refresh current release, installation, handoff and validation documentation; no Plasma installation instructions apply.
+- Prepare cumulative Git update from the confirmed 1.1.2 publication. Remote push remains a separate owner action.
+
+---
+
+# 1.3.1 TEST
+
+- Central bounded logout for four themes and Super+Shift+E.
+- Portal startup stop/reset/start recovery and diagnostics.
+- Mocked lifecycle tests, no changes to graphical styling, monitors, or greeter.
+
+---
+
+# 1.3.0 TEST
+
+Remove Plasma tree and dedicated entry points; remove --plasma option; retirement migration and backup. Session portal initialization, Dunst busctl check/lock FD fix, independent MATRIX effect kick. No changes to theme assets, Greetd or monitor manager.
+
+---
+
+# 1.2.0 TEST
+
+Added optional GREET palettes, AUTO/fixed selection, shared menu in all Hyprland Control Centers, nonprivileged theme synchronization and explicit reversible system migration. 1.1.3 HF1 accepted. No changes to monitors, Waybar designs, wallpaper defaults or PAM.
+
+# 1.1.3 TEST HF1 — Nord wallpaper correction
+
+Correct DEBIAN/GRAPHITE default to `wallpapers/WaveWNord/wave-Dark-nord-debian.jpg` (Nord variant). Supersedes earlier 1.1.3 TEST archive; no other runtime changes.
+
+# 1.1.3 TEST — theme correction (2026-12-06)
+
+- Add missing GRAPHITE cursor configuration (Adwaita, consistent with GTK); remove legacy pseudotile and misc:vfr options.
+- DEBIAN and GRAPHITE default to wallpapers/WaveWNord/wave-Dark-nord-debian.jpg; restore defaults when cached path is missing or invalid, preserve valid custom wallpaper on reload. Explicit theme selection reapplies the theme default.
+- Keep existing per-theme Waybar CSS and configs, monitor manager, FIELD/MATRIX visual profiles, Plasma and greetd unchanged.
+
 # 1.1.2 — publication preparation (2026-12-06)
 
 - Promote 1.1.2 TEST unchanged in runtime behavior following user confirmation. Refresh documentation and manifest only.

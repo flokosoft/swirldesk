@@ -13,10 +13,7 @@ STATE_FILE="$RUNTIME_BASE/swirldesk-field-ntf-${UID}.state"
 LOCK_FILE="$RUNTIME_BASE/swirldesk-field-dunst-${UID}.lock"
 mkdir -p "$CACHE_DIR"
 
-# FIELD dual-session notification routing. Plasma and Dunst both advertise
-# org.freedesktop.Notifications. Pin the canonical user D-Bus activation file
-# to FIELD Dunst before any startup notification can trigger an arbitrary
-# provider. Plasma's session guard switches it back to Plasma on KDE login.
+# Pin notification D-Bus activation to the active SwirlDesk Dunst config.
 USER_DBUS_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/dbus-1/services"
 CANONICAL_DBUS="$USER_DBUS_DIR/org.freedesktop.Notifications.service"
 DBUS_WRAPPER="$ROOT/scripts/dunst-dbus-activate.sh"
@@ -57,37 +54,18 @@ if ! command -v dunst >/dev/null 2>&1; then
     exit 1
 fi
 
+# busctl is part of systemd on supported Debian installations. Query the
+# bus daemon itself, without activating the notification service.
 name_has_owner() {
-    command -v gdbus >/dev/null 2>&1 || return 1
     local out
-    out="$(gdbus call --session \
-        --dest org.freedesktop.DBus \
-        --object-path /org/freedesktop/DBus \
-        --method org.freedesktop.DBus.NameHasOwner \
-        org.freedesktop.Notifications 2>/dev/null || true)"
-    [[ "$out" == *true* ]]
+    out=$(busctl --user --timeout=1s call org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus NameHasOwner s org.freedesktop.Notifications 2>/dev/null) || return 1
+    [[ "$out" == 'b true' ]]
 }
-
 notification_owner_pid() {
-    command -v gdbus >/dev/null 2>&1 || return 1
-    local owner_raw owner pid_raw pid
-    owner_raw="$(gdbus call --session \
-        --dest org.freedesktop.DBus \
-        --object-path /org/freedesktop/DBus \
-        --method org.freedesktop.DBus.GetNameOwner \
-        org.freedesktop.Notifications 2>/dev/null || true)"
-    owner="$(printf '%s' "$owner_raw" | sed -n "s/^('\([^']*\)',)$/\1/p")"
-    [ -n "$owner" ] || return 1
-
-    pid_raw="$(gdbus call --session \
-        --dest org.freedesktop.DBus \
-        --object-path /org/freedesktop/DBus \
-        --method org.freedesktop.DBus.GetConnectionUnixProcessID \
-        "$owner" 2>/dev/null || true)"
-    pid="$(printf '%s' "$pid_raw" | sed -nE 's/.*uint32[[:space:]]+([0-9]+).*/\1/p')"
-    [ -n "$pid" ] || pid="$(printf '%s' "$pid_raw" | grep -oE '[0-9]+' | tail -n1)"
-    [ -n "$pid" ] || return 1
-    printf '%s\n' "$pid"
+    local out
+    out=$(busctl --user --timeout=1s call org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus GetConnectionUnixProcessID s org.freedesktop.Notifications 2>/dev/null) || return 1
+    [[ "$out" =~ ^u[[:space:]]+([0-9]+)$ ]] || return 1
+    printf '%s\n' "${BASH_REMATCH[1]}"
 }
 
 known_notification_pid() {
@@ -120,7 +98,7 @@ for _ in $(seq 1 30); do
 done
 
 start_field_dunst() {
-    dunst --config "$REAL_CONF" --verbosity info >>"$LOG" 2>&1 &
+    dunst --config "$REAL_CONF" --verbosity info >>"$LOG" 2>&1 9>&- &
     DUNST_PID=$!
     printf '[%s] FIELD dunst launched pid=%s\n' "$(date -Is)" "$DUNST_PID" >> "$LOG"
 }

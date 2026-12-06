@@ -19,7 +19,7 @@ with tempfile.TemporaryDirectory(prefix='swirldesk-rc2-test-') as tmp:
     local=target/'packages/debian.txt'; local.write_text('# local list\nexample-package\n')
     marker=target/'hypr/hypridle.conf'; marker.write_text('# local test\n')
     out=run(home,'--upgrade','--no-packages','--dry-run')
-    assert out.count('KEEP ALIAS ')==24 and 'KEEP packages/debian.txt' in out and 'CONFLICT' not in out,out
+    assert out.count('KEEP ALIAS ')==len(FIELD_ALIASES) and 'KEEP packages/debian.txt' in out and 'CONFLICT' not in out,out
     run(home,'--upgrade','--no-packages')
     assert all((target/a).is_symlink() for a in FIELD_ALIASES)
     assert local.read_text()=='# local list\nexample-package\n' and marker.read_text()=='# local test\n'
@@ -35,4 +35,4 @@ with tempfile.TemporaryDirectory(prefix='swirldesk-rc2-test-') as tmp:
     assert 'CONFLICT '+a in out
     alias.unlink();alias.symlink_to('missing.svg')
     assert 'CONFLICT '+a in run(home,'--upgrade','--no-packages','--dry-run',ok=False)
-    print('PASS: fresh, 24 historical aliases, package list, protected config, upgrade, modified canonical, external and broken links')
+    print('PASS: fresh, historical aliases, package list, protected config, upgrade, modified canonical, external and broken links')

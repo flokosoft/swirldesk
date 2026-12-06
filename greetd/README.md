@@ -1,3 +1,7 @@
+# 1.2.0 optional themed migration
+
+For an already installed FIELD greeter, use `scripts/greet-theme-install.sh check|install|restore` and see `docs/GREET.md`. The original instructions below apply to the legacy FIELD setup only.
+
 # SwirlDesk FIELD // GREET
 
 FIELD GREET intentionally stays a console/TUI login rather than a graphical

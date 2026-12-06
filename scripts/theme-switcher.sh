@@ -48,6 +48,11 @@ ln -s "$selected" "$tmp_link"
 mv -Tf "$tmp_link" "$CURRENT_THEME_LINK"
 echo "$choice" > "$STATE_DIR/current_theme_name"
 
+# Optional login theme: never request privileges or block desktop switching.
+if [ -f "$HOME/.config/swirldesk/scripts/greet-theme.py" ]; then
+    python3 "$HOME/.config/swirldesk/scripts/greet-theme.py" sync >/dev/null 2>&1 || true
+fi
+
 # Waybar
 if [ -f "$selected/waybar/config" ] && [ -f "$selected/waybar/style.css" ]; then
     ln -sf "$selected/waybar/config" "$HOME/.config/waybar/config"

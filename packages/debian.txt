@@ -71,3 +71,5 @@ socat
 python3-gi 
 gir1.2-gtk-3.0
 swayidle
+xdg-desktop-portal-gtk
+libglib2.0-bin

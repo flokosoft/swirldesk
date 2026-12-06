@@ -22,3 +22,8 @@ local/
 .env.*
 *.key
 *.pem
+
+# Source releases exclude local font payloads and loose backups
+/fonts/
+*.bak
+*.old

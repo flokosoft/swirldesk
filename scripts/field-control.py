@@ -245,6 +245,7 @@ class FieldControl(Gtk.Window):
             ("LOCK", lambda *_: spawn("hyprlock")),
             ("RESTART UI", lambda *_: spawn(str(SCRIPTS / "restart-ui.sh"))),
             ("THEME", lambda *_: spawn(str(SCRIPTS / "theme-switcher.sh"))),
+            ("LOGIN", lambda *_: spawn(str(SCRIPTS / "greet-theme-menu.sh"))),
             ("PWR CONTROL", lambda *_: spawn(str(SCRIPTS / "power-menu.sh")), "danger"),
         ]), False, False, 0)
 

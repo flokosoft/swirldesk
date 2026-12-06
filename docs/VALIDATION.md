@@ -1,3 +1,42 @@
+# 1.3.1 publication validation (2026-12-06)
+
+- Owner log: ordered logout and portal stop at 17:16:55; next-session initialization and Settings ready both at 17:17:03. Owner subsequently reported all well and requested release. No claim of exact visual completion time or separately confirmed complete reboot/all-theme/OS cleanup checks.
+- Re-ran 7 lifecycle, 15 monitor, 12 Waybar, 5 theme, 7 greeter and 28 MATRIX component tests unprivileged: 74 passed. Additional telemetry and visual checks: 8 passed. Historical overlay suites: 6 passed, 3 failed (test_enable_idempotent_rollback, test_dispatch_and_rollback, test_fallback_confirm_cancel); the same three failures were reproduced with the same test commands on 1.1.2. No runtime change or attempt to repair unsupported historical overlays.
+- Direct 1.1.2 fresh fixture -> 1.3.1 dry-run, upgrade and repeat upgrade succeeded in an unprivileged disposable HOME with no APT calls; personal monitor JSON/conf retained byte-for-byte, retired Plasma file removed and new logout binding present.
+- Release archive SHA-256 verified before promotion. Remote repository could not be contacted; reconstructed 1.1.2 tree from original Git archive and previously applied release patch. Current runtime retained without changes.
+
+---
+
+# 1.3.1 TEST
+
+Mock lifecycle tests: 7 passed; monitor 15, Waybar 12, theme defaults 5, Greetd 7 (unprivileged), MATRIX regressions 28 passed. 1.3.0 fresh disposable HOME then 1.3.1 dry-run/upgrade passed, retaining local dock profile and migrating keybind; changed Bash/Python syntax checked. Real logout, visual startup, portal behavior and all themes still require local verification. See SESSION_LIFECYCLE.md.
+
+---
+
+# 1.3.0 TEST
+
+1.3.0: see HYPRLAND_ONLY.md. Tests executed: 1.2.0 archive SHA-256 verified; isolated fresh and exact 1.2.0 upgrade, verified retired aliases and backups, modified retired-file and monitor profile retention, repeated upgrade; legacy RC2 protected-configuration and alias test; mocked portal call order and failure path; 15 monitor, 12 Waybar, 5 theme, 7 GREET (non-root), and 28 MATRIX tests passed. Python AST (55 files) and shell syntax (123 scripts) passed. Tests are isolated or mocked, not a live graphical session or real APT removal. Dunst ownership fallback has syntax coverage but has not been exercised on an actual session bus.
+
+---
+
+# 1.2.0 TEST validation
+
+- 7 GREET unit tests (unprivileged), 5 theme tests, 15 monitor tests, 12 Waybar tests passed in simulated environment.
+- Unprivileged disposable-HOME fresh HF1 install, upgrade dry-run, upgrade to 1.2.0 and repeated upgrade passed; local monitor JSON and wallpaper cache byte-preserved. `master/test_greet_upgrade.py /path/to/1.1.3-hf1` reproduces. Monitor manager, Waybar helper/designs, wallpaper restore/defaults, existing greetd config and legacy session/launcher source byte-identical to HF1. Changed shell/Python syntax checked.
+- System greeter installation, actual tuigreet rendering, login and restore on Debian remain open. No system files changed by tests.
+
+# 1.1.3 TEST HF1 validation
+
+- All five theme-default tests rerun successfully with the corrected Nord path and stubbed graphical commands.
+- Unprivileged disposable-HOME fresh installation of original 1.1.3 followed by conflict test, dry-run, upgrade and repeat upgrade to HF1 passed (adapted existing upgrade fixture); local profile and wallpaper cache preserved. Actual graphical validation pending. Other regression results below refer to the unchanged prior TEST stand.
+
+# 1.1.3 TEST — theme correction validation (2026-12-06)
+
+- Five theme-switch/restore tests passed using real scripts with desktop commands stubbed; GRAPHITE core, DEBIAN/GRAPHITE wallpaper, custom cache preservation and per-theme Waybar config/CSS link targets checked.
+- Unprivileged disposable-HOME fresh installation of exact 1.1.2 source, conflict rejection, dry-run, upgrade and repeat upgrade passed; local dock JSON/conf and wallpaper cache unchanged. No apt calls.
+- 15 monitor, 12 Waybar and 28 MATRIX regression tests passed; 56 managed Python files AST parsed, 156 managed shell files Bash syntax checked.
+- Source manifest refreshed retaining historical signatures. Existing Waybar designs and monitor manager remain byte-identical to 1.1.2. No new greeter or Plasma changes. Graphical theme activation, cursor rendering, wallpaper/Waybar appearance and hotplug are not tested in this environment. User confirmed 1.1.2 push; remote state could not be independently retrieved.
+
 # 1.1.2 — publication validation (2026-12-06)
 
 User reported successful installed 1.1.2 operation; transient MATRIX login delay no longer reproducible, including after reboot. User requested publication. This does not certify every graphical test, fresh Debian/APT installation or Plasma activation. Runtime source unchanged from 1.1.2 TEST.

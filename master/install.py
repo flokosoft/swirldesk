@@ -40,6 +40,9 @@ FIELD_ALIASES.update({FIELD_ALIAS_ROOTS[1]+'apps/'+name+'.svg':
                       FIELD_ALIAS_ROOTS[1]+'apps/swirldesk-field-launcher.svg'
                       for name in ('start-here','start-here-kde')})
 
+RETIRED_PLASMA_ALIASES = {k:v for k,v in FIELD_ALIASES.items() if k.startswith("plasma/")}
+FIELD_ALIASES = {k:v for k,v in FIELD_ALIASES.items() if not k.startswith("plasma/")}
+
 def equivalent_field_alias(rel, src, dst):
     if rel not in FIELD_ALIASES or not dst.is_symlink():
         return False
@@ -71,7 +74,7 @@ def equivalent_field_workspace_fix(rel, src, dst):
 
 
 def run(*args): subprocess.run(args,check=True)
-def deps(plasma, enable_backports):
+def deps(enable_backports):
     if not Path('/etc/debian_version').exists(): raise RuntimeError('Nur Debian wird unterstützt.')
     core='hyprland hyprlock hypridle waybar fuzzel dunst kitty swaybg python3 python3-gi python3-gi-cairo gir1.2-gtk-3.0 gir1.2-gtklayershell-0.1 swayidle pulseaudio-utils jq socat papirus-icon-theme adwaita-icon-theme fontconfig'.split()
     run('sudo','apt-get','update')
@@ -97,10 +100,9 @@ def deps(plasma, enable_backports):
     opt=[s.strip() for s in (ROOT/'packages/debian.txt').read_text().splitlines() if s.strip() and not s.lstrip().startswith('#')]
     excluded={'greetd','tuigreet','unrar','nwg-displays','xfsettingsd'}
     failed=[]
-    for p in dict.fromkeys(opt+['xdg-desktop-portal-hyprland','policykit-1-gnome','util-linux','firefox-esr']):
+    for p in dict.fromkeys(opt+['xdg-desktop-portal-hyprland','xdg-desktop-portal-gtk','libglib2.0-bin','policykit-1-gnome','util-linux','firefox-esr']):
         if p in core or p in excluded: continue
         if subprocess.run(['sudo','apt-get','install','-y',p]).returncode: failed.append(p)
-    if plasma: run('sudo','apt-get','install','-y','--no-install-recommends','plasma-desktop','plasma-workspace','kwin-wayland','konsole','dolphin','spectacle','qdbus-qt6','firefox-esr')
     if failed: print('WARN optionale Pakete nicht installiert: '+', '.join(failed))
 
 def links():
@@ -125,7 +127,7 @@ def links():
     return out
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__); g=ap.add_mutually_exclusive_group();g.add_argument('--fresh',action='store_true');g.add_argument('--upgrade',action='store_true');ap.add_argument('--no-packages',action='store_true',help='use already installed dependencies');ap.add_argument('--plasma',action='store_true',help='also install KDE Plasma packages; no theme activation');ap.add_argument('--enable-backports',action='store_true',help='allow adding official Debian 13 backports if missing');ap.add_argument('--dry-run',action='store_true');a=ap.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__); g=ap.add_mutually_exclusive_group();g.add_argument('--fresh',action='store_true');g.add_argument('--upgrade',action='store_true');ap.add_argument('--no-packages',action='store_true',help='use already installed dependencies');ap.add_argument('--enable-backports',action='store_true',help='allow adding official Debian 13 backports if missing');ap.add_argument('--dry-run',action='store_true');a=ap.parse_args()
     if TARGET.is_symlink(): raise RuntimeError('SwirlDesk-Ziel ist Symlink; manueller Umzug erforderlich.')
     if os.geteuid()==0: raise RuntimeError("Nicht als root installieren.")
     m=json.loads(MANIFEST.read_text()); files=m['files']; known=m['known']; inplace=ROOT==TARGET.resolve()
@@ -163,6 +165,21 @@ def main():
             if within(dst,TARGET) and old in known.get(rel,[]) and dst.is_file() and not dst.is_symlink():
                 plan.append((None,dst,old))
             else: kept.append(rel+' (retired, local copy retained)')
+        # Retire only known project-owned Plasma files. Unknown local content is preserved.
+        for rel in sorted(m.get('retired', [])):
+            dst=TARGET/rel; old=signature(dst)
+            if not exists(dst): continue
+            safe=within(dst,TARGET) and old in known.get(rel,[]) and (dst.is_symlink() or dst.is_file())
+            if within(dst,TARGET) and rel in RETIRED_PLASMA_ALIASES and dst.is_symlink():
+                canonical=TARGET/RETIRED_PLASMA_ALIASES[rel]
+                try:
+                    raw=Path(os.readlink(dst))
+                    safe=(not raw.is_absolute() and '..' not in raw.parts and within(canonical,TARGET)
+                          and not canonical.is_symlink() and dst.resolve(strict=True)==canonical
+                          and signature(canonical) in known.get(rel,[]))
+                except (OSError,ValueError,RuntimeError): safe=False
+            if safe: plan.append((None,dst,old))
+            else: kept.append(rel+' (retired, local copy retained)')
     # Manifest itself is intentionally not self-hashed.
     md=TARGET/'master/manifest.json'
     if not inplace and signature(md)!=signature(MANIFEST):
@@ -175,7 +192,7 @@ def main():
         for p in conflicts: print('CONFLICT',p)
         raise RuntimeError('Keine Dateien geändert. Lokale Änderungen zuerst sichern/abgleichen.')
     if a.dry_run: print('DRY RUN: keine Änderungen, keine apt-Aufrufe.');return
-    if not a.no_packages: deps(a.plasma,a.enable_backports)
+    if not a.no_packages: deps(a.enable_backports)
     if a.upgrade and installed:
         cur=TARGET/'state/current_theme'; name=TARGET/'state/current_theme_name'
         if not cur.is_symlink() or not cur.is_dir() or not name.is_file() or cur.resolve()!=TARGET/'themes'/name.read_text().strip(): raise RuntimeError('Bestehender Theme-State inkonsistent; nicht überschrieben.')
@@ -229,7 +246,7 @@ def main():
         families=subprocess.run(['fc-list',':','family'],capture_output=True,text=True).stdout
         if 'JetBrainsMono Nerd Font' not in families: print('INFO JetBrainsMono Nerd Font separat installieren.')
     print('SwirlDesk Master installiert. Sicherung:',backup)
-    print('Hyprland: nach Anmeldung Super+Shift+T. Plasma: bewusst separat aktivieren (README).')
+    print('Hyprland: nach Anmeldung Super+Shift+T.')
     print('Keine laufenden Sitzungen neu gestartet. ~/.local/bin muss im PATH sein.')
 if __name__=='__main__':
     try: main()

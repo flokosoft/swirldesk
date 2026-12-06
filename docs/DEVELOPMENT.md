@@ -1,3 +1,29 @@
+# 1.3.1 publication
+
+Runtime frozen after user confirmation. Current supported checks: master/test_session_lifecycle.py, test_monitors.py, test_waybar.py, test_theme_defaults.py, test_greet.py (unprivileged), and current MATRIX component regressions. Historical overlay rollback tests are not supported for the consolidated master; see VALIDATION for reproduced failures. Work in a clean checkout, never regenerate the manifest from an installed tree.
+
+---
+
+# 1.3.1 TEST
+
+Run master/test_session_lifecycle.py and the existing regressions, with PYTHONDONTWRITEBYTECODE=1. See SESSION_LIFECYCLE.md; historical logout overlays are not supported.
+
+---
+
+# 1.3.0 TEST
+
+For 1.3.0 run master/test_hyprland_only.py /path/to/1.2.0 as non-root. Plasma entry points and old references below are historical; no new Plasma work.
+
+---
+
+# 1.2.0 GREET
+
+Read GREET.md. Test `python3 master/test_greet.py` as non-root. System installation is not part of master/install.py. Never grant root access to theme selection; retain fixed allowlist and original launcher.
+
+# 1.1.3 theme checks
+
+Run `python3 master/test_theme_defaults.py` for mocked theme selection, Waybar links and wallpaper defaults. Run `python3 master/test_theme_upgrade.py /path/to/1.1.2` as a non-root user for isolated installation, conflicts and preservation checks. No system greeter changes.
+
 # 1.1.2 monitor resilience
 
 `master/test_monitors.py` tests the real WatchState logic with simulated compositor responses, including recoverable errors, partial topology, reconnect limit and bounded UI retries. `master/test_waybar.py` tests bounded child startup retries. `master/test_resilience_upgrade.py /path/to/1.1.1` tests upgrade using disposable HOME.

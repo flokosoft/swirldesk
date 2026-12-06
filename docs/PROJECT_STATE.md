@@ -1,3 +1,33 @@
+# 1.3.1 — owner-tested release candidate (2026-12-06)
+
+The owner confirmed the installed release works and requested GitHub publication. Normal ordered logout at 17:16:55 and new-session portal readiness at 17:17:03 were recorded; initialization and readiness share the same one-second timestamp, not a subsecond measurement. Earlier manual ordered logout also succeeded. No individual checklist confirmation of every theme, reboot, notification, screencast or completed OS package cleanup was supplied. Runtime unchanged from 1.3.1 TEST. Last confirmed published version 1.1.2; remote HEAD unavailable here. Next: owner verifies exact base and reviews staged changes, then publishes commit/tag.
+
+---
+
+# 1.3.1 TEST
+
+Focused portal recovery and normal logout change. User confirmed 1.2.0 greeter and 1.3.0 manual ordered logout test; full 1.3.1 graphical validation pending. Plasma autoremove completion not confirmed. See SESSION_LIFECYCLE.md.
+
+---
+
+# 1.3.0 TEST
+
+Hyprland only is now the supported architecture. 1.3.0 TEST; Plasma removal from system still open. See HYPRLAND_ONLY.md for exact scope.
+
+---
+
+# 1.2.0 TEST — 2026-12-06
+
+1.1.3 HF1 user-confirmed. New optional GREET feature: FIELD/MATRIX/DEBIAN/GRAPHITE, AUTO/fixed, shared menu, system launcher backup. Desktop master upgrade is separate from system migration. Live greeter checks pending; GitHub not changed.
+
+# 1.1.3 TEST HF1 — Nord wallpaper correction
+
+User corrected the desired shared wallpaper to `wallpapers/WaveWNord/wave-Dark-nord-debian.jpg`. Prior 1.1.3 TEST is superseded; no GitHub publication or graphical verification of HF1 yet.
+
+# 1.1.3 TEST — theme correction
+
+User confirmed GitHub push of 1.1.2 and requested GRAPHITE activation and shared DEBIAN/GRAPHITE wallpaper, retaining distinct Waybar designs. Current source based on final 1.1.2 archive. Real graphical validation pending. Greetd theme support remains a separate future feature. Remote HEAD could not be independently retrieved for this build; no push made.
+
 # 1.1.2 — publication candidate, 2026-12-06
 
 User confirmed installed 1.1.2 works and requested publication. Sporadic slow MATRIX login not reproduced after reboot. No additional code changes; documentation and manifest promotion only. Complete all-theme graphical matrix and fresh install remain unverified. Next: optional system-level greetd theme selection (FIELD/MATRIX/DEBIAN/GRAPHITE), with explicit policy and safe fallback. GitHub push not yet performed.

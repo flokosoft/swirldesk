@@ -1,3 +1,33 @@
+# 1.3.1 — publication handoff (2026-12-06)
+
+Authoritative release candidate: 1.3.1, promoted from the owner-tested 1.3.1 TEST with runtime unchanged. Read README, SESSION_LIFECYCLE, HYPRLAND_ONLY, VALIDATION and PROJECT_STATE first. The last confirmed GitHub version is 1.1.2; independent remote access was unavailable. The cumulative update is staged in a clean clone only, after validating the exact expected Git tree. No local installed state or secrets belong in Git. Owner must review assets and staged deletions, commit and push. No new system-level changes are necessary on the working desktop. Do not start new architectural work without a concrete need. Full crash recovery, fresh APT, graphical coverage and actual completion of OS package cleanup remain unverified.
+
+---
+
+# 1.3.1 TEST
+
+Read SESSION_LIFECYCLE.md. User log confirms ordered logout produced Settings ready in ~1s. Implemented shared logout and startup reset; no systemd/UWSM migration yet. Next: live upgrade and three normal logout/login cycles, check portal functions and all themes, then decide on further session management and GitHub release.
+
+---
+
+# 1.3.0 TEST
+
+1.3.0 TEST is current; read HYPRLAND_ONLY.md before use. Source retirement and startup mitigation; do not follow obsolete Plasma installation instructions. User confirmed 1.2.0 greeter login worked, not exhaustive test. Live validation and explicit package-removal review pending.
+
+---
+
+# 1.2.0 TEST — optional GREET theme integration
+
+User confirmed 1.1.3 HF1 works. This archive is the new candidate; no GitHub write. Existing FIELD greeter migration only, system installation and real login/restore remain open. See GREET.md. Monitor/Waybar/visual defaults unchanged. GitHub remote could not be independently retrieved; source from verified 1.1.3 HF1 archive.
+
+# 1.1.3 TEST HF1 — Nord wallpaper correction
+
+Use the HF1 archive of 1.1.3 TEST. User corrected the wallpaper path to `wallpapers/WaveWNord/wave-Dark-nord-debian.jpg`. Reselect DEBIAN or GRAPHITE after upgrade; existing valid cached wallpaper is retained until explicit selection.
+
+# SwirlDesk 1.1.3 TEST — current handoff
+
+User reported successful 1.1.2 publication, GRAPHITE selection error, and stale DEBIAN/GRAPHITE wallpaper. Fix missing GRAPHITE cursor configuration and legacy options; set shared default wallpaper, preserve valid custom cache during restore. Existing Waybar config and CSS per theme unchanged. Upgrade from separate release directory, reselect active theme to apply new default; test all four themes and dock changes. Greetd theming still pending, not included. Do not publish until user confirms live results. No GitHub write performed.
+
 # SwirlDesk 1.1.2 — publication handoff
 
 2026-12-06: user confirmed 1.1.2 works, reported a transient slow MATRIX login that did not recur even after reboot, and requested GitHub publication. Promote tested code unchanged; no startup performance fix. Full graphical test matrix, fresh Debian/APT and optional Plasma validation not independently completed. Publication patch targets the original handoff commit d8f9c92e8a70fe61d76f7a968e0cefefa3a327e1; remote HEAD must be verified before applying. Next feature: optional theme-aware greetd/tuigreet, separate from 1.1.2; preserve authentication and recovery TTY. No system greeter changes in this release.

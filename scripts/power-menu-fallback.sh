@@ -38,7 +38,7 @@ case "$action" in
         systemctl suspend
         ;;
     LOGOUT)
-        if confirm LOGOUT; then hyprctl dispatch exit; fi
+        if confirm LOGOUT; then "$HOME/.config/swirldesk/scripts/session-logout.sh"; fi
         ;;
     REBOOT)
         if confirm REBOOT; then systemctl reboot; fi

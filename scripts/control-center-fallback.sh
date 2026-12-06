@@ -18,8 +18,9 @@ choice=$(printf '%s\n' \
     '14 // TOOLS       keybinds' \
     '15 // SESSION     lock' \
     '16 // SESSION     power' \
-    '17 // SYSTEM      restart UI' | \
-    fuzzel --dmenu --prompt 'FIELD CONTROL // ' --width 48 --lines 17 --font 'JetBrainsMono Nerd Font:size=11')
+    '17 // SYSTEM      restart UI' \
+    '18 // SESSION     login theme' | \
+    fuzzel --dmenu --prompt 'FIELD CONTROL // ' --width 48 --lines 18 --font 'JetBrainsMono Nerd Font:size=11')
 
 case "$choice" in
     '01 // STATUS      local node') "$HOME/.config/swirldesk/scripts/field-status-toggle.sh" ;;
@@ -40,5 +41,6 @@ case "$choice" in
     '14 // TOOLS       keybinds') "$HOME/.config/swirldesk/scripts/keybinds-help.sh" ;;
     '15 // SESSION     lock') hyprlock ;;
     '16 // SESSION     power') "$HOME/.config/swirldesk/scripts/power-menu.sh" ;;
+    '18 // SESSION     login theme') "$HOME/.config/swirldesk/scripts/greet-theme-menu.sh" ;;
     '17 // SYSTEM      restart UI') "$HOME/.config/swirldesk/scripts/restart-ui.sh" ;;
 esac

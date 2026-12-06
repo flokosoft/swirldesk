@@ -43,6 +43,10 @@ check() {
 }
 
 install_field() {
+    if sudo test -e "$ETC/swirldesk-field-greet.pre-themed"; then
+        printf "%s\n" "Themed GREET migration present. Use scripts/greet-theme-install.sh instead." >&2
+        exit 1
+    fi
     local missing=()
     for c in greetd tuigreet setvtrgb; do need "$c" || missing+=("$c"); done
     if ((${#missing[@]})); then

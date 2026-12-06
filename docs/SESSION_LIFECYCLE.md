@@ -1,0 +1,15 @@
+# 1.3.1 — ordered logout and portal recovery
+
+Observed 2026-12-06 on a ThinkPad: Waybar waited 25.028 s on desktop appearance. After 1.3.0, startup log 16:40:25–33 showed an 8 s portal setup failure. Journal shows compositor gone at 16:40:20, repeated XDPH restart failures, systemd start limit, frontend timeout. Manual stop/start and reset-failed recovered Settings.Read (16 ms). Ordered stop of frontend, then backends, then Hyprland exit yielded a clean next startup at 16:58:46–47. Visual completion time not measured. User reports 1.2.0 greeter successful; 1.3.0 installed, Plasma purge requested and autoremove simulation reviewed, actual autoremove not explicitly confirmed.
+
+## Live result (2026-12-06)
+The owner installed 1.3.1 and the log confirms ordered stop at 17:16:55 and portal readiness in the next session at 17:17:03 (same logged second as initialization). The owner subsequently reported normal operation. Exact graphical completion time, unexpected compositor exit and comprehensive portal functionality remain unverified.
+
+## Changes
+- scripts/session-logout.sh: bounded frontend stop followed by backend stop, then hyprctl exit. Refuses non-Hyprland environment. On stop failure, logs and aborts logout; retry or recover portal services manually. This does not guarantee cleanup on compositor crash, raw hyprctl exit or shutdown. Only intended for one graphical session per user.
+- Four supported entry points: shared Super+Shift+E, FIELD power panel, DEBIAN/GRAPHITE fallback menu, MATRIX action (existing exit effects preserved). No changes to greeter/system units, monitor manager or Waybar. No package changes.
+- scripts/session-portal.sh: stop stale backend instead of restart; reset only loaded portal units by glob, then start backend and frontend and probe settings. Reset failure logged, not fatal. Existing bounded synchronous startup is retained to avoid racing the first Waybar request (monitor watcher also calls Waybar). Not a fully nonblocking startup. Full systemd graphical-session lifecycle/UWSM deliberately deferred, not installed or simulated. Do not disable systemd rate limiting.
+- Historical overlay scripts remain historical and must not be applied.
+
+## Validation / recovery
+Upgrade from separate 1.3.0 TEST directory with source doctor and dry-run. Stop if protected configuration conflicts, especially keybinds.conf; review local edits. No new system-level greetd install. Log out via SwirlDesk menu or Super+Shift+E, log in, inspect startup.log for logout stop and Settings bereit. Repeat normal logout at least three times, test all themes, screenshots/file picker/screen sharing, notification delivery and dock/undock. Compare visible desktop start time and portal query. If logout aborts, inspect log, retry; manual raw exit only as fallback after saving work. If portals unavailable use the already tested stop, environment import, reset-failed glob, backend/frontend start sequence. APT cleanup remains separate. GitHub HEAD not retrievable during build; no push. Source based on 1.3.0 TEST archive.

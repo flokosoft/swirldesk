@@ -232,7 +232,7 @@ class FieldPower(Gtk.Window):
             return
         self.destroy()
         if action == "logout":
-            spawn("hyprctl dispatch exit")
+            spawn('"$HOME/.config/swirldesk/scripts/session-logout.sh"')
         elif action == "reboot":
             spawn("systemctl reboot")
         elif action == "shutdown":

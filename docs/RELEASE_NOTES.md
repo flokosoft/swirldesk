@@ -1,3 +1,33 @@
+# SwirlDesk 1.3.1 — Hyprland Only (2026-12-06)
+
+Cumulative release since 1.1.2: repaired GRAPHITE theme, shared Nord wallpaper for DEBIAN/GRAPHITE, four optional greetd palettes and AUTO/fixed login theme, Hyprland-only source, Dunst busctl readiness, portal session synchronization and ordered logout/start-limit recovery. Owner reports 1.3.1 working and requested publication. Normal logout and immediate portal readiness in the next session are confirmed in the log. Runtime identical to the tested archive. Use the standard dry-run upgrade; no automatic APT purge or greeter reinstall. Known limitations: one graphical session per user; abnormal compositor exit and fully integrated systemd/UWSM lifecycle not covered; full fresh APT and live graphical test matrix incomplete. Historical overlays are not supported; see VALIDATION for legacy test failures. Publication not yet performed.
+
+---
+
+# 1.3.1 TEST
+
+Ordered logout and portal start-limit recovery; see SESSION_LIFECYCLE.md. Real graphical validation pending; not published.
+
+---
+
+# 1.3.0 TEST
+
+1.3.0 TEST — Hyprland-only source and startup mitigation. No automatic system package removal. Live timing, login and notification tests open.
+
+---
+
+# 1.2.0 TEST
+
+Four login color themes and optional last-desktop-theme synchronization. Separate opt-in system migration, backup and rollback. Real greeter/TTY validation pending. 1.1.3 HF1 remains known working user baseline; no GitHub push.
+
+# 1.1.3 TEST HF1 — Nord wallpaper correction
+
+Corrected archive (HF1): DEBIAN and GRAPHITE use `wallpapers/WaveWNord/wave-Dark-nord-debian.jpg`. No other runtime changes.
+
+# 1.1.3 TEST — GRAPHITE and wallpaper
+
+Fix incomplete GRAPHITE Hyprland theme and set Wave Dark Debian as default wallpaper for GRAPHITE and DEBIAN. Each theme retains its own existing Waybar design. No monitor manager or greeter changes. Graphical validation on ThinkPad pending.
+
 # 1.1.2 — monitor resilience
 
 User-approved publication of the tested 1.1.2 code, without runtime changes. Monitor resilience, workspace restoration, theme restoration and serialized Waybar lifecycle; user confirmed the installed hotfix works. Intermittent MATRIX startup delay not reproducible after reboot; no speculative fix. Fresh APT install, all-theme systematic validation and optional Plasma validation remain open. Greetd remains unchanged.

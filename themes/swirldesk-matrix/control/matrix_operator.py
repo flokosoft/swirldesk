@@ -22,7 +22,7 @@ ACTIONS = [
     ('search applications', script('launcher.sh')), ('system monitor', ['kitty', '--class', 'btop-floating', '-e', 'btop']),
     ('network settings', ['nm-connection-editor']), ('toggle VPN', script('wireguard-toggle.sh')),
     ('audio mixer', ['pavucontrol']), ('bluetooth', ['blueman-manager']),
-    ('switch theme', script('theme-switcher.sh')), ('visual profile', [str(HERE.parent/'visual/profile.sh')]),
+    ('switch theme', script('theme-switcher.sh')), ('login theme', script('greet-theme-menu.sh')), ('visual profile', [str(HERE.parent/'visual/profile.sh')]),
     ('clipboard', script('clipboard.sh')), ('keybindings', script('keybinds-help.sh')),
     ('digital session', [str(HERE.parent/'session/digital/ctl.sh'), 'menu']), ('lock session', ['hyprlock']), ('session menu', script('power-menu.sh')),
 ]
