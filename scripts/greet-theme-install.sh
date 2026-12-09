@@ -21,6 +21,7 @@ check() {
     sudo test -x /usr/local/bin/swirldesk-session || fail 'Session wrapper missing'
     if sudo cmp -s "$ROOT/greetd/swirldesk-field-greet" "$WRAPPER"; then echo 'Known FIELD greeter';
     elif sudo cmp -s "$ROOT/greetd/swirldesk-themed-greet" "$WRAPPER"; then echo 'Themed greeter already installed';
+    elif sudo cmp -s "$ROOT/greetd/swirldesk-themed-greet-v1" "$WRAPPER"; then echo 'Known previous themed greeter';
     else fail 'Unknown installed greeter; inspect differences before migration'; fi
 }
 replace_wrapper() {
@@ -50,6 +51,15 @@ case "${1:-check}" in
         [[ ! -L "$PREF" && -f "$PREF" && $(stat -c '%u:%a:%h' "$PREF") == "$(id -u):644:1" ]] || fail 'Preference not owned by this user or unexpected permissions'
         sudo -u _greetd test -r "$PREF" || fail 'Preference not readable by greeter'
         python3 "$ROOT/scripts/greet-theme.py" sync
+        palette="$ETC/swirldesk-sandline-vt-palette"
+        if sudo test -e "$palette" || sudo test -L "$palette"; then
+            root_file "$palette" && sudo cmp -s "$ROOT/greetd/sandline-vt-palette" "$palette" || fail 'Unknown existing SANDLINE palette'
+        else
+            tmp=$(sudo mktemp "$ETC/.swirldesk-palette.XXXXXX")
+            if ! sudo install -T -o root -g root -m 0644 "$ROOT/greetd/sandline-vt-palette" "$tmp" || ! sudo mv -Tf "$tmp" "$palette"; then
+                sudo rm -f -- "$tmp"; fail 'Palette installation failed'
+            fi
+        fi
         replace_wrapper "$ROOT/greetd/swirldesk-themed-greet"
         echo 'Installed. No service restarted. Log out or reboot when ready.' ;;
     restore)

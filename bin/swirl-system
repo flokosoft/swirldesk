@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Preserve CLI errors; desktop callers also get a notification if launch fails.
+/usr/bin/python3 "$HOME/.config/swirldesk/scripts/sandline-system.py" "$@"
+rc=$?
+if [ "$rc" -ne 0 ] && [ "$#" -eq 0 ] && command -v notify-send >/dev/null; then
+    notify-send 'SANDLINE SYSTEM' 'Start fehlgeschlagen. Prüfe SANDLINE und GTK/Cairo: swirl-system im Terminal.' || true
+fi
+exit "$rc"

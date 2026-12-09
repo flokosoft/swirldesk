@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+/usr/bin/python3 "$HOME/.config/swirldesk/scripts/sandline-notes.py" "$@"
+rc=$?
+if [ "$rc" -ne 0 ] && command -v notify-send >/dev/null; then
+    notify-send 'SANDLINE NOTES' 'Start fehlgeschlagen. Prüfe SANDLINE und GTK3: swirl-notes im Terminal.' || true
+fi
+exit "$rc"

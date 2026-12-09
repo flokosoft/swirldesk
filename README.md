@@ -1,18 +1,19 @@
-# SwirlDesk 1.3.1 — Hyprland Only
+# SwirlDesk 1.4.0 — SANDLINE
 
-Debian 13 · Hyprland · FIELD, MATRIX, DEBIAN, GRAPHITE. A consolidated desktop with native monitor rules, automatic dock/mobile management, theme-specific Waybar and visuals, and optional themed greetd/tuigreet. KDE Plasma is no longer supported.
+Debian 13 · Hyprland · five selectable themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE. **Release source prepared for maintainer review; public distribution clearance pending.** Plasma is retired. See [current handoff](docs/HANDOFF.md) and [RC1 audit](docs/RC1_AUDIT.md) before installation.
 
-## What's new since 1.1.2
+SANDLINE combines warm graphite/coyote styling, original golden desert wallpaper and Kitty Fastfetch artwork (text fallback elsewhere), icon and XCursor sets, Starship prompt, native GTK Control Center, live system monitor, MPRIS music controller (SONE live-confirmed in TEST 8), and local SQLite Notes & Tasks. Firefox chrome integration is opt-in for each profile; five theme palettes, profile-local CSS, no SSC/security setting changes. Qt5/Qt6 palette setup is opt-in, not global. Optional greetd/Tuigreet supports all five palettes.
 
-- GRAPHITE activation repaired; DEBIAN and GRAPHITE default to `wallpapers/WaveWNord/wave-Dark-nord-debian.jpg`.
-- Optional four-theme login palettes with AUTO/fixed selection in the Control Center.
-- Plasma source and installer options retired; known retired files backed up, modified local files protected. No automatic APT purge.
-- Portal session environment synchronization, Dunst bus ownership check via busctl, independent MATRIX visual startup.
-- Ordered logout stops portal frontend/backends before Hyprland exit; portal start-limit recovery on login. A normal logout/login cycle was verified on the user's ThinkPad.
+## Install or upgrade
 
-## Installation / upgrade
+From a separate clean checkout or extracted archive, as your normal desktop user (not sudo). After publication, obtain a tagged checkout over SSH (GitHub SSH access required):
 
-From a separate clean checkout or extracted release directory as the normal user (not sudo):
+```bash
+git clone --branch v1.4.0 --single-branch git@github.com:flokosoft/swirldesk.git
+cd swirldesk
+```
+
+For an existing installation:
 
 ```bash
 ./bin/swirldesk-doctor --source
@@ -20,12 +21,20 @@ From a separate clean checkout or extracted release directory as the normal user
 ./install.sh --upgrade --no-packages
 ```
 
-Only run the last command after a conflict-free dry run. Fresh Debian 13 installation: `./install.sh --fresh` (optional `--enable-backports`). Install Nerd Fonts separately; font files are not included. Do not copy release files directly over the running installation or apply historical overlays. See [installation and recovery](docs/INSTALLATION.md).
+Only run the last command after a conflict-free dry run. Close Notes & Tasks before upgrading and keep a private backup. Fresh Debian 13: `./install.sh --fresh` (optional `--enable-backports`), or `--no-packages` only if dependencies already exist. Install Nerd Fonts separately; font files are not included. Ensure `~/.local/bin` is on PATH. Do not copy release files directly over the running installation or apply historical overlays. See [installation and recovery](docs/INSTALLATION.md).
 
-Super+Shift+T selects the desktop theme; Super+Shift+E and the power menus use ordered logout. MATRIX effects respect user preferences and AC gating. The optional [greetd migration](docs/GREET.md) is a separate, reversible system step for an existing supported FIELD greeter; do not reinstall it merely to update this release. Personal monitor profiles, visual preferences, KVM configuration and credentials remain local.
+## Daily use
 
-## Validation and limitations
+- Super+Shift+T: choose a desktop theme. Reselect SANDLINE and reopen GTK applications after upgrades.
+- Super+Space: Control Center. In SANDLINE, `swirl-system`, `swirl-music`, `swirl-notes` open the on-demand widgets; Waybar provides shortcuts.
+- `swirlfetch`: original desert artwork in local Kitty; text fallback elsewhere.
+- Super+Shift+E: ordered logout. Monitor profiles, Signal workspace 9, Windows VM workspace 10 and existing SSC wrapper binding remain local/unchanged.
+- Notes data: `${XDG_DATA_HOME:-$HOME/.local/share}/swirldesk-notes/notes.sqlite3`; back up at rest. Database not included or additionally encrypted.
 
-The owner reported successful local operation of 1.3.1 and approved publication preparation on 2026-12-06. Normal logout/login was verified in the log; this is not exhaustive graphical, crash, fresh APT or screencast validation. The portal initialization remains bounded and synchronous before Waybar; compositor crashes, raw exit and simultaneous graphical sessions are not covered by the ordered logout. Historical MATRIX overlays are not supported. See [validation](docs/VALIDATION.md) and [session lifecycle](docs/SESSION_LIFECYCLE.md).
+[Firefox setup](docs/FIREFOX.md) · [Qt and cursor](docs/SANDLINE_DESIGN.md) · [Optional greeter setup](docs/GREET.md) · [System monitor](docs/SANDLINE_SYSTEM.md) · [Music](docs/SANDLINE_MUSIC.md) · [Notes](docs/SANDLINE_NOTES.md) · [Monitor management](docs/MONITORS.md)
 
-[Release notes](docs/RELEASE_NOTES.md) · [Changelog](docs/CHANGELOG.md) · [Monitor management](docs/MONITORS.md) · [Project state](docs/PROJECT_STATE.md) · [Handoff](docs/HANDOFF.md) · [Decisions](docs/DECISIONS.md). Review rights to included assets before redistribution.
+## Release validation
+
+Version 1.4.0 is a version/documentation-only promotion of RC1. The maintainer reported all 21 live checks successful, including all five themes, Qt5/Qt6, SONE, Notes, Firefox/SSC, dock/mobile and login. RC1 recorded 172 successful automated test executions (including repeated inherited tests). Fresh APT installation on a pristine Debian 13 system and independent runtime performance measurements remain unverified. No automatic system configuration or login-manager restart. See [final publication audit](docs/PUBLICATION.md), [asset review](docs/ASSET_REVIEW.md) and [RC1 audit](docs/RC1_AUDIT.md). Public release requires maintainer clearance of code and asset rights and reconciliation with current GitHub HEAD. No remote push has been performed.
+
+[Release notes](docs/RELEASE_NOTES.md) · [Changelog](docs/CHANGELOG.md) · [Validation history](docs/VALIDATION.md) · [Project state](docs/PROJECT_STATE.md) · [Handoff](docs/HANDOFF.md) · [Decisions](docs/DECISIONS.md)

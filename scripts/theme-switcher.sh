@@ -6,8 +6,16 @@ CURRENT_THEME_LINK="$STATE_DIR/current_theme"
 
 mkdir -p "$STATE_DIR"
 
+# Legacy component directories (dunst, kitty, waybar, ...) are not themes.
+# Only list complete candidates; retain support for compatible local themes.
 mapfile -t themes < <(
-    find "$THEMES_DIR" -mindepth 1 -maxdepth 1 -type d -printf "%f\n" | sort
+    while IFS= read -r candidate; do
+        valid=1
+        for req in hypr/colors.conf hypr/appearance.conf hypr/cursor.conf hypr/gtk.conf firefox/userChrome.css; do
+            [[ -f "$THEMES_DIR/$candidate/$req" ]] || { valid=0; break; }
+        done
+        [[ "$valid" == 1 ]] && printf '%s\n' "$candidate"
+    done < <(find "$THEMES_DIR" -mindepth 1 -maxdepth 1 -type d -printf "%f\n" | sort)
 )
 
 if [ "${#themes[@]}" -eq 0 ]; then
@@ -23,6 +31,10 @@ choice=$(printf "%s\n" "${themes[@]}" | fuzzel \
     --font "JetBrainsMono Nerd Font:size=11")
 
 [ -z "$choice" ] && exit 0
+if ! printf '%s\n' "${themes[@]}" | grep -Fxq -- "$choice"; then
+    notify-send "SwirlDesk Theme" "Theme nicht in der Auswahlliste" || true
+    exit 1
+fi
 
 selected="$THEMES_DIR/$choice"
 previous_theme="$(cat "$STATE_DIR/current_theme_name" 2>/dev/null || true)"
@@ -34,12 +46,20 @@ fi
 
 # Validate the Hyprland-facing core before changing the active theme. A partial
 # extraction must never leave Hyprland sourcing files that are not present.
-for req in hypr/colors.conf hypr/appearance.conf hypr/cursor.conf; do
+for req in hypr/colors.conf hypr/appearance.conf hypr/cursor.conf hypr/gtk.conf firefox/userChrome.css; do
     if [ ! -f "$selected/$req" ]; then
         notify-send "SwirlDesk Theme" "Theme incomplete: $choice/$req"
         exit 1
     fi
 done
+
+# Register SANDLINE cursor before selecting it. Do not overwrite private icons.
+if [[ "$choice" == swirldesk-sandline && -x "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" ]]; then
+    if ! "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" register; then
+        notify-send 'SwirlDesk' 'SANDLINE Cursor fehlt oder ist lokal angepasst' || true
+        exit 1
+    fi
+fi
 
 # Atomic-ish replacement of the current_theme symlink (GNU mv -T on Debian).
 tmp_link="$STATE_DIR/.current_theme.$$"
@@ -51,6 +71,28 @@ echo "$choice" > "$STATE_DIR/current_theme_name"
 # Optional login theme: never request privileges or block desktop switching.
 if [ -f "$HOME/.config/swirldesk/scripts/greet-theme.py" ]; then
     python3 "$HOME/.config/swirldesk/scripts/greet-theme.py" sync >/dev/null 2>&1 || true
+fi
+
+# Only switch a managed Fastfetch config; never overwrite a private file/link.
+fetch_link="$HOME/.config/fastfetch/config.jsonc"
+fetch_default="$HOME/.config/swirldesk/fastfetch/config.jsonc"
+fetch_sandline="$THEMES_DIR/swirldesk-sandline/fastfetch/config.jsonc"
+if [ -L "$fetch_link" ]; then
+    fetch_current="$(readlink -f "$fetch_link")"
+    if [[ "$fetch_current" == "$fetch_default" || "$fetch_current" == "$fetch_sandline" ]]; then
+        if [[ "$choice" == swirldesk-sandline ]]; then
+            ln -sfn "$fetch_sandline" "$fetch_link"
+        else
+            ln -sfn "$fetch_default" "$fetch_link"
+        fi
+    fi
+elif [ ! -e "$fetch_link" ]; then
+    mkdir -p "$(dirname "$fetch_link")"
+    if [[ "$choice" == swirldesk-sandline ]]; then
+        ln -s "$fetch_sandline" "$fetch_link"
+    else
+        ln -s "$fetch_default" "$fetch_link"
+    fi
 fi
 
 # Waybar
@@ -87,11 +129,22 @@ if [ -f "$selected/kitty/kitty.conf" ]; then
     ln -sf "$selected/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
 fi
 
-# Theme-specific icon overlay. FIELD only overrides a small set of place/device
-# icons and inherits all other icons from Papirus/Adwaita.
-if [ -d "$selected/icons/SwirlDesk-FIELD" ]; then
-    mkdir -p "$HOME/.local/share/icons"
-    ln -sfn "$selected/icons/SwirlDesk-FIELD" "$HOME/.local/share/icons/SwirlDesk-FIELD"
+# Register selected overlay without deleting other themes or private icons.
+icon_theme="$(sed -n 's/^gtk-icon-theme-name=//p' "$selected/gtk/settings.ini" | head -n1)"
+icon_ready=1
+if [[ "$icon_theme" =~ ^SwirlDesk-(FIELD|MATRIX|DEBIAN|GRAPHITE|SANDLINE)$ ]]; then
+    icon_source="$selected/icons/$icon_theme"
+    icon_link="$HOME/.local/share/icons/$icon_theme"
+    if [ ! -f "$icon_source/index.theme" ]; then
+        icon_ready=0
+    elif [ -e "$icon_link" ] || [ -L "$icon_link" ]; then
+        if [ "$(readlink -f "$icon_link")" != "$icon_source" ]; then icon_ready=0; fi
+    else
+        mkdir -p "$HOME/.local/share/icons" && ln -s "$icon_source" "$icon_link" || icon_ready=0
+    fi
+    if [ "$icon_ready" = 0 ]; then
+        notify-send 'SwirlDesk Icons' "Icon-Theme fehlt oder ist lokal angepasst: $icon_theme" || true
+    fi
 fi
 
 # GTK
@@ -112,24 +165,43 @@ elif [ -L "$HOME/.config/gtk-4.0/gtk.css" ] && readlink -f "$HOME/.config/gtk-4.
     rm -f "$HOME/.config/gtk-4.0/gtk.css"
 fi
 
-# MATRIX icon integration: synchronize GTK's GSettings only for MATRIX transitions.
-# Other themes retain their pre-existing behavior outside those transitions.
-if [ "$choice" = "swirldesk-matrix" ] || [ "$previous_theme" = "swirldesk-matrix" ]; then
-    if [ -f "$selected/gtk/settings.ini" ] && command -v gsettings >/dev/null 2>&1; then
-        matrix_icon_theme="$(sed -n 's/^gtk-icon-theme-name=//p' "$selected/gtk/settings.ini" | head -n1)"
-        if [ -n "$matrix_icon_theme" ]; then
-            gsettings set org.gnome.desktop.interface icon-theme "$matrix_icon_theme" 2>/dev/null || true
-        fi
+# Synchronize the desktop icon preference for every theme, including reselection.
+if [ "$icon_ready" = 1 ] && [ -n "$icon_theme" ] && command -v gsettings >/dev/null 2>&1; then
+    if ! gsettings set org.gnome.desktop.interface icon-theme "$icon_theme" 2>/dev/null; then
+        notify-send 'SwirlDesk Icons' 'GSettings konnte nicht synchronisiert werden' || true
     fi
 fi
 
-# Starship prompt (theme-specific). When leaving a theme that owns the symlink,
-# remove it so Starship falls back to its normal/default configuration.
+# Sync GTK theme and dark appearance for browser/toolkit consumers.
+if [ -x "$HOME/.config/swirldesk/scripts/gtk-theme-sync.sh" ]; then
+    "$HOME/.config/swirldesk/scripts/gtk-theme-sync.sh" >/dev/null 2>&1 || notify-send 'SwirlDesk GTK' 'GTK-Einstellungen konnten nicht synchronisiert werden' || true
+fi
+
+# Only explicitly registered, hash-verified Firefox profile copies are updated.
+if [ -x "$HOME/.config/swirldesk/bin/swirl-firefox" ]; then
+    "$HOME/.config/swirldesk/bin/swirl-firefox" sync >/dev/null 2>&1 || notify-send 'SwirlDesk Firefox' 'CSS nicht synchronisiert; swirl-firefox sync prüfen' || true
+fi
+
+# Only change an absent or precisely recognized project-owned Starship link.
+starship_link="$HOME/.config/starship.toml"
+starship_managed=0
+if [ -L "$starship_link" ]; then
+    starship_target=$(readlink -f -- "$starship_link")
+    if [[ $(readlink -- "$starship_link") == "$CURRENT_THEME_LINK/starship/starship.toml" ]]; then starship_managed=1; fi
+    for t in field matrix sandline debian graphite; do
+        if [[ "$starship_target" == "$THEMES_DIR/swirldesk-$t/starship/starship.toml" ]]; then starship_managed=1; fi
+    done
+fi
 if [ -f "$selected/starship/starship.toml" ]; then
-    mkdir -p "$HOME/.config"
-    ln -sfn "$selected/starship/starship.toml" "$HOME/.config/starship.toml"
-elif [ -L "$HOME/.config/starship.toml" ] && readlink -f "$HOME/.config/starship.toml" | grep -q '/swirldesk/themes/'; then
-    rm -f "$HOME/.config/starship.toml"
+    if [[ "$starship_managed" == 1 ]]; then
+        ln -sfnT -- "$selected/starship/starship.toml" "$starship_link"
+    elif [[ ! -e "$starship_link" && ! -L "$starship_link" ]]; then
+        ln -s -- "$selected/starship/starship.toml" "$starship_link"
+    else
+        notify-send 'SwirlDesk' 'Private Starship-Konfiguration bleibt erhalten' || true
+    fi
+elif [[ "$starship_managed" == 1 ]]; then
+    rm -f -- "$starship_link"
 fi
 
 # MATRIX wallpaper transition: keep the pre-MATRIX wallpaper for themes without a default.
@@ -208,6 +280,12 @@ EOF
 fi
 
 hyprctl reload 2>/dev/null
+# Explicit runtime application after reload, including restoring the next theme.
+if [[ "$choice" == swirldesk-sandline || "$previous_theme" == swirldesk-sandline ]]; then
+    if [[ -x "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" ]]; then
+        "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" apply >/dev/null 2>&1 || notify-send 'SwirlDesk' 'Cursor-Anwendung nicht bestätigt' || true
+    fi
+fi
 
 pkill -x dunst 2>/dev/null || true
 "$HOME/.config/swirldesk/scripts/dunst-start.sh" >/dev/null 2>&1 || true

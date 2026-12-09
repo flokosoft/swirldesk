@@ -56,6 +56,20 @@ def equivalent_field_alias(rel, src, dst):
     except (OSError,RuntimeError,ValueError):
         return False
 
+def preserve_ssc_browser_binding(rel, src, dst):
+    # Preserve exactly the SSC browser wrapper override on the current keybinds.
+    # Any other change, older monitor bindings or symlink still conflicts.
+    if rel != 'hypr/conf/keybinds.conf' or dst.is_symlink() or not dst.is_file() or src.is_symlink():
+        return False
+    try:
+        canonical = src.read_bytes()
+        original = b'$browser = firefox\n'
+        replacement = b'$browser = /usr/local/bin/ssc-firefox\n'
+        return canonical.count(original) == 1 and dst.read_bytes() == canonical.replace(original, replacement, 1)
+    except OSError:
+        return False
+
+
 def equivalent_field_workspace_fix(rel, src, dst):
     # Accept only the already applied, semantically identical FIELD hotfix.
     # Other local changes (including different workspace preferences) conflict.
@@ -76,7 +90,7 @@ def equivalent_field_workspace_fix(rel, src, dst):
 def run(*args): subprocess.run(args,check=True)
 def deps(enable_backports):
     if not Path('/etc/debian_version').exists(): raise RuntimeError('Nur Debian wird unterstützt.')
-    core='hyprland hyprlock hypridle waybar fuzzel dunst kitty swaybg python3 python3-gi python3-gi-cairo gir1.2-gtk-3.0 gir1.2-gtklayershell-0.1 swayidle pulseaudio-utils jq socat papirus-icon-theme adwaita-icon-theme fontconfig'.split()
+    core='hyprland hyprlock hypridle waybar fuzzel dunst kitty swaybg python3 python3-gi python3-gi-cairo gir1.2-gtk-3.0 gir1.2-gtklayershell-0.1 swayidle pulseaudio-utils jq socat papirus-icon-theme adwaita-icon-theme fontconfig libglib2.0-bin gsettings-desktop-schemas dconf-gsettings-backend'.split()
     run('sudo','apt-get','update')
     # Respect configured package sources. Use configured Debian backports for Hyprland if available.
     suite='trixie-backports'
@@ -100,7 +114,7 @@ def deps(enable_backports):
     opt=[s.strip() for s in (ROOT/'packages/debian.txt').read_text().splitlines() if s.strip() and not s.lstrip().startswith('#')]
     excluded={'greetd','tuigreet','unrar','nwg-displays','xfsettingsd'}
     failed=[]
-    for p in dict.fromkeys(opt+['xdg-desktop-portal-hyprland','xdg-desktop-portal-gtk','libglib2.0-bin','policykit-1-gnome','util-linux','firefox-esr']):
+    for p in dict.fromkeys(opt+['xdg-desktop-portal-hyprland','xdg-desktop-portal-gtk','libglib2.0-bin','policykit-1-gnome','util-linux','firefox-esr','qt5ct','qt6ct','starship']):
         if p in core or p in excluded: continue
         if subprocess.run(['sudo','apt-get','install','-y',p]).returncode: failed.append(p)
     if failed: print('WARN optionale Pakete nicht installiert: '+', '.join(failed))
@@ -116,14 +130,18 @@ def links():
         out[HOME/'.config'/version/'settings.ini']=current/'gtk/settings.ini'
         css=current/('gtk/gtk-3.css' if version=='gtk-3.0' else 'gtk/gtk-4.css')
         if css.is_file(): out[HOME/'.config'/version/'gtk.css']=css
-    if (current/'starship/starship.toml').is_file(): out[HOME/'.config/starship.toml']=current/'starship/starship.toml'
+    if (current/'starship/starship.toml').is_file(): out[HOME/'.config/starship.toml']=current.resolve()/'starship/starship.toml'
     out[HOME/'.config/hypr/hyprlock.conf']=current/'hyprlock/hyprlock.conf' if (current/'hyprlock/hyprlock.conf').is_file() else t/'hypr/hyprlock.conf'
     for rel in ('hypr/hyprland.conf','hypr/hypridle.conf','fastfetch/config.jsonc'):
         out[HOME/'.config'/rel]=t/rel
     for p in (t/'hypr/conf').glob('*.conf'): out[HOME/'.config/hypr/conf'/p.name]=p
+    if (current/'fastfetch/config.jsonc').is_file(): out[HOME/'.config/fastfetch/config.jsonc']=current/'fastfetch/config.jsonc'
     out[HOME/'.zshrc']=t/'zsh/.zshrc'
-    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field')]:
+    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field'),('SwirlDesk-SANDLINE','swirldesk-sandline'),('SwirlDesk-DEBIAN','swirldesk-debian'),('SwirlDesk-GRAPHITE','swirldesk-graphite')]:
         out[HOME/'.local/share/icons'/name]=t/'themes'/theme/'icons'/name
+    cursor='SwirlDesk-Sandline-Cursors'
+    out[HOME/'.local/share/icons'/cursor]=t/'themes/swirldesk-sandline/cursors'/cursor
+    out[HOME/'.icons'/cursor]=t/'themes/swirldesk-sandline/cursors'/cursor
     return out
 
 def main():
@@ -144,6 +162,7 @@ def main():
         old=signature(dst)
         if exists(dst) and old is None: conflicts.append(rel+' (kein regulärer Dateityp)');continue
         if a.upgrade and exists(dst) and protected(rel) and rel not in MONITOR_MIGRATION: kept.append(rel);continue
+        if a.upgrade and preserve_ssc_browser_binding(rel, src, dst): kept.append(rel+' (SSC Firefox wrapper retained)');continue
         if a.upgrade and rel=='packages/debian.txt' and dst.is_file() and not dst.is_symlink():
             kept.append(rel);continue
         if a.upgrade and rel in FIELD_ALIASES and dst.is_symlink():
@@ -185,6 +204,9 @@ def main():
     if not inplace and signature(md)!=signature(MANIFEST):
         if not within(md,TARGET) or (exists(md) and not md.is_file()) or md.is_symlink(): conflicts.append('master/manifest.json')
         else: plan.append((MANIFEST,md,signature(md)))
+    # Install new include targets before the live main compositor config; retire
+    # old paths only afterwards. Write the new manifest last.
+    plan.sort(key=lambda item: 3 if item[1]==md else 2 if item[0] is None else 1 if item[1]==TARGET/'hypr/hyprland.conf' else 0)
     print(f'{len(plan)} Dateien zu installieren/aktualisieren; {len(kept)} lokale Konfigurationsdateien geschützt.')
     for p in kept: print('KEEP',p)
     for p in aliases: print('KEEP ALIAS',p)
@@ -233,7 +255,7 @@ def main():
         if not src.exists(): print('WARN Quelle fehlt',src);continue
         if exists(dst):
             if dst.is_symlink() and dst.resolve()==src.resolve(): continue
-            if a.upgrade or dst.is_dir() or dst.is_symlink(): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
+            if a.upgrade or dst.is_dir() or dst.is_symlink() or dst in (HOME/'.config/starship.toml', HOME/'.local/share/icons/SwirlDesk-Sandline-Cursors', HOME/'.icons/SwirlDesk-Sandline-Cursors'): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
             b=backup/'home'/dst.relative_to(HOME);b.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(dst,b);dst.unlink()
         dst.parent.mkdir(parents=True,exist_ok=True);dst.symlink_to(src)
     wall=HOME/'Bilder/Wallpapers';wall.mkdir(parents=True,exist_ok=True)

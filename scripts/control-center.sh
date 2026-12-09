@@ -11,4 +11,7 @@ fi
 if [ "$THEME" = "swirldesk-matrix" ]; then
     exec bash "$ROOT/themes/swirldesk-matrix/control/open.sh"
 fi
+if [ "$THEME" = "swirldesk-sandline" ]; then
+    exec "$ROOT/scripts/sandline-control-open.sh"
+fi
 exec "$ROOT/scripts/control-center-fallback.sh"

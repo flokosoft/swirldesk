@@ -1,3 +1,55 @@
+## 1.4.0 — release preparation (2026-12-09)
+
+Base: verified RC1 archive SHA256 `cdd3e0b9fdac7eb5ec0984393d3e16ce1e009458e16564b80aead20f78a8c442`. Maintainer reported 21/21 successful live acceptance checks (including Qt5/Qt6, all five themes, monitor dock/mobile, SSC Firefox, all three widgets, login and lock). This is user-reported, not an independently witnessed system run. No runtime, package-list, artwork or installer changes; only version, public-facing documentation and regenerated manifest. Historical first-name references generalized for publication. Feature freeze continues. Prepared source is not published or cleared for redistribution; no project LICENSE in supplied archive, historical assets need provenance and permission review, current GitHub HEAD not independently retrievable. Pristine Debian APT and independent resource benchmarks remain unverified. See PUBLICATION.md and ASSET_REVIEW.md. Original 1.3.1 Git archive identifies commit `a21316f4fe1234d96e58ffd93b934ca20924abdb`; reconcile remote via SSH before importing. No force push or history rewrite. All earlier entries are historical.
+
+## 1.4.0-rc.1 — feature freeze / quality assurance (2026-12-09)
+
+Exact SHA256-verified TEST 9-HF2 archive; user confirmed the Notes color fix. SANDLINE general GTK3/GTK4 accent controls and music checkbox styled, complete-theme-only menu, include-safe installer ordering. No new functionality, dependencies, data schema, other four theme assets, artwork, Firefox/SSC, greeter or monitor rule changes. See [RC1 audit](RC1_AUDIT.md) for current test results, limitations and live acceptance. Prior entries describe historical releases; do not treat old next-step notes as current. Final release is blocked on live acceptance, Qt/fresh APT checks or explicit scope decisions, and publication review. Remote HEAD unavailable; no push.
+
+## 1.4.0-test.6-HF3 — Firefox local copy and tab contrast (2026-12-09)
+
+Exact SHA256-verified HF2-PNG2 baseline. User approved PNG Fastfetch and wallpaper; Firefox local CSS test made menus appropriate after manual dark appearance, with poor active-tab contrast. User subsequently approved the manual CSS fine-tuning. All five browser palettes now have explicit readable selected/visuallyselected tabs, accent line and muted inactive labels; SANDLINE adopts warm graphite browser chrome. Firefox's own dark appearance preference remains manual; webpage colors (including ChatGPT) are not controlled. No changes to SSC, Firefox security preferences, user.js, prefs.js, browser policies, Firefox process lifecycle, PNG assets, monitor rules or greeter.
+
+New local-copy CLI: `swirl-firefox enable PROFILE` creates an owned profile-local CSS or migrates the exact HF2 symlink; `adopt PROFILE` explicitly backs up an existing regular private CSS before replacing it; `status PROFILE` checks registration and content checksum; `sync` refreshes explicitly registered, unchanged copies from the selected theme at theme selection/login; `disable PROFILE` removes only recognized CSS, leaves backups for manual restoration. Registry under SwirlDesk state, never shipped; no profile scan, no automatic conversion of private CSS. No additional packages. See FIREFOX.md. User must close Firefox before enable/adopt/disable, retain the enabled custom stylesheet preference, and restart after theme changes. Existing manual dark setting remains intact. GitHub HEAD unavailable; no push. Next: live test Firefox ESR + SSC, all-theme changes and re-login; then TEST 7 system monitor. Qt and full regression still open. Historical statements below describe earlier releases, not current behavior.
+
+## 1.4.0-test.6-HF2-PNG2 — SANDLINE wallpaper (2026-12-09)
+
+Exact SHA256-verified PNG1 baseline. The maintainer approved the live Fastfetch PNG appearance and requested a matching desktop wallpaper. Replace only the managed SANDLINE default `wallpapers/Sandline/dune-horizon.jpg` with the newly generated desert artwork, converted from the original 1672x941 PNG to 2560x1440 JPEG (resampled, not native 1440p). Keep its path so SANDLINE theme selection, saved managed wallpaper path, and Hyprlock use the replacement without config edits. Installer backs up the old managed file; existing personal copies under Bilder/Wallpapers and custom wallpaper state are not overwritten. Re-select SANDLINE to refresh the running swaybg; existing fill mode may crop on 16:10. Fastfetch image, Firefox/SSC, other themes, monitor config and greeter unchanged. Firefox HF3 still open. No remote push. Local graphical desktop and lock-screen verification remain pending.
+
+## 1.4.0-test.6-HF2-PNG1 — SANDLINE PNG visual test
+
+Focused build from exact verified HF2. Approved desert artwork is a local transparent PNG, with real Fastfetch data and automatic `swirlfetch` image selection in local Kitty. All text configurations remain unchanged, and non-Kitty/explicit calls fall back to text. See `docs/SANDLINE_PNG.md`. Seven targeted tests and exact HF2 dry-run/upgrade/repeat passed; SSC keybind, private environment and Firefox CSS preserved. Visual live test pending. Firefox HF3 remains open, no SSC or Firefox-profile changes. No new dependencies or remote push.
+
+## 2026-12-09 — 1.4.0-test.6
+
+## 1.4.0-test.6-HF1 — 2026-12-09
+
+The maintainer reported TEST 6 SANDLINE cursor falling back to Hyprland's blue cursor. Adwaita worked; the installed local-share symlink and XCursor file were present. The additional `~/.icons/SwirlDesk-Sandline-Cursors` symlink to the existing local-share link fixed the cursor. User confirmed it also appeared after logging in again and moving over Waybar. This is user live feedback for the manual fix, not a live test of HF1 or of all TEST 6 features.
+
+HF1 uses the exact SHA256-verified TEST 6 source. Installer and registration helper now support both icon locations, preserving equivalent chained aliases and private conflicting files. Both destinations are checked by the runtime helper before creating either link. The managed Hyprland configuration loads the theme cursor after common environment defaults; local environment.conf, monitor rules, SSC keybind and all cursor assets remain unchanged. Existing login initialization is retained and failures logged in startup.log. No native Hyprcursor, additional packages, greeter changes, or system configuration changes. Other themes retain their declared cursor assets; all-theme runtime switching and new-app environment propagation still need live testing. Existing sessions may retain cached pointer surfaces until a client requests a new cursor; relogin is recommended. Customized main Hyprland includes remain protected by the installer conflict guard.
+
+Validation: six isolated cursor hotfix tests and seven session lifecycle tests passed. Exact TEST 6 dry-run, upgrade and repeat passed as nobody both with and without the manual alias, retaining private environment, monitor rule and SSC wrapper. Source integrity checked. Graphical Hyprland/GTK/Qt and full regression suite not run for HF1. GitHub HEAD unavailable (DNS failure); no push. Next: confirm HF1 and cursor across all themes, then TEST 7 system monitor. Qt live tests remain open unless separately confirmed.
+
+TEST 6: original cursor, Starship and optional Qt palette configuration via Control Center. See SANDLINE_DESIGN.md for upgrade, limits and tests.
+
+# 1.4.0-test.2 — SSC Firefox compatibility (2026-12-09)
+
+Owner dry-run on test.1 stopped without changes: local keybinds.conf differs only in `$browser = /usr/local/bin/ssc-firefox` instead of `$browser = firefox`. Preserve this exact byte-level variation on upgrade, without modifying the default source binding. Other unknown edits, symlinks and obsolete monitor configurations still trigger the existing guards. No SSC, theme, monitor or system changes. Next: source doctor, dry-run, upgrade only without conflicts, verify wrapper binding, select SANDLINE and test visually. GitHub HEAD not independently verified; no push.
+
+---
+
+# SwirlDesk 1.4.0-test.1 — SANDLINE Core
+
+2026-12-09 · TEST, not production-approved. Base: supplied 1.3.1 archive, commit comment a21316f4fe1234d96e58ffd93b934ca20924abdb; original source doctor 530/530. Current remote HEAD could not be independently retrieved.
+
+Fifth selectable desktop theme: `swirldesk-sandline`. Own 21-line, three-color text dune Fastfetch logo and real Fastfetch modules, Kitty, native Fuzzel, Waybar, Hyprland decorations, Dunst, GTK3/4 CSS, small icon overlay, Hyprlock, and original procedural landscape wallpaper. Use Super+Shift+T. Existing active theme remains selected on upgrade; normal session startup and monitor configuration remain unchanged. No new package, root action, service or dependency introduced. SANDLINE uses existing generic Control Center. Existing greeter untouched: AUTO currently falls back to FIELD for SANDLINE; fixed palette remains unchanged. Qt, notes, desktop widgets and dedicated login palette are later phases. No actual graphical session validation; Fastfetch installed-version compatibility needs live test.
+
+Fastfetch dispatch: `swirlfetch` and managed `~/.config/fastfetch/config.jsonc` link switch with theme; private standalone file or external link preserved. Nerd Font icons require existing font; fallback: `fastfetch --config ~/.config/swirldesk/themes/swirldesk-sandline/fastfetch/plain.jsonc`. New Kitty windows and newly started GTK apps are the intended first validation. No autostart windows.
+
+Upgrade: separate extracted source, normal user, `./bin/swirldesk-doctor --source`, `./install.sh --upgrade --no-packages --dry-run`, then only if no conflict `./install.sh --upgrade --no-packages`. Keep prior archive and private backup. Switch back to previous theme via Super+Shift+T if appearance is wrong. Do not copy over installed tree or force conflicts.
+
+---
+
 # SwirlDesk 1.3.1 — Hyprland Only (2026-12-06)
 
 Cumulative release since 1.1.2: repaired GRAPHITE theme, shared Nord wallpaper for DEBIAN/GRAPHITE, four optional greetd palettes and AUTO/fixed login theme, Hyprland-only source, Dunst busctl readiness, portal session synchronization and ordered logout/start-limit recovery. Owner reports 1.3.1 working and requested publication. Normal logout and immediate portal readiness in the next session are confirmed in the log. Runtime identical to the tested archive. Use the standard dry-run upgrade; no automatic APT purge or greeter reinstall. Known limitations: one graphical session per user; abnormal compositor exit and fully integrated systemd/UWSM lifecycle not covered; full fresh APT and live graphical test matrix incomplete. Historical overlays are not supported; see VALIDATION for legacy test failures. Publication not yet performed.
@@ -49,3 +101,43 @@ Based on uploaded Git commit plus confirmed local v0.2 migration. Native monitor
 First consolidated SwirlDesk master baseline: Debian, Graphite, FIELD and MATRIX, with optional Plasma editions for FIELD and MATRIX. All historical MATRIX integrations through 0.9.1 and FIELD Plasma 0.9.3.7 are pre-applied. One installer for fresh/upgrade; protected local configuration, known historical signatures, dry-run, backup journal and RC2 FIELD alias correction. New `swirldesk-doctor` inventories installation without making changes. Source packages deliberately omit bundled fonts, credentials, runtime data and Git history.
 
 RC2 dry-run and real upgrade were reported successful on ThinkPad T14. This final release adds documentation/inventory tooling only, not desktop or installer behavior changes. Fresh real Debian/APT install, full new Plasma activation and final 1.0.0 live upgrade remain pending. Hyprland >=0.53 configuration expected; Plasma tray patch version-sensitive. Waybar 0.12 tray pixmap limits remain. See README and VALIDATION for scope. Review asset rights before public distribution. No GitHub push/tag has been performed by the assistant.
+
+
+## 1.4.0-test.4 — 2026-12-09
+Supersedes flawed TEST 3; based on exact TEST 2, not reconstructed 1.3.1. Preserve SSC wrapper, SANDLINE wallpaper/lock/Fastfetch and monitor profiles. Fastfetch hex colors replaced by equivalent ANSI RGB. All five themes synchronize icon selection; new Debian/Graphite place/device overlays; existing FIELD/MATRIX retained. Greetd SANDLINE is optional and separately installed via greet-theme-install.sh check/install; no PAM/config/session/service change. Existing fixed mode retained. TEST 3 is not a supported upgrade baseline; conflicts must stop. No graphical or real greetd validation.
+
+
+## 1.4.0-test.5 (2026-12-09)
+TEST 4 user-confirmed 8/8 core checks. Exact TEST 4 baseline; native SANDLINE Control Center added with read-only telemetry and delegated actions, theme-scoped window rule and three GSettings dependencies. No SSC, monitor logic, greetd or existing theme asset changes. See SANDLINE.md and VALIDATION.md. Graphical live test pending; no GitHub push. Next: live test control center and then Qt/cursor/prompt.
+
+
+## 1.4.0-test.6-HF2 — 2026-12-09
+User confirmed TEST 4 (8/8) and TEST 5 (10/10) live checks; TEST 6 manual cursor alias fixed the cursor after relogin/pointer update, not an explicit HF1 live acceptance. User reports white Firefox system theme and blue context menus and requested all five Firefox palettes. Exact verified HF1 baseline; no remote HEAD available. New optional `swirl-firefox` profile-specific symlink (explicit opt-in only) loads the active theme's local UI stylesheet on Firefox restart. No prefs.js/user.js/policy/SSC changes, no automatic browser process actions, no extension or signing changes. Existing CSS and foreign links refused. GTK per-theme environment include follows general defaults; GSettings GTK theme and dark appearance sync on selection/login. DEBIAN/GRAPHITE add menu/selection GTK CSS; local environment file kept but GTK_THEME superseded by active theme. See FIREFOX.md for activation, undo, sandbox and Firefox-version caveats. Live Firefox/GTK tests, Qt tests and full regression still open; next TEST 7 system monitor after live acceptance.
+
+
+## 1.4.0-test.7 — SANDLINE System Monitor
+
+Baseline: exact SHA256-verified 1.4.0-test.6-HF3 archive. The maintainer reported Firefox now fits (positive live feedback, not separate validation of every theme or SSC security property). PNG Fastfetch and wallpaper retained. Qt live check remains open. GitHub URL could not be opened; no remote HEAD verification or push.
+
+New native GTK3/Cairo on-demand system monitor (`swirl-system`): CPU counter deltas, RAM MemAvailable, physical network RX/TX byte counter deltas, root filesystem usage, selected CPU hwmon/thermal sensor, battery/AC and uptime. 60 bounded samples at approximately one second, graphs reset on reopening, gap for missing data, network graph auto-scales. No logging of telemetry, network calls, background service or autostart. GTK application ID enables single instance in a normal D-Bus session; closing/Escape or switching away from SANDLINE ends the application. Movable floating window, no workspace pinning. SANDLINE Waybar CPU/RAM/disk left-click opens it; right-click retains btop. Overview of native Control Center adds a separate launcher and retains btop. Existing package core already includes GTK3 and python3-gi-cairo; on no-packages upgrades install missing packages manually if needed. Other themes, monitor config, session, greeter, SSC and Firefox unchanged. No writes to /proc or /sys. Network totals include physical interfaces only, no tunnel/bridge double-counting; unsupported sensors show N/A. No CPU/GPU process management. Next: live test system monitor, then TEST 8 music widget.
+
+
+## 1.4.0-test.8 — SANDLINE Music
+
+TEST 8: open SANDLINE Music via Waybar ♫, Control Center Audio, or swirl-music. SONE supports MPRIS; actual runtime to be confirmed. See SANDLINE_MUSIC.md. Upgrade from TEST 7 with no-packages dry run first; no greeter reinstall.
+
+## 1.4.0-test.9 — SANDLINE Notes & Tasks (2026-12-09)
+
+TEST 8 user-confirmed 13/13 live checks with SONE. TEST 9 uses the exact SHA256-verified TEST 8 archive; remote GitHub HEAD unavailable, no push. New on-demand GTK3 notes/tasks editor via `swirl-notes`, SANDLINE Waybar and Control Center; floating window, local SQLite v1 outside managed config, autosave, categories/search, pinned entries, task completion, Markdown source and non-overwriting export. No new package, network, sync or background service. Other four themes, SONE controller, system monitor, Fastfetch artwork, wallpaper, SSC and Firefox untouched. See SANDLINE_NOTES.md. Next: TEST 9 live check, then RC regression, including Qt and all five themes.
+
+## 1.4.0-test.9-HF1 — Notes view-switch fix (2026-12-09)
+
+User reported that clicking Aufgaben returned to Notizen in TEST 9. Native GTK3 signal test reproduced `Gtk.ToggleButton.set_active()` emitting `clicked`, causing recursive view changes in the original handler. The two view selectors are now ordinary GTK buttons with an explicit `view-active` CSS class, driven by `kind`; switching saves pending edits first, failed saves retain the existing view, and clicking the already active view is a no-op. No database schema, data path, widget launcher, theme, package or security changes. Exact SHA256-verified TEST 9 archive is the baseline. Five new view tests (including actual GTK3 button signals via ctypes/Xvfb) and twelve existing notes tests passed. Full PyGObject application UI is not tested here; user live check required before RC. No remote HEAD verification or push for this isolated hotfix.
+
+HF1 upgrade validation: exact TEST 9 dry-run, upgrade and repeat as unprivileged user passed; existing SQLite note and completed task byte-identical, SSC keybind, private config and art retained. Source doctor 739/739.
+
+## 1.4.0-test.9-HF2 — Notes checkbox colors (2026-12-09)
+
+The maintainer confirmed HF1 view switching works and reported blue task checkboxes. Exact SHA256-verified HF1 archive used. Notes application CSS now explicitly styles the GTK3 `checkbutton check` node: coyote border for unchecked, sand fill and dark native check mark for checked, hover/focus and muted disabled states, plus indeterminate state. Scope is `.sand-notes` only (including Anheften, Erledigt and Erledigte ausblenden); no global GTK palette, data/schema, installer logic, dependencies or other widget changes. Native GTK3 CSS parsing and pixel checks passed under Xvfb with Adwaita and Adwaita-dark for unchecked, checked and disabled states. 12 SQLite/export and 5 view-switch tests passed. Full PyGObject application and actual Hyprland display remain untested; hover/focus not independently rendered. No remote HEAD check or push for this isolated change. Next: user confirms colors, then RC1 and outstanding full regression/Qt live checks.
+
+HF2 upgrade verification: exact HF1 dry-run, upgrade and repeat as nobody passed; SQLite database byte-identical; SSC, private config, other themes and art retained. Source doctor 741/741.

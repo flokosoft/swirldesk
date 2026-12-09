@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Explicit opt-in; never rewrite Qt settings or global environment.
+set -eu
+ROOT="$HOME/.config/swirldesk"
+usage() { echo 'Usage: swirl-qt configure 5|6 | swirl-qt run 5|6 PROGRAM [ARGS...]' >&2; exit 2; }
+[[ $# -ge 2 ]] || usage
+mode=$1; version=$2; shift 2
+case "$version" in 5|6) ;; *) usage ;; esac
+plugin="qt${version}ct"
+case "$mode" in
+    configure)
+        [[ $# == 0 ]] || usage
+        command -v "$plugin" >/dev/null || { echo "Install $plugin first." >&2; exit 1; }
+        base="${XDG_CONFIG_HOME:-$HOME/.config}/$plugin/colors"
+        source="$ROOT/themes/swirldesk-sandline/qt/qt${version}.conf"
+        dest="$base/SwirlDesk-SANDLINE.conf"
+        if [[ -e "$dest" || -L "$dest" ]]; then
+            [[ -f "$dest" && ! -L "$dest" ]] && cmp -s "$source" "$dest" || { echo 'Private palette exists; not overwritten.' >&2; command -v notify-send >/dev/null && notify-send 'SwirlDesk Qt' 'Vorhandene Palette bleibt erhalten' || true; exit 1; }
+        else
+            mkdir -p -- "$base"; (set -o noclobber; cat -- "$source" > "$dest")
+        fi
+        exec env QT_QPA_PLATFORMTHEME="$plugin" "$plugin"
+        ;;
+    run)
+        [[ $# -ge 1 ]] || usage
+        if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null || true) == swirldesk-sandline ]]; then
+            command -v "$plugin" >/dev/null || { echo "Install $plugin first." >&2; exit 1; }
+            exec env QT_QPA_PLATFORMTHEME="$plugin" "$@"
+        fi
+        exec "$@"
+        ;;
+    *) usage ;;
+esac

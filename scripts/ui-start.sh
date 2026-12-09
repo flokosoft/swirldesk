@@ -13,6 +13,18 @@ MODE=${1:-ensure}
 if [[ $MODE == login ]]; then
     STATE="${XDG_STATE_HOME:-$HOME/.local/state}/swirldesk"
     mkdir -p "$STATE"
+    # Reapply SANDLINE cursor on a new session, without changing local env files.
+    if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null || true) == swirldesk-sandline ]]; then
+        if ! "$ROOT/scripts/sandline-cursor.sh" apply >>"$STATE/startup.log" 2>&1; then
+            printf '[%s] SANDLINE cursor activation failed (check links)\n' "$(date -Is)" >>"$STATE/startup.log"
+        fi
+    fi
+    if ! "$ROOT/scripts/gtk-theme-sync.sh" >>"$STATE/startup.log" 2>&1; then
+        printf '[%s] GTK appearance synchronization failed\n' "$(date -Is)" >>"$STATE/startup.log"
+    fi
+    if [[ -x "$ROOT/bin/swirl-firefox" ]] && ! "$ROOT/bin/swirl-firefox" sync >>"$STATE/startup.log" 2>&1; then
+        printf '[%s] Firefox CSS synchronization failed (private CSS retained)\n' "$(date -Is)" >>"$STATE/startup.log"
+    fi
     # Keep one portal initialization ahead of both potential Waybar starters.
     # A timeout is logged, not fatal to the login.
     "$ROOT/scripts/session-portal.sh" >>"$STATE/startup.log" 2>&1 || true

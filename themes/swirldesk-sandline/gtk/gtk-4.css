@@ -1,0 +1,70 @@
+/* SwirlDesk SANDLINE // GTK4 v0.5 */
+@define-color sandline_bg #272825;
+@define-color sandline_surface #30312e;
+@define-color sandline_surface2 #383934;
+@define-color sandline_text #e8e4da;
+@define-color sandline_muted #b1a99a;
+@define-color sandline_coyote #a68a64;
+@define-color sandline_khaki #d2b48c;
+
+window, .background { background-color: @sandline_bg; color: @sandline_text; }
+headerbar {
+    background: @sandline_surface;
+    color: @sandline_text;
+    border-bottom: 1px solid alpha(@sandline_coyote, 0.34);
+    box-shadow: none;
+}
+button {
+    background: transparent;
+    color: @sandline_text;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    box-shadow: none;
+}
+button:hover { background: #45443d; border-color: alpha(@sandline_coyote, 0.38); }
+button:active, button:checked { background: #514638; border-color: @sandline_coyote; color: @sandline_khaki; }
+entry, searchentry {
+    background: #222321;
+    color: @sandline_text;
+    border: 1px solid alpha(@sandline_coyote, 0.34);
+    border-radius: 7px;
+}
+entry:focus, searchentry:focus { border-color: @sandline_coyote; }
+popover, menu { background: @sandline_surface; color: @sandline_text; border: 1px solid alpha(@sandline_coyote, 0.38); }
+selection { background-color: #705a43; color: @sandline_text; }
+.sidebar { background: #252623; color: @sandline_muted; }
+scrollbar slider { background-color: #71675b; border-radius: 7px; min-width: 5px; min-height: 5px; }
+scrollbar slider:hover { background-color: @sandline_coyote; }
+
+/* RC1: explicit accent states; do not inherit blue Adwaita indicators. */
+@define-color accent_color #d2b48c;
+@define-color accent_bg_color #a68a64;
+@define-color accent_fg_color #222321;
+check, radio {
+    background-image: none; background-color: #30312e;
+    color: #d2b48c; border: 1px solid #a68a64; box-shadow: none;
+}
+check { border-radius: 4px; }
+radio { border-radius: 50%; }
+check:checked, check:indeterminate, radio:checked {
+    background-image: none; background-color: #d2b48c;
+    border-color: #d2b48c; color: #222321; box-shadow: none;
+}
+check:hover, radio:hover { border-color: #d2b48c; }
+check:checked:hover, radio:checked:hover { background-color: #c4a47c; }
+check:disabled, radio:disabled { border-color: #71675b; color: #b1a99a; }
+check:checked:disabled, radio:checked:disabled, check:indeterminate:disabled {
+    background-color: #71675b; border-color: #71675b; color: #e8e4da;
+}
+switch { background-image: none; background-color: #49443a; border: 1px solid #71675b; box-shadow: none; color: #e8e4da; }
+switch:checked { background-image: none; background-color: #a68a64; border-color: #d2b48c; color: #222321; }
+switch slider { background-image: none; background-color: #e8e4da; border: 1px solid #71675b; box-shadow: none; }
+switch:checked slider { background-color: #222321; border-color: #222321; }
+switch:disabled { opacity: 0.55; }
+scale trough, progressbar trough { background-image: none; background-color: #49443a; border-color: #71675b; box-shadow: none; }
+scale highlight, progressbar progress { background-image: none; background-color: #a68a64; border-color: #a68a64; box-shadow: none; }
+scale slider { background-image: none; background-color: #d2b48c; border-color: #71675b; box-shadow: none; }
+scale:disabled { opacity: 0.55; }
+button:focus, checkbutton:focus check, radiobutton:focus radio, switch:focus, scale:focus slider { outline-color: #d2b48c; }
+entry selection, textview text selection { background-color: #705a43; color: #e8e4da; }
+row:selected { background-color: #514638; color: #e8e4da; }

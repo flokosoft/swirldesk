@@ -1,0 +1,70 @@
+/* SwirlDesk FIELD – local browser chrome only. No webpage rules. */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  :root {
+    color-scheme: dark !important;
+    --sd-bg: #0b0d0a;
+    --sd-surface: #181b15;
+    --sd-field: #11140f;
+    --sd-hover: #403b2a;
+    --sd-text: #d9d3c3;
+    --sd-accent: #a68a5b;
+    --sd-muted: #908a7c;
+    --sd-border: #b3a06d;
+    --lwt-accent-color: var(--sd-bg) !important;
+    --lwt-text-color: var(--sd-text) !important;
+    --toolbar-bgcolor: var(--sd-surface) !important;
+    --toolbar-color: var(--sd-text) !important;
+    --toolbar-field-background-color: var(--sd-field) !important;
+    --toolbar-field-color: var(--sd-text) !important;
+    --toolbar-field-border-color: var(--sd-border) !important;
+    --toolbar-field-focus-background-color: var(--sd-field) !important;
+    --toolbar-field-focus-color: var(--sd-text) !important;
+    --toolbar-field-focus-border-color: var(--sd-accent) !important;
+    --lwt-selected-tab-background-color: var(--sd-hover) !important;
+    --tab-selected-bgcolor: var(--sd-hover) !important;
+    --tab-selected-textcolor: var(--sd-text) !important;
+    --lwt-tab-text: var(--sd-text) !important;
+    --toolbarbutton-hover-background: var(--sd-hover) !important;
+    --toolbarbutton-active-background: var(--sd-hover) !important;
+    --arrowpanel-background: var(--sd-surface) !important;
+    --arrowpanel-color: var(--sd-text) !important;
+    --arrowpanel-border-color: var(--sd-border) !important;
+    --arrowpanel-dimmed: var(--sd-hover) !important;
+    --panel-background: var(--sd-surface) !important;
+    --panel-background-color: var(--sd-surface) !important;
+    --panel-color: var(--sd-text) !important;
+    --panel-border-color: var(--sd-border) !important;
+    --menuitem-hover-background-color: var(--sd-hover) !important;
+    --menuitem-hover-color: var(--sd-text) !important;
+    --autocomplete-popup-highlight-background: var(--sd-hover) !important;
+    --autocomplete-popup-highlight-color: var(--sd-text) !important;
+  }
+  #navigator-toolbox, #TabsToolbar { background-color: var(--sd-bg) !important; color: var(--sd-text) !important; }
+  #nav-bar, #PersonalToolbar { background-color: var(--sd-surface) !important; color: var(--sd-text) !important; }
+  .tabbrowser-tab .tab-background { background-color: var(--sd-surface) !important; border: 1px solid transparent !important; }
+  .tabbrowser-tab .tab-label, .tabbrowser-tab .tab-content { color: var(--sd-muted) !important; }
+  .tabbrowser-tab:not([selected="true"]):not([visuallyselected="true"]):hover .tab-background { background-color: var(--sd-hover) !important; }
+  .tabbrowser-tab:is([selected="true"], [visuallyselected="true"]) .tab-background { background-color: var(--sd-hover) !important; background-image: none !important; border-color: var(--sd-border) !important; box-shadow: inset 0 2px 0 var(--sd-accent) !important; }
+  .tabbrowser-tab:is([selected="true"], [visuallyselected="true"]) :is(.tab-label, .tab-content) { color: var(--sd-text) !important; font-weight: 600 !important; }
+  #main-window, #browser, #appcontent { background-color: var(--sd-bg) !important; }
+  toolbarbutton { color: var(--sd-text) !important; }
+  #urlbar-background, #searchbar { background-color: var(--sd-field) !important; }
+  #urlbar-input, #searchbar .searchbar-textbox { color: var(--sd-text) !important; }
+  #urlbar[focused] > #urlbar-background { border-color: var(--sd-accent) !important; }
+  .urlbarView-row[selected], .urlbarView-row:hover { background-color: var(--sd-hover) !important; color: var(--sd-text) !important; }
+  menupopup, panel {
+    color-scheme: dark !important;
+    --panel-background: var(--sd-surface) !important;
+    --panel-background-color: var(--sd-surface) !important;
+    --panel-color: var(--sd-text) !important;
+    --panel-border-color: var(--sd-border) !important;
+    --menuitem-hover-background-color: var(--sd-hover) !important;
+    --menuitem-hover-color: var(--sd-text) !important;
+  }
+  menupopup { appearance: none !important; background-color: var(--sd-surface) !important; color: var(--sd-text) !important; }
+  menupopup::part(arrowscrollbox), .menupopup-arrowscrollbox { background-color: var(--sd-surface) !important; color: var(--sd-text) !important; border-color: var(--sd-border) !important; }
+  menupopup > :is(menu,menuitem):not([disabled="true"])[_moz-menuactive="true"] { appearance: none !important; background-color: var(--sd-hover) !important; color: var(--sd-text) !important; }
+  menupopup > :is(menu,menuitem)[disabled="true"] { color: var(--sd-muted) !important; }
+  menuseparator { border-color: var(--sd-border) !important; }
+  panelview .subviewbutton:not([disabled="true"]):hover { background-color: var(--sd-hover) !important; }
+}

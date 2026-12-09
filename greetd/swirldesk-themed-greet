@@ -6,6 +6,7 @@ case "$selection" in
     auto:matrix|fixed:matrix) name=MATRIX; border=green; title=lightgreen; text=lightgreen; action=green; palette=vga ;;
     auto:debian|fixed:debian) name=DEBIAN; border=red; title=lightred; text=white; action=darkgray; palette=vga ;;
     auto:graphite|fixed:graphite) name=GRAPHITE; border=gray; title=white; text=white; action=darkgray; palette=vga ;;
+    auto:sandline|fixed:sandline) name=SANDLINE; border=yellow; title=lightyellow; text=white; action=darkgray; palette=/etc/greetd/swirldesk-sandline-vt-palette ;;
     *) name=FIELD; border=yellow; title=lightyellow; text=white; action=darkgray; palette=/etc/greetd/swirldesk-field-vt-palette ;;
 esac
 restore_palette() { if command -v setvtrgb >/dev/null 2>&1; then setvtrgb vga >/dev/null 2>&1 || true; fi; }

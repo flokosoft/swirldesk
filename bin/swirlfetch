@@ -3,4 +3,18 @@ ROOT="$HOME/.config/swirldesk"
 if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-matrix && -n ${HYPRLAND_INSTANCE_SIGNATURE:-} ]]; then
     exec "$ROOT/themes/swirldesk-matrix/session/fetch.sh" "$@"
 fi
-exec fastfetch --config "$HOME/.config/swirldesk/fastfetch/config.jsonc" "$@"
+if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-sandline ]]; then
+    fetchdir="$ROOT/themes/swirldesk-sandline/fastfetch"
+    # Only emit Kitty graphics into a local interactive Kitty terminal.
+    # Explicit arguments (including --pipe/--format/--logo) retain text behavior.
+    if [[ $# == 0 && -t 0 && -t 1 && -n ${KITTY_WINDOW_ID:-} && ${TERM:-} == xterm-kitty && -z ${TMUX:-}${STY:-}${SSH_CONNECTION:-} && -r "$fetchdir/desert.png" && ${SWIRLDESK_FETCH_TEXT:-0} != 1 ]]; then
+        cols=$(tput cols 2>/dev/null || true)
+        if [[ $cols =~ ^[0-9]+$ ]] && (( cols >= 72 )); then
+            width=24; height=12
+            if (( cols >= 96 )); then width=34; height=17; fi
+            exec fastfetch --config "$fetchdir/config.jsonc" --logo-type kitty-direct --logo "$fetchdir/desert.png" --logo-width "$width" --logo-height "$height"
+        fi
+    fi
+    exec fastfetch --config "$fetchdir/config.jsonc" "$@"
+fi
+exec fastfetch --config "$ROOT/fastfetch/config.jsonc" "$@"

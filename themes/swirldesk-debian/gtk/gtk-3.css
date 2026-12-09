@@ -1,0 +1,7 @@
+/* SwirlDesk DEBIAN GTK3 menu accents */
+@define-color theme_selected_bg_color #5f2a3b;
+@define-color theme_selected_fg_color #f4e8ef;
+menu, .menu, .context-menu { background-color: #211820; color: #f4e8ef; }
+menuitem:hover, menuitem:selected { background-color: #5f2a3b; background-image: none; color: #f4e8ef; }
+menuitem:disabled { color: #c8aebb; }
+selection { background-color: #5f2a3b; color: #f4e8ef; }

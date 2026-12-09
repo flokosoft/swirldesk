@@ -48,7 +48,7 @@ def main():
         try:
             name = (root/'state/current_theme_name').read_text().strip()
             active = root/'state/current_theme'
-            if name not in ('swirldesk-debian','swirldesk-graphite','swirldesk-field','swirldesk-matrix') or not active.is_symlink() or not active.is_dir() or active.resolve() != root/'themes'/name:
+            if name not in ('swirldesk-debian','swirldesk-graphite','swirldesk-field','swirldesk-matrix','swirldesk-sandline') or not active.is_symlink() or not active.is_dir() or active.resolve() != root/'themes'/name:
                 raise ValueError('inconsistent active theme')
             print('OK active Hyprland theme:', name)
         except (OSError, ValueError, RuntimeError) as e:

@@ -1,0 +1,7 @@
+/* SwirlDesk DEBIAN GTK4 menu accents */
+@define-color accent_bg_color #5f2a3b;
+@define-color accent_fg_color #f4e8ef;
+@define-color accent_color #ff4f8b;
+popover contents { background-color: #211820; color: #f4e8ef; }
+modelbutton:hover, modelbutton:selected { background-color: #5f2a3b; color: #f4e8ef; }
+selection { background-color: #5f2a3b; color: #f4e8ef; }

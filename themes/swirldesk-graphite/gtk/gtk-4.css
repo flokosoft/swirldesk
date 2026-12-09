@@ -1,0 +1,7 @@
+/* SwirlDesk GRAPHITE GTK4 menu accents */
+@define-color accent_bg_color #39465d;
+@define-color accent_fg_color #dce0e8;
+@define-color accent_color #9bb9f7;
+popover contents { background-color: #2a2e36; color: #dce0e8; }
+modelbutton:hover, modelbutton:selected { background-color: #39465d; color: #dce0e8; }
+selection { background-color: #39465d; color: #dce0e8; }

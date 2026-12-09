@@ -1,0 +1,128 @@
+@define-color bg rgba(39, 40, 37, 0.94);
+@define-color bg-hover rgba(210, 180, 140, 0.18);
+@define-color fg #e8e4da;
+@define-color muted #b1a99a;
+@define-color active #d2b48c;
+@define-color active2 #9dbbc3;
+@define-color warning #e5b879;
+@define-color critical #d38d7d;
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", "Font Awesome 6 Brands", "Noto Sans", sans-serif;
+    font-size: 12px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: @bg;
+    color: @fg;
+    border: 1px solid rgba(166,138,100,0.65);
+    border-radius: 12px;
+}
+
+tooltip {
+    background-color: rgba(39, 40, 37, 0.96);
+    border: 1px solid rgba(166, 138, 100, 0.60);
+    border-radius: 12px;
+    padding: 10px;
+}
+
+tooltip label {
+    color: @fg;
+}
+
+#custom-appmenuicon {
+    font-size: 12px; font-weight: bold; letter-spacing: 1px;
+    color: @active;
+    margin: 0 14px 0 12px;
+}
+
+#workspaces {
+    background: #30312e;
+    border-radius: 9px;
+    margin: 4px 2px;
+    padding: 0;
+}
+
+#workspaces button {
+    margin: 1px 2px;
+    padding: 0 7px;
+    color: @fg;
+    background: transparent;
+    border-radius: 7px;
+}
+
+#workspaces button.active {
+    color: #222321;
+    background: @active;
+}
+
+#workspaces button:hover {
+    background: @bg-hover;
+}
+
+#window {
+    color: @fg;
+    font-size: 12px;
+}
+
+#cpu,
+#memory,
+#disk,
+#network,
+#pulseaudio,
+#battery,
+#custom-battery,
+#clock,
+#tray,
+#custom-exit {
+    color: @fg;
+    margin: 0 7px 0 0;
+    padding: 0;
+    background: transparent;
+}
+
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover,
+#custom-battery:hover,
+#clock:hover,
+#tray:hover,
+#custom-exit:hover {
+    color: @active2;
+}
+
+#custom-battery.warning,
+#battery.warning {
+    color: @warning;
+}
+
+#custom-battery.critical,
+#battery.critical {
+    color: @critical;
+}
+
+#network.disconnected,
+#pulseaudio.muted {
+    color: @critical;
+}
+
+#custom-exit {
+    color: @active;
+    font-size: 16px;
+    margin-right: 14px;
+}
+
+#workspaces button.active:hover { background: #c4a47c; color: #222321; }
+#workspaces button.urgent { color: #d38d7d; }
+
+#custom-music { color: @active; margin: 0 10px 0 0; }
+#custom-music:hover { color: @active2; }
+
+#custom-notes { color: @active; margin: 0 10px 0 0; }
+#custom-notes:hover { color: @active2; }
