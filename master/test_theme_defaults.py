@@ -26,7 +26,7 @@ class ThemeDefaults(unittest.TestCase):
         (self.root / 'scripts/waybar-restart.py').write_text('pass\n')
         self.stub(self.root / 'scripts/dunst-start.sh', 'exit 0')
         (self.root / 'themes').mkdir()
-        for name in ('debian', 'graphite', 'field', 'matrix'):
+        for name in ('debian', 'graphite', 'field', 'matrix', 'sandline'):
             theme = 'swirldesk-' + name
             shutil.copytree(ROOT / 'themes' / theme, self.root / 'themes' / theme)
         # Profile code is unchanged; stub its external desktop interactions here.

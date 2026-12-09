@@ -1,0 +1,7 @@
+/* SwirlDesk GRAPHITE GTK3 menu accents */
+@define-color theme_selected_bg_color #39465d;
+@define-color theme_selected_fg_color #dce0e8;
+menu, .menu, .context-menu { background-color: #2a2e36; color: #dce0e8; }
+menuitem:hover, menuitem:selected { background-color: #39465d; background-image: none; color: #dce0e8; }
+menuitem:disabled { color: #aab2c0; }
+selection { background-color: #39465d; color: #dce0e8; }

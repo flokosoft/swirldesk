@@ -1,0 +1,26 @@
+[Icon Theme]
+Name=SwirlDesk DEBIAN
+Comment=Debian rose folder/device icon overlay for SwirlDesk
+Inherits=Papirus-Dark,Papirus,Adwaita,hicolor
+Directories=scalable/apps,scalable/places,scalable/devices
+
+[scalable/apps]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Applications
+
+[scalable/places]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Places
+
+[scalable/devices]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Devices

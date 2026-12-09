@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Manage local browser chrome for explicitly registered Firefox profiles only."""
+import argparse
+import fcntl
+import hashlib
+import json
+import os
+import stat
+import sys
+import tempfile
+from pathlib import Path
+
+THEMES = {'swirldesk-' + n for n in ('field', 'matrix', 'debian', 'graphite', 'sandline')}
+HOME = Path.home().resolve()
+ROOT = HOME / '.config/swirldesk'
+STATE = ROOT / 'state'
+REG = STATE / 'firefox-profiles.json'
+TARGET = STATE / 'current_theme/firefox/userChrome.css'
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def owned(path, kind):
+    st = path.lstat()
+    return st.st_uid == os.getuid() and kind(st.st_mode)
+
+
+def regular(path):
+    return owned(path, stat.S_ISREG) and path.stat().st_nlink == 1
+
+
+def exists(path):
+    return path.exists() or path.is_symlink()
+
+
+def atomic(path, data):
+    fd, temp = tempfile.mkstemp(prefix='.swirl-', dir=path.parent)
+    try:
+        with os.fdopen(fd, 'wb') as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp, path)
+    finally:
+        Path(temp).unlink(missing_ok=True)
+
+
+def profile_path(path):
+    path = path.expanduser()
+    if not path.is_absolute():
+        raise ValueError('Absoluten Profilpfad aus about:support angeben.')
+    resolved = path.resolve(strict=True)
+    if resolved != path or not resolved.is_relative_to(HOME) or resolved == HOME or not owned(resolved, stat.S_ISDIR):
+        raise ValueError('Nur eigene, direkte Profilpfade innerhalb HOME werden unterstützt.')
+    if not (resolved / 'prefs.js').is_file():
+        raise ValueError('Kein Firefox-Profil erkannt (prefs.js fehlt).')
+    chrome = resolved / 'chrome'
+    if exists(chrome) and not owned(chrome, stat.S_ISDIR):
+        raise ValueError('Fremder oder verlinkter chrome-Ordner; keine Änderungen.')
+    return resolved
+
+
+def source():
+    active = STATE / 'current_theme'
+    theme = active.resolve(strict=True)
+    if not active.is_symlink() or theme.parent != ROOT / 'themes' or theme.name not in THEMES or not TARGET.is_file():
+        raise ValueError('Kein gültiges installiertes SwirlDesk-Theme gefunden.')
+    return TARGET.read_bytes()
+
+
+def load_registry():
+    if not exists(REG):
+        return {}
+    if not regular(REG):
+        raise ValueError('Private oder verlinkte Registry; keine Änderungen.')
+    data = json.loads(REG.read_text())
+    if not isinstance(data, dict) or any(not isinstance(k, str) or not isinstance(v, str) or len(v) != 64 for k, v in data.items()):
+        raise ValueError('Ungültige Firefox-Registry; keine Änderungen.')
+    return data
+
+
+def save_registry(reg):
+    atomic(REG, (json.dumps(reg, indent=2, sort_keys=True) + '\n').encode())
+
+
+def classification(dest, expected):
+    if not exists(dest):
+        return 'missing'
+    if dest.is_symlink():
+        return 'legacy' if os.readlink(dest) == str(TARGET) else 'private'
+    if regular(dest) and expected and digest(dest.read_bytes()) == expected:
+        return 'managed'
+    return 'private'
+
+
+def update(profile, reg, data, action):
+    key = str(profile)
+    dest = profile / 'chrome/userChrome.css'
+    state = classification(dest, reg.get(key))
+    if action == 'status':
+        print({'managed': 'SwirlDesk aktiv (lokale CSS)', 'legacy': 'HF2-Link – enable migriert zur lokalen CSS', 'private': 'Private oder geänderte userChrome.css – unverändert', 'missing': 'Nicht aktiviert'}[state])
+        if state == 'managed' and data is not None and digest(data) != reg[key]:
+            print('CSS nicht aktuell; swirl-firefox sync ausführen.')
+        return
+    if action == 'disable':
+        if state in ('managed', 'legacy'):
+            dest.unlink()
+        elif state == 'private':
+            raise ValueError('Private CSS; keine Änderungen.')
+        reg.pop(key, None)
+        save_registry(reg)
+        print('SwirlDesk deaktiviert; vorhandene Sicherungen bleiben erhalten.')
+        return
+    if action == 'sync' and state != 'managed':
+        raise ValueError('Registrierte CSS fehlt oder wurde verändert; keine Änderungen.')
+    if state == 'private':
+        if action != 'adopt' or not regular(dest):
+            raise ValueError('Private CSS; keine Änderungen. Nur bewusst mit adopt und Sicherung übernehmen.')
+        fd, backup = tempfile.mkstemp(prefix='userChrome.css.pre-swirldesk-', suffix='.bak', dir=dest.parent)
+        with os.fdopen(fd, 'wb') as f:
+            f.write(dest.read_bytes())
+            f.flush()
+            os.fsync(f.fileno())
+        print('Original gesichert: ' + backup)
+    if action == 'adopt' and state != 'private':
+        raise ValueError('adopt ist nur für eine vorhandene private reguläre CSS gedacht; sonst enable verwenden.')
+    dest.parent.mkdir(mode=0o700, exist_ok=True)
+    if state != 'managed' or reg[key] != digest(data):
+        atomic(dest, data)
+        reg[key] = digest(data)
+        save_registry(reg)
+    print('SwirlDesk aktiv. CSS lokal im Profil. Firefox vollständig neu starten.')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action', choices=('enable', 'adopt', 'disable', 'status', 'sync'))
+    parser.add_argument('profile', type=Path, nargs='?')
+    args = parser.parse_args()
+    if (args.action == 'sync') != (args.profile is None):
+        parser.error('sync ohne Profil; alle anderen Aktionen mit Profil.')
+    if not owned(STATE, stat.S_ISDIR):
+        raise ValueError('Ungültiges SwirlDesk-State-Verzeichnis.')
+    fd = os.open(STATE / '.firefox-profiles.lock', os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW | os.O_NONBLOCK, 0o600)
+    with os.fdopen(fd, 'rb+') as lock:
+        st = os.fstat(lock.fileno())
+        if not stat.S_ISREG(st.st_mode) or st.st_uid != os.getuid() or st.st_nlink != 1:
+            raise ValueError('Ungültige Registry-Sperre.')
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        reg = load_registry()
+        if args.action == 'sync':
+            if not reg:
+                return 0
+            data = source()
+            failed = False
+            for key in list(reg):
+                try:
+                    update(profile_path(Path(key)), reg, data, 'sync')
+                except (OSError, ValueError, RuntimeError) as error:
+                    print('SwirlDesk Firefox: ' + str(error), file=sys.stderr)
+                    failed = True
+            return int(failed)
+        profile = profile_path(args.profile)
+        data = source() if args.action in ('enable', 'adopt') else None
+        if args.action == 'status':
+            try:
+                data = source()
+            except (OSError, ValueError, RuntimeError):
+                pass
+        update(profile, reg, data, args.action)
+        return 0
+
+
+if __name__ == '__main__':
+    try:
+        if os.geteuid() == 0:
+            raise ValueError('Nicht als root ausführen.')
+        sys.exit(main())
+    except (OSError, ValueError, RuntimeError) as error:
+        print('SwirlDesk Firefox: ' + str(error), file=sys.stderr)
+        sys.exit(1)

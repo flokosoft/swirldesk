@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+/usr/bin/python3 "$HOME/.config/swirldesk/scripts/sandline-music.py" "$@"
+rc=$?
+if [ "$rc" -ne 0 ] && [ "$#" -eq 0 ] && command -v notify-send >/dev/null; then
+    notify-send 'SANDLINE MUSIC' 'Start fehlgeschlagen. Prüfe SANDLINE und GTK3: swirl-music im Terminal.' || true
+fi
+exit "$rc"

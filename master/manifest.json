@@ -1,5 +1,6 @@
 {
   "files": {
+    ".gitattributes": "e2a88b2aa56df16297b3e92d491f0a031f3ff0d5549b46aba8f618edbb6b7048",
     ".gitignore": "7d25f1d626b9752d582984dae13166acc42735bf646657b263833b1a9d0ab530",
     "FIELD-CHANGELOG.md": "91276625a2101c23dc5c02f52514ff8d1a1da2353b61b845e1bd204e404c690a",
     "FIELD-README.md": "d7a14d73ae7ee137e2f30d33be3de5861db0aac48f9a2bd3764293645052d64b",
@@ -15,8 +16,8 @@
     "FIELD-v1.0.txt": "d9fa6c3571709019dbe0b9eb81b4ad6c73e8fbae961c54d05f45ea8375692e97",
     "FIELD-v1.1.txt": "17f416a247fd7bc47ec3bca8308d58157a15f8f81de0ab29839a81ab62d87ab0",
     "FIELD-v1.2.txt": "2267ec4a0d53b7c5e3932599a45aaac6a03c61a999d432bf0be09bff7d159867",
-    "README.md": "63806bd5cf148d2aa9f54c089a0c3f1c50fa3b45add78784d9a28f77f4ebbbe6",
-    "VERSION": "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe",
+    "README.md": "4f656dc5f8594a1aea8879058534762d02c1abde8a0b14485a28a3b804929ffe",
+    "VERSION": "78b591400c56b7b67b8cb3b2b8a8e65e9093897f02ce0878e6b5405c68620fa7",
     "addons/kvm_windows11/README.md": "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
     "addons/kvm_windows11/config.example": "25d1a84c2b669496764c0ee009f5f68b721e0ef5fa052a4365963768a0dbba4c",
     "addons/kvm_windows11/install.sh": "56179b2587a50ddd327bbada397827f3bc21d59e11ae53e6f3b06a7f99e5415c",
@@ -29,33 +30,51 @@
     "bin/start-toolbox": "db8db8cdc38ce7bdee63f13bf91b8bdfcd47ca68054616d1d8db9690ebc029f5",
     "bin/swirl-control": "c8850a76aac1032744d74d4ab5f290a848640e823e6058e1dd4571ee0593c258",
     "bin/swirl-field": "a417acae4ca23a3e8c1a42ef1c2543fbc7bc603e58c0840d217040314e9a9fea",
+    "bin/swirl-firefox": "9022c881808071a4f81098acbb9d43672fdcc96076c4d726aa21e2922230520b",
     "bin/swirl-monitors": "ec9a31fcf622e08031869f21b86aa86af4af2f4fb01a1285f957a1e9bfdcc29c",
     "bin/swirl-mpv": "fc4e68135a73476143328673ae079b3beab606c865728132e10dc42340f0c43d",
+    "bin/swirl-music": "97c7b7e8783b4de52b680342746f04cba75cde890d7ac522b2be04216dfaa805",
+    "bin/swirl-notes": "3794bbe2827580ace6853200e356af6ad9040442eec8e5acb042f65baaa2d61d",
     "bin/swirl-notify-toggle": "ff33a092615fcfc80c534a9b117f205c01a4c7cf22ddc1ccfd87d0bb40288b82",
+    "bin/swirl-qt": "69fcfe66691b222b074a3bf06bb2d35a47b06d28d55161646b4cf3556774697c",
     "bin/swirl-restart-ui": "a00adbe1d5c8b3ffd3199cc384b762a02cd46404966da639e69fc1d2a03919c9",
+    "bin/swirl-system": "15a5dc4a0e013032cc08a89a58e655f17725f6d3bfe33c19e1aac68b9575d77a",
     "bin/swirldesk-doctor": "3389c7cbe33b743d9f2794eaab6d9380d47dd26e6492be9fdda2321be03f98ae",
     "bin/swirldesk-session": "30ac65cfc01229b6ffe27d5fe075be0996cb2c277c7d61dcec26881debc8321b",
-    "bin/swirlfetch": "98247285d3eddeb5ec67e1d02b7ed3290ddde68a7ed66184b11dac6f466453dc",
-    "docs/CHANGELOG.md": "738cfaaf370dfd298bef740404114a2a9c1f5e331fb463d4cca672c181da37f3",
-    "docs/DECISIONS.md": "6a2a2e269e95d93753de6d1fefd624f377ad93b603685ece8d4af311854c430c",
-    "docs/DEVELOPMENT.md": "22cb583f73619629d95dec26a8b7e1bce7fc08b7ce76cce08d009150c61e8c27",
-    "docs/GREET.md": "009d0f40776bb0f18a26e39e03da424539ff36ab4a4f158aa13d8191c0857c37",
-    "docs/HANDOFF.md": "7c86f14a9277daf6a6b6f04fbce473f692ab55b03470598a9f7855e5720e70d1",
+    "bin/swirlfetch": "39f2c9bc72ecc6b1e2639f6c6a22f4f9077035a01d54b5410e4a27fff4b11578",
+    "docs/ASSET_REVIEW.md": "b0fb094b9830d3b0deefc41a5b3afb1004ff036d9c9507e9aa4d2d5bd0b1d386",
+    "docs/CHANGELOG.md": "110f46b18fdefce750aa70be29fac344fa8170d04898c6184d3ad9899dc9adeb",
+    "docs/DECISIONS.md": "384bbdca2690a166c6ad5d427e652a4e5e52bd4faf64ca3ccbef2576d85c2eaa",
+    "docs/DEVELOPMENT.md": "f7d80f88f130c6d15f444e7aace8a7d1ff8f43c3ef025325de0522dfc1fbbd54",
+    "docs/FIREFOX.md": "52893d6551085180049ea29696320302cd09515d0596c2c7c3c2c0ad8904ff16",
+    "docs/GITHUB_RELEASE_NOTES.md": "b7667b6b7c0dc6013dd0387788d30213480d5b330ffb8eacaabad3d1464a38b5",
+    "docs/GREET.md": "988b411a06b25a087dbe3d36c0802523c95b40e67cbedea50c791bd54cca0629",
+    "docs/HANDOFF.md": "f28146dc9a7bd9c967873e1abf681e78e0e50d0a3530d2f9cb37bd83e7fd0441",
     "docs/HYPRLAND_ONLY.md": "436873d13f159941f58d351f43b4ce6cb6848de1dde0d6f7dac30a3fcd4a071b",
-    "docs/INSTALLATION.md": "7b5241a6f49f6aa3765503f7dcdab111f52e0007243d997b1aeabf21917e90a9",
+    "docs/INSTALLATION.md": "9091716889c3cbb70ea38f80dd0c6f53dc58f324491c72337055a6972248d129",
     "docs/MONITORS.md": "319cb99c1c06bff3b12d18ab606b06472bcecfaf7c4eb11d2628e0c610f65f71",
-    "docs/PROJECT_STATE.md": "a11a4ea9b48aed56741585df6dd70f4e85f8f4707ea8ade91756f2d88e01d3e8",
-    "docs/RELEASE_NOTES.md": "c27975945d3bfa2b53207cba436707089329e402d282eda733b02e878db1f9c2",
+    "docs/PROJECT_STATE.md": "f41560623ef10be7a4a3eba2787f40c6bebe1347661a6ba28e52e2f41de6be56",
+    "docs/PUBLICATION.md": "2d859132b8f2c8896be9efce1b424481b28b05894edf1597d35dd2d687b7df6f",
+    "docs/RC1_AUDIT.md": "f2a8e7816bb7e44dafbdeb8459fdcd1bab01cdd0704dba3580f8a2365ab9dabc",
+    "docs/RELEASE_NOTES.md": "f1e8c0388b1f8d2994e18095cde2e1452cb451344b65beb2fc31a3dd20c267bd",
+    "docs/SANDLINE.md": "41810fe4bc779893d1ac9c20a0398af75a56d3a1524a60e5a267ddc971f646eb",
+    "docs/SANDLINE_DESIGN.md": "3a72ddf340c8a51b056a51abd48578c3d36a2d4b28188b2c58e44f22e746d8b2",
+    "docs/SANDLINE_MUSIC.md": "e5dcbdb492a1e3762dbf20e6d1820fe72427348b11d0816fc48d2875bc75c760",
+    "docs/SANDLINE_NOTES.md": "d277c5ad8d96b84a3bb06fefd716e67459f2b5bed3e5d6c3bb6e59765e253a84",
+    "docs/SANDLINE_PNG.md": "570c63d380f463cee6dcc3ca2126cf3cb607bfb484c6b89f4f6275c03cf6d384",
+    "docs/SANDLINE_SYSTEM.md": "5da52ba4c506d588c1a0cbd2b83f0559bb5ed9d14361ec52ed0a9b6df71d314c",
     "docs/SESSION_LIFECYCLE.md": "beac09cf4395f761bcf7aaa857c7ff887985ce2023d9879c5a8a70350dbf1781",
-    "docs/VALIDATION.md": "5df2e00fb45fe61cc9eef1222b63ced11b4e24fc3656cb0da92d0ec00bd016b7",
+    "docs/VALIDATION.md": "608089967a4508d535831626329189b868811e11087064829917219ee2882c60",
     "fastfetch/config.jsonc": "567a071ee6fd5e2b4508bebaf6a826c4d80ad1bc2fc2595c12a0a6f8eada3093",
     "greetd/README.md": "6092e0faf143c4246e550cfa2217f9a8ce99e194c9f4daeaaae4d3b9551a1732",
     "greetd/config.toml": "72468a83e116553c2cae3536cf50afd0c136eca234d65139ad15da9f6a8a331c",
     "greetd/field-vt-palette": "06390ab53fc42ee6bb2073874e1c71664d43ddccdcdf7b1dded7d0da734ad4b6",
+    "greetd/sandline-vt-palette": "5905d528481ff1c5e5499e0fe6471193834be2314fbfb3456225cd1cecd793e1",
     "greetd/swirldesk-field-greet": "aa5e691b23b7bebf3d5518d482a5e372cbc32f5e4be960a9ce22c0b25c9f30e6",
     "greetd/swirldesk-field.desktop": "4b5d684a0cc69a435ae5ba3fa98fca8c5f710373203aa4a570f0c51bf15e31f1",
     "greetd/swirldesk-session": "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8",
-    "greetd/swirldesk-themed-greet": "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0",
+    "greetd/swirldesk-themed-greet": "cce03afd0aea5e56b5251c70431521163906c14e1be3d9f1563398148895e2d9",
+    "greetd/swirldesk-themed-greet-v1": "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0",
     "hypr/conf/autostart.conf": "93eb79ce1e3dd73e32a764d033401e0e575abe9deb528681f13d334f354b34bb",
     "hypr/conf/environment.conf": "8625fa212a0917f02526cddaf9e06f088e2c880ebf2a1fc8c25ddc6406bbbf59",
     "hypr/conf/input.conf": "b94276198c536ae4e4caa2635ad6845cf70784f2e1efbf44e9292e1e87bd906d",
@@ -63,21 +82,49 @@
     "hypr/conf/monitors.conf": "407afecd9cc01544e101b902fb3b1d3a602364350234bb98f3acd5f1158bcc42",
     "hypr/conf/windowrules.conf": "ff9d82249e5711943d4bc690fb5f9117bd7bf2b6f48503e7a4a8f267b9de4cbf",
     "hypr/hypridle.conf": "43bccae26b2ac180bf85807d058b1e2cab996161cc116292e5409070a828cbf2",
-    "hypr/hyprland.conf": "03acbb5cce5f863db8aba117d5cf130e333c06d968674e7408558db8c7d1b4fe",
+    "hypr/hyprland.conf": "529f11c51131acbf7112722d10ccc3ff8976b52904021317987cf36bd1569008",
     "hypr/hyprlock.conf": "85faf0ec65ef1bc246e8ac110b46acdba2f12f0a261e57fbe693060209be9365",
     "install.sh": "555185117b986aa58f932c07d3f1b8313d42bdb94cc38865310dba03618f43b0",
     "link.sh": "9712477698be16674da69bd9591d854a43a3e085cdfaf744e0cffc0e4f69b70f",
-    "master/doctor.py": "04b93c3772ba5f7d4998ad031fca81bc09ea2541bddf25463a59b1d79fee5e94",
-    "master/install.py": "dc753391a2e57521b3c021257765c1881fcf252a8e29da86d6c891313feb31bf",
-    "master/test_greet.py": "daa77f047e44898b79e7e114e6baa0239b90bde5b9f0213a41198d292b172ecb",
+    "master/doctor.py": "f0f304dbaf8aebe4d9af28b98d55e19af4b1e35ee64a8073163b8ea36db6a17e",
+    "master/generate_sandline_cursors.py": "607f7ec8997a1b92aed509406b0b9d3b5d9e28143aec430707f047e6843ac6f0",
+    "master/install.py": "03f3cd03c217445ddc499b01f9eb4c38da54407d3e538fca8f35b1e7551744c5",
+    "master/test_control_upgrade.py": "a0addad4643e233804b051c54ab9b0eeb405060a46f06fc8a63994a3af42bcfa",
+    "master/test_cursor_hotfix.py": "d7f63eca590532202cdb336ff6d21e75140b5cd194d0134e4789da03bafea6c8",
+    "master/test_cursor_hotfix_upgrade.py": "e532054ba7c7535e44f1e036f544012fe80d3e4437bc386d7d9e1da9f4e4ae5e",
+    "master/test_design_upgrade.py": "f953e7f24b8d92babab3632b5f5261429b62ca02c17f3cb96e529414cddc4ee6",
+    "master/test_firefox.py": "61734ce6947935ea6952b3ef1e69b9c81ecde3c1d3054334af09342098ed020e",
+    "master/test_firefox_upgrade.py": "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b",
+    "master/test_greet.py": "bc9767af93c2dcc0591dc964d6d106f8d35fce51cdd1e27dd62c13705152a5b2",
     "master/test_greet_upgrade.py": "c18018706d9b635e021a30168997e179cb5af053dc9f76dab036eec84c9a6298",
+    "master/test_hf3_upgrade.py": "a7443c880e8c03371880f2cfb52f323a6cc658484546391364de6942986a2695",
     "master/test_hyprland_only.py": "bfa119a409afcdf8e323beff538bbdc76fa2883ad6a560d17fb3a55ea4d4f6e5",
     "master/test_monitor_upgrade.py": "c89db3513a994509379b7663671bead7e719c905a918db00ec2b3bc709c71df9",
     "master/test_monitors.py": "1bd193a3c58ca99d9a73e4689b074f911479807905835511f26dbaefb9e5a52f",
+    "master/test_music_upgrade.py": "faf46412bf8154c51f4bccf29c69828127b9472d1e05f1c9d185ce322fc1a8cf",
+    "master/test_notes_checkboxes.py": "e15e7be0c33715ba49cb050c07e8207494f23c5b4b02addce197ba9b75a0e24e",
+    "master/test_notes_colors_upgrade.py": "074d0401625d9342ee7580034b8b0051db629fe3bb7edf3e6c94737e5526e3d1",
+    "master/test_notes_tabs.py": "1ee6fec28f2dbd70ed4ba9e41f69c5e3c34187cbc969287b8ac4aef52fbe46ca",
+    "master/test_notes_tabs_upgrade.py": "3f5b62c0f0bc32b4ec469f3e2bbeea6acefa5110415ec2166a681a8a74c0f1b3",
+    "master/test_notes_upgrade.py": "98294155b818544a0d55b737da329c78e376d00711f5066e7f465c7e9db60cdf",
+    "master/test_rc1_gtk.py": "b22ccf2dbf36ac6143367195fcaee8062dd7673940306178be751922c9e68f9b",
+    "master/test_rc1_inventory.py": "919567d040f51494d6306c8feb78f54628f28017e24c0fa2a78b14a62a6b430c",
+    "master/test_rc1_upgrade.py": "bd74a496a4393ebb9118d0a4a6e17a4b13550651ac5a74815d977ff52bb8418a",
     "master/test_rc2.py": "b1604e4add3ca726ab66069116ec5a29a4327ec931ebbe411ccbdfe14124cf4b",
     "master/test_resilience_upgrade.py": "0e541605e063d4c4b6036ca10a7c8fb8c56f482295b5b2e7e4aa801ca3b766a6",
+    "master/test_sandline.py": "0ec5d17d5a4a46de7a3ae45248d94375e3eecfbb13fdc9cb5a4da4da6a225e11",
+    "master/test_sandline_control.py": "8182c8b17da39a7dd47f28694b0e22f338e71a59201d01a7c8936a5d5da3df4e",
+    "master/test_sandline_design.py": "20532f717b26e1f303875a42fedba7aec882b05d6d59967950b46dc61fced092",
+    "master/test_sandline_icons.py": "38f2b987080413fd1afec20839acdb8c51526232cc2b892245eb9bae7a098780",
+    "master/test_sandline_music.py": "abccef848e6dac22d8d9a552fcea841ef8833c562d2f2656a7758ca118e01cdc",
+    "master/test_sandline_notes.py": "1fac017e6851120c4af48466c980ac61b460314f9761b38adf7bc4e4722caa75",
+    "master/test_sandline_png.py": "f4089ba7999a2934bfa07ddc06fac67db628af826d81b3f476b8c79eedb546dd",
+    "master/test_sandline_system.py": "58d8cee62bd9183109ca8e4730c8dbfd293a7cc5d2520fda88d80bc9e6b50a4c",
+    "master/test_sandline_upgrade.py": "ee8aa61073cc35049f9e81dc5dff041c3955745b7118045c056bb0303a119297",
     "master/test_session_lifecycle.py": "6ee7effedfeb09ebf53131548ff69841ffff558486c836f1276699b0f9612da7",
-    "master/test_theme_defaults.py": "abf843bb408d68011974e68231c13c3a6e521a769565a2c01f59984e42969712",
+    "master/test_system_upgrade.py": "ebaf7519770a0209829a5506f92d2826c92700656a362cd9ac4186b5939120b4",
+    "master/test_test2_upgrade.py": "1844e73e983111633fd400814b158f0e9d41d31c87d23b61fbf6627b39aab673",
+    "master/test_theme_defaults.py": "d4530d92768abbd7261d51cb9252e035d6955e4f0118edd86679d096f1dc95f3",
     "master/test_theme_upgrade.py": "0d84aed82242001f27b26144d569bf68d593b0b8ff452a84a383991478c913fa",
     "master/test_waybar.py": "13c46171692ead57613dbe0cba978c467526e7f18446bd5e018cf8e85301f496",
     "master/test_waybar_upgrade.py": "4a42d054f047a6f452a8d7e29a2a84010fa3e7df81cadaa65d3e87136f85b822",
@@ -220,7 +267,7 @@
     "scripts/battery-waybar.sh": "6b26f28554be2ea4743092e88f8b33be04d63b9c5ed61394e9d68b40f870e4d4",
     "scripts/clipboard.sh": "36ef20e2fcd9e090047fcafceec04df3083d3610b5c52189e7222de34e97f90a",
     "scripts/control-center-fallback.sh": "b500bbcd895e1f90b4ad465c29e8d3f9a0525ecb797426d55fcc82a69714537c",
-    "scripts/control-center.sh": "f1f1e4614ba4519220bb5dd5588c74681b550a7928e91c40ac1c1ede00058999",
+    "scripts/control-center.sh": "d1c92f43a929b813323852925f5cadf3ed325e836a09679fe5714930fbba98ba",
     "scripts/dunst-dbus-activate.sh": "88c5ae804f3e36749efb6e5a15ee95c12f245389a5d91bf86aae9bf718e191e2",
     "scripts/dunst-start.sh": "79aae15d135449aaee798a28a89ed2277fc07acf0e1c5794c041a5a705d5c90b",
     "scripts/field-control-toggle.sh": "58ae1fec24e5dcded7212f7031c9f5e9f51b15a7c7b2c4f92cde005fd035c914",
@@ -252,9 +299,10 @@
     "scripts/field-waybar-power.sh": "051ee40c06f70fdd3166f51f19169864e5a69a7636ea55685694fb1fcb774d9d",
     "scripts/field-waybar-sys.sh": "bc1fd9a3087996370b2ad57394ef5da9a8ae94fb85a2e99c9afaa7ed9bea4277",
     "scripts/field-waybar-time.sh": "6eef965f0bfcdc1fc1031848d6477c0d632635a645915909faacf0d8202e7687",
-    "scripts/greet-theme-install.sh": "3c1d915224518046c67b47324c9d665560d59223fd30c9d0d0d480db604ff202",
-    "scripts/greet-theme-menu.sh": "a9e6bdf6775db570133b77e0d4bb28a8ecd45fc7085c5ba364834460830a76ec",
-    "scripts/greet-theme.py": "c4871924abe9071af93cff3aae19d9b3a7c43f27c18c0122979cc3afef4776fb",
+    "scripts/greet-theme-install.sh": "96cbe06cb9adcd007145293d35e8282c38307398379d7d6ac0277919a939c482",
+    "scripts/greet-theme-menu.sh": "94eb90a5ae0534d23aaa6451d2626f671b1161e0287b576879d5c772cba6f2c1",
+    "scripts/greet-theme.py": "2e4fc6b172b3e11f05965563a7d62fff21dce21c8cb1524e3f5875392ac3e9fa",
+    "scripts/gtk-theme-sync.sh": "198d401b84a3274967d27683f90eeee6014fde8b38b0ea71bacc0ab378e956b6",
     "scripts/keybinds-help-fallback.sh": "77100fa16d99391e5128ac742c1bb8c218738035dfea8090327c107f6d97f06e",
     "scripts/keybinds-help.sh": "35247ff5c1ba7ad3bc99d0a70c4ad7caf767e2c7a9450cce1b09555af6f3ce51",
     "scripts/launcher.sh": "9aaff7c971d11f6a737228de110b497b07850be4a282a6d7054224506ce43736",
@@ -268,16 +316,22 @@
     "scripts/power-menu.sh": "ccc91e74044bc0fbc704dc2380cd4e44521ac9e098d0d5b92d4ffcdd005e2226",
     "scripts/quick-menu.sh": "7a021fe80d7c7efee4752006bc25eb3b50eb3df750702ab793f11d12ca20f5b2",
     "scripts/restart-ui.sh": "a6ff419d8c4c90b8b0d391cce30491db01bc4cbf9b88e86b4da63e7e9fc0b438",
+    "scripts/sandline-control-open.sh": "d0024ec9bf64f9bca0c2a268cc058f4178f5095e4fa08e2b51111141bae01ce6",
+    "scripts/sandline-control.py": "2cedd1f404a66fd47789bf6f2908a1b9751ec4a5c417334afe5441699d324986",
+    "scripts/sandline-cursor.sh": "56f5b18b6f8639d1adf8f1d849c48f21f563c06cbed41d5561bbc34999d88fd6",
+    "scripts/sandline-music.py": "dc61c035626bab6719e4313b580918052db46476155cbfea0334357694bfdff2",
+    "scripts/sandline-notes.py": "ab6ab27546725c4424b4e9396a4d1d1ccf55ad1d5790a883ee5b1dd825a02de5",
+    "scripts/sandline-system.py": "a015b7fd12f705eac14efdf7bcd71e16d53aa498ad27bcede07d0f2293015eae",
     "scripts/screenshot.sh": "a2b80e45c17797731fb4fbf0eebba37efd6f5199242612e0e64651bc7bd4fc96",
     "scripts/session-logout.sh": "ec8e077a53bd30d25bcfef98e96e18cc1be2883984185e3754039f51ec93edd3",
     "scripts/session-portal.sh": "3310d48cf612ab8d32044794a8843590fd0ad14255dcd86f44add8676823a8d9",
     "scripts/set-display-name.sh": "2ed8965f2ba411df3217e2cb5e5d05b09ebbba38083731f96eedf9959bc642ef",
     "scripts/system-info.sh": "7fc52eae353485ff3dcba88aa97f294c709a35500622e99ccaf1183158068b50",
-    "scripts/theme-switcher.sh": "001d8f1838ac57ac44ddca6449fb3e6af67c998a0a701a333dcd80bfdf88c24d",
+    "scripts/theme-switcher.sh": "c3096a7f97cedc4f718041e2bba2af2e66f97f331be99fef89c25f1b072f0c7e",
     "scripts/toggle-notifications.sh": "513bd7f1f881f7beaf7c27827c3dc25be15aff2f98ed4aa4866bd0faf42809bb",
-    "scripts/ui-start.sh": "699ff55636b144a57a80b5e85990fc3a8775dfd936b4b521940320648ed585dc",
+    "scripts/ui-start.sh": "41cedb416b162d9b72387aa4c4c5ab461f18b6c788581cfd2f8f138a8c67c897",
     "scripts/wallpaper-random.sh": "c2d5bece4db719224d150346b41d7c78a49f594fabc85061b6fb246768309c45",
-    "scripts/wallpaper-restore.sh": "f45ed4cd99f64d1e14cad38ad9b58f269fb329365d51d9b0371d9cb6fb525859",
+    "scripts/wallpaper-restore.sh": "fb575b5f597fe85a20bb01c5b95b276579d2eaef159e81c9461fe67ace49ceb4",
     "scripts/wallpaper-select.sh": "2010c1bd1525a0397be57151d8d479bf024ad1fb8a7d7a011cdf93aed4a77e99",
     "scripts/waybar-restart.py": "ba358f41c0d9822e046868f772a8944b43f55fd3894d56b5a98fc688d14e05dc",
     "scripts/waybar-theme.sh": "bc98978db21a200a2619b204702f9ee7f472678d243698fad12709630b8cc3bd",
@@ -287,30 +341,62 @@
     "themes/fuzzel/swirldesk.ini": "c417b1cac11a6265bf4ad7d68eca716076796f4cab4e6638b9bc579a8bcf19a2",
     "themes/kitty/kitty.conf": "d9e198f58af50d4a57101270094a1ad1877a0daa9f3c355aa19ff46e7c255e3b",
     "themes/swirldesk-debian/dunst/dunstrc": "7293be774945ffd59c4dd50ca0aefb4a879982194ef39b4c6b2b0ffd9f4f0e1d",
-    "themes/swirldesk-debian/fuzzel/fuzzel.ini": "74cc46014c3b91b09a90529d450216ac6d6ece4fbbadcf3fe4835c58c1a9cd21",
-    "themes/swirldesk-debian/gtk/settings.ini": "57c4228c51f1d41393a761cac3a862b8eea895017066cf3f7a7dfe3dec631922",
+    "themes/swirldesk-debian/firefox/userChrome.css": "bd3bc70b0595794c7d99094471cf024a403bec68ebcb77b787e5cf29d9967749",
+    "themes/swirldesk-debian/fuzzel/fuzzel.ini": "df3f6f6fa64c86aaadc7ff6ae8c01f5c2c6215895dcba2f95417e317c8c596d9",
+    "themes/swirldesk-debian/gtk/gtk-3.css": "15d64920ef210dddddee30faacf7fcdfca20d0f2702d98ef88ea673469f7215e",
+    "themes/swirldesk-debian/gtk/gtk-4.css": "f4f554cc6b0d37bb43fb427c9a13a28b851ea412e34cc70f81205dd86c8e57e9",
+    "themes/swirldesk-debian/gtk/settings.ini": "ae9539359e5f8428b80439b7655aebf581c1bf2530ffb26f6e5359820d29b0f3",
     "themes/swirldesk-debian/hypr/appearance.conf": "34d963f2eea63bea049329c3b085cb22c25643fb59fe7f60bd864481df4e2be0",
     "themes/swirldesk-debian/hypr/colors.conf": "38751ba689af49a96b96c2c73c73d0e9f6f7f466d7958601f2c3795557e628f8",
     "themes/swirldesk-debian/hypr/cursor.conf": "1afa1df5e8d5048188f70624a9a901092ec7cbc68cfd605f7eb7255938e5c13c",
+    "themes/swirldesk-debian/hypr/gtk.conf": "d0b91a53f612b18e0529ccd5c73092f7425b733a9e730a90d183e411d0a68f6e",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/index.theme": "43926025ac38fcd0f3e2a3263a72091a4373d519b7b61592784c77c534ae6241",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/apps/system-file-manager.svg": "abdaa3eb26a915cfa813610fdb4fe113285b36f65047d270cc4c0af9b5a340c7",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/devices/drive-harddisk-system.svg": "a3ce0147f2f065cdcdacc8fa0b437801e45f2581fc47e8a73289cb5b8e225f1b",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/devices/drive-harddisk.svg": "a3ce0147f2f065cdcdacc8fa0b437801e45f2581fc47e8a73289cb5b8e225f1b",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-desktop.svg": "e07a4a84d4e8da18a331f0225577ce2dfd1b26b4a3d2becad5126ee169aa7da6",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-documents.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-download.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-downloads.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-home.svg": "07c31596c4caf66f8045ac976aa2b64f3e6d23ffe9322cde9d5c0b4d75ac8836",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-music.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-open.svg": "c799065f6523816061f98e3cb954445cc59b5e335bbfa96f6f888c58842ad3ac",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-pictures.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-publicshare.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-remote.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-templates.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-videos.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder.svg": "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/network-server.svg": "7e8a879cd95723faf64aa9ab814618e0f7b6739afa0969f08ef0c8c39df89e1b",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/network-workgroup.svg": "7e8a879cd95723faf64aa9ab814618e0f7b6739afa0969f08ef0c8c39df89e1b",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-desktop.svg": "e07a4a84d4e8da18a331f0225577ce2dfd1b26b4a3d2becad5126ee169aa7da6",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-home.svg": "07c31596c4caf66f8045ac976aa2b64f3e6d23ffe9322cde9d5c0b4d75ac8836",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-trash-full.svg": "99f6c92ed19637821440fe4da0b3b63947446a8f9841888ff4a61a738a8932a4",
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-trash.svg": "99f6c92ed19637821440fe4da0b3b63947446a8f9841888ff4a61a738a8932a4",
     "themes/swirldesk-debian/kitty/kitty.conf": "d12a04b55e1235d788e85b43e45b76670ebfabc6aa7b0736d020c59e3a97586f",
     "themes/swirldesk-debian/theme.conf": "fbb863015c7308a3026d727035109edc08721b15a813859169f4125b6e8857aa",
     "themes/swirldesk-debian/waybar/config": "99852e3ca2bde1063a33895a14d3764d7fbdd84a2c9f7ec6c4ba5946cddcef58",
     "themes/swirldesk-debian/waybar/style.css": "bf3ae5fff97e1d35f3e940f00d4ef6ffed9eaed741cc2d29de399058c4995bfc",
     "themes/swirldesk-field/dunst/dunstrc": "78b53f79bc8f06ee79e891e5a48a091fa07cba31ed0ec2f58da087d3154aafb9",
-    "themes/swirldesk-field/fuzzel/fuzzel.ini": "98efd80e0270c3b22ce7de3d4688dfa875129821ba636f854c6c7d5e542638b6",
+    "themes/swirldesk-field/firefox/userChrome.css": "17ac717cb36cdddcfbf9ccc17eb50d9272d19ef06fd5c7baaef2b77e533680d2",
+    "themes/swirldesk-field/fuzzel/fuzzel.ini": "900db3d69c4f2e18a6b9891278d2a2e0f002c9cc79d2be486dc941733275d710",
     "themes/swirldesk-field/gtk/gtk-3.css": "d8a7327c9094371127b8a86d65aa9443293d3d5ca81d22c74e775691abc9add6",
     "themes/swirldesk-field/gtk/gtk-4.css": "7154274289edfcb94b3f8897f9f7e8831640d44b592944b317f3cba40145c25d",
     "themes/swirldesk-field/gtk/settings.ini": "91564e2a83bd9cf9c46756063f097fec27aff6b945b6e2fcfb27507e0671c637",
     "themes/swirldesk-field/hypr/appearance.conf": "ff0e1623d20e9501a06adcd311f2b9367c841bcd3403615fbcf365713eda9590",
     "themes/swirldesk-field/hypr/colors.conf": "f931ef9240bcf5cfc98980aad397b2c105cd382c085b81d3d63556523720eb2c",
     "themes/swirldesk-field/hypr/cursor.conf": "bec5c58bee95651ad13eb7d7d8a916643ed467538493dcab23070efd779e536a",
+    "themes/swirldesk-field/hypr/gtk.conf": "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52",
     "themes/swirldesk-field/hyprlock/field-background.png": "c4e3e619ef100738b0e1db9cae6dd21d359f0f38fe0c6c9039a7e21cc9fdd674",
     "themes/swirldesk-field/hyprlock/hyprlock.conf": "f3b84f781aa675569dbbbe3dc2d6e31fb59118294720e6c4ace05ba70b87712e",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/index.theme": "4c91d30448a43b8f1a7a0f9de288f240e0c7d54cc74d72bd7ebb27fbf7e86f74",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk-system.svg": "link:drive-harddisk.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk.svg": "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-desktop.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-documents.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-download.svg": "link:folder.svg",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-downloads.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-home.svg": "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-music.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-open.svg": "77d9389ca151c6897b8eb7163489857d7af51e1005c169735727675fa71b732d",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-pictures.svg": "link:folder.svg",
@@ -319,6 +405,7 @@
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-templates.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-videos.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/inode-directory.svg": "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/network-workgroup.svg": "20936c4d44971596845f818733040f3fd63da20798882ac2d0baf44b37dd8c74",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-desktop.svg": "link:folder.svg",
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/user-home.svg": "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de",
@@ -330,11 +417,38 @@
     "themes/swirldesk-field/waybar/config": "cdbc0cdddb8f5c3e5e2bea716bc894e002e5f5a1516e49683101259b53c4a2dc",
     "themes/swirldesk-field/waybar/style.css": "529817435aec4873350e1ca594611f972d0ef2a9a519ccea5470078714a86fd1",
     "themes/swirldesk-graphite/dunst/dunstrc": "3ba68c6cdddd37aa164b0b3bedc968092a0a7dea7feb581c30a15cdfb5ab082e",
-    "themes/swirldesk-graphite/fuzzel/fuzzel.ini": "cf37e396463d73322c515a4219b92fda2123c098e44dfd92dcb8d69e6f4087f3",
-    "themes/swirldesk-graphite/gtk/settings.ini": "4f35ef7314a29f879513eb6628d935bddb54bd8692245bf9f505798fa5a68254",
+    "themes/swirldesk-graphite/firefox/userChrome.css": "7ce346b2beba689d60f1e74dcb841ca7e233807b4b4417fd0ab5ed09ff391bd8",
+    "themes/swirldesk-graphite/fuzzel/fuzzel.ini": "8b643e877db6b99007d5a40f4cc07eb64a746224a1f10a6961c6810066d005ee",
+    "themes/swirldesk-graphite/gtk/gtk-3.css": "f4b4a1ed3dd4fb96c565e8ebb91cdf11176ebcf093089b0d29827b1816c17107",
+    "themes/swirldesk-graphite/gtk/gtk-4.css": "10f90933b0a6477f096a21e01f8f0285aae70f76a871ce82cc41ed0af55153e3",
+    "themes/swirldesk-graphite/gtk/settings.ini": "16731e6f2ce9a1336268a09a455a94c11923e26a143f61051fc4873a53f9b597",
     "themes/swirldesk-graphite/hypr/appearance.conf": "03ad68d48f8c277f5692842045b346626609fd147fceb3f9f75526b5cc7794a7",
     "themes/swirldesk-graphite/hypr/colors.conf": "326da9aa00fe9fcc14f9d3eeb716c9654f56f72fc8e3428928d71000bdb6537c",
     "themes/swirldesk-graphite/hypr/cursor.conf": "d0bb8791de192846be6feda4e36bce757abd078c19b6839f1f5b68dc10975b44",
+    "themes/swirldesk-graphite/hypr/gtk.conf": "53fc82453e117bcb1d344785d5877afd4b19822b1b3d30954f0e2fbe48b02f5e",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/index.theme": "55f268a9049d4ea933ca50198989ac33c8e5f52ad173a116a241101bc4a56a82",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/apps/system-file-manager.svg": "96c856ac6488f2020215a7805bc8a1bbe3dfba80dbeb969f4f2b18573e4f4ec4",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/devices/drive-harddisk-system.svg": "cacb83a16f65a75c9536451f06e4cb6c3838c26aef6db9519357e2dafbbaa17d",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/devices/drive-harddisk.svg": "cacb83a16f65a75c9536451f06e4cb6c3838c26aef6db9519357e2dafbbaa17d",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-desktop.svg": "9317b883b4e2287b8cd487702676ef9dd7dbfef208baa53440539292d227914a",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-documents.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-download.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-downloads.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-home.svg": "9a981b82eefeb5396188a6a5637b81e5adecf790121db64e609af9d9cd9690a6",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-music.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-open.svg": "12e11b736f164e0c44837c204dad7ac18dee81b332746491fb1fe3de83a04702",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-pictures.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-publicshare.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-remote.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-templates.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-videos.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder.svg": "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/network-server.svg": "e7d8a82cc78f95f6990409ceab3b97819d6892f0952dacd6db5e8085ae7c9b3b",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/network-workgroup.svg": "e7d8a82cc78f95f6990409ceab3b97819d6892f0952dacd6db5e8085ae7c9b3b",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-desktop.svg": "9317b883b4e2287b8cd487702676ef9dd7dbfef208baa53440539292d227914a",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-home.svg": "9a981b82eefeb5396188a6a5637b81e5adecf790121db64e609af9d9cd9690a6",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-trash-full.svg": "1efd6c54ff0a5a390dd98f928c5e684b4d4a387e1ced24ffc6d8ffa1dc2d7fa9",
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-trash.svg": "1efd6c54ff0a5a390dd98f928c5e684b4d4a387e1ced24ffc6d8ffa1dc2d7fa9",
     "themes/swirldesk-graphite/kitty/kitty.conf": "ac76afc3a88be1bc46cf7834dd39ebade84cc0e57e1567859c083e057693ead8",
     "themes/swirldesk-graphite/theme.conf": "11187b883168f43f13e3545d51aaf888cc59da6fccdf1817ee3c4a4eb1fe0ff5",
     "themes/swirldesk-graphite/waybar/config": "b3afca1be5bbb8d1f7b65eb6585a7559d79e4ad25dbc575c39361b31b222c87e",
@@ -345,6 +459,7 @@
     "themes/swirldesk-matrix/control/operator.css": "36dd367553c13c77e0fa3d3f7b0e6948a3df67dee482ed2a88af203113bc1592",
     "themes/swirldesk-matrix/control/telemetry.py": "9e312352107f573530140cfc0171998259f0e8e14ef9a01a0899aa28ef60afc4",
     "themes/swirldesk-matrix/dunst/dunstrc": "634bbc4f4a7389afc565e4697e2e4e3232ce3e13296dd90c92620076c37fc166",
+    "themes/swirldesk-matrix/firefox/userChrome.css": "2aafb80233fdb1b148b7cc4ecff3c49fd8e16c1ef9918342b1a0cce3610ada30",
     "themes/swirldesk-matrix/fuzzel/fuzzel.ini": "d0bcab8c57b9bd5f063e738b3dbf3ca153d252bc72676043d43db1325c2e46ff",
     "themes/swirldesk-matrix/gtk/gtk-3.css": "f0c3df3fa3fa413f480ebf193be0baf2d8785d09b084dfb8a2b0ad6650e4bad1",
     "themes/swirldesk-matrix/gtk/gtk-4.css": "3d1d84301489ef3faa7d0bd478ace7c9f695d95da8702532ba38907efd6d2f60",
@@ -352,6 +467,7 @@
     "themes/swirldesk-matrix/hypr/appearance.conf": "c12575769bc0a482946600755c79c3590f9593547324afa4513b8bb41717a344",
     "themes/swirldesk-matrix/hypr/colors.conf": "f76c975893aeee7e782863f5441843a1bc6408fcda5fdf87b53492a287950e34",
     "themes/swirldesk-matrix/hypr/cursor.conf": "bec5c58bee95651ad13eb7d7d8a916643ed467538493dcab23070efd779e536a",
+    "themes/swirldesk-matrix/hypr/gtk.conf": "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52",
     "themes/swirldesk-matrix/hyprlock/hyprlock.conf": "48caa7899134259b61881680d57c8246ba3b91a9c4510bab7cfacc195bd15e31",
     "themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/index.theme": "c4b25924a4018d4314532a19509474bf4fcab400050810fea53acc0220d5d038",
     "themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/Alacritty.svg": "2a570c21dbab947c7e4b941c03a21cbc289990e9eaf03e880ee428454749c0b0",
@@ -503,8 +619,111 @@
     "themes/swirldesk-matrix/wallpapers/matrix-construct.png": "db2372fc119486b4af0fe02c57748ddc921fa8255d6c6b7e7c8593c5ff243522",
     "themes/swirldesk-matrix/waybar/config": "d28ddefa06844fdc72a391a76151c363e636786c9ef4362bfb880b0adc7b740e",
     "themes/swirldesk-matrix/waybar/style.css": "5b7aa37597930a010357d670d69f976bf4c3614182d97d0680cd8eef17927d84",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/all-resize": "link:move",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/all-scroll": "link:move",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/arrow": "link:left_ptr",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bd_double_arrow": "link:nesw-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_left_corner": "link:nesw-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_right_corner": "link:nwse-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_side": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cell": "link:crosshair",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/closedhand": "link:grabbing",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/col-resize": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cross": "link:crosshair",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cross_reverse": "link:crosshair",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/crosshair": "681808413fa114fee851796c46b80d620222cae834c3cb368f3332bdbaebad79",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/default": "link:left_ptr",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/diamond_cross": "link:crosshair",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/dnd-move": "link:move",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/dnd-no-drop": "link:not-allowed",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/e-resize": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ew-resize": "8140d66441fd0a2a553fe00397614feee721cfc3bf4d8393a950da97ef8add57",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/fd_double_arrow": "link:nwse-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/fleur": "link:move",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/grab": "201b133e967202b293d479484f56d9f4adee417da57ebf432485ccbe9a7b9906",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/grabbing": "c846c37748910c17841ff2afe02f9dce2b4619a829f5c8458e6b823d1203dfc7",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/hand1": "link:hand2",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/hand2": "cc740518cc38e56320bcf3c6c9464bf7203ba8cb0b7ed6173d7e8d92e713f9c6",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_ptr": "f94faf0f1e7ca5d274a8829fcba9d2d467ea5e81e83f1d67ff031ea2131f08a7",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_ptr_watch": "link:progress",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_side": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/move": "a68574dc4731b08d86237ae9cafb85280acd2b795fee0e59e133b297e6fad0e1",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/n-resize": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ne-resize": "link:nesw-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nesw-resize": "d2911480398528034690f308cfa9b66c021dd1d75eaf04bbcf8fbc333fa2b18e",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/no-drop": "link:not-allowed",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/not-allowed": "d4373f059ccc911de84f69d8fe899c8cc2ad827ad4eb0da439751ac4c61742a3",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ns-resize": "5a28e1f664fecbd4969242643bc39955bca014eb75b8d6ae290b97d066793f51",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nw-resize": "link:nwse-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nwse-resize": "ca886152ba04677938f98114e42e92f281fefb1f4d3d0c208e3ceb9f8bd1a3dd",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/openhand": "link:grab",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/pointer": "link:hand2",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/progress": "1eeaf1e9aecb3184724b5cb0e68bae83711d7f3063ada8c618a0988cba479287",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/right_side": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/row-resize": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/s-resize": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sb_h_double_arrow": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sb_v_double_arrow": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/se-resize": "link:nwse-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sw-resize": "link:nesw-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/tcross": "link:crosshair",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/text": "link:xterm",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_left_arrow": "link:left_ptr",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_left_corner": "link:nwse-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_right_corner": "link:nesw-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_side": "link:ns-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/w-resize": "link:ew-resize",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/wait": "8d295fc856f7a44884c2fe4cff73f858860dbed702f45063d570bb2b7fb9bbed",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/watch": "link:wait",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/xterm": "5922fe6af5f4fa175ea5a17265eb1b0d7896420a2ca24f99586a519f0f00cd05",
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/index.theme": "13c8a20453d4e0dbe8d99010b6cd1ac96671b0c689b0a9501b9d594e1a0cca1e",
+    "themes/swirldesk-sandline/dunst/dunstrc": "fa51156e0f1339e21ef0d4d8ce11f44f503cb15e60c9d4afb5889dcd4c10e89c",
+    "themes/swirldesk-sandline/fastfetch/config.jsonc": "cf2f7f0099098a3e309cde73021dff5b2c16485c910a2bb91da36f79a40250b4",
+    "themes/swirldesk-sandline/fastfetch/desert.png": "c25d0ae6916840cdc275a64561da68bcbd4e3ce276e7118ea60f1f199b79f33e",
+    "themes/swirldesk-sandline/fastfetch/dunes.txt": "7b7681de1609483867db2ec5c5760765e1766bc475769cce268bb71869dca24e",
+    "themes/swirldesk-sandline/fastfetch/plain.jsonc": "c70bca13eb19ca3811193455eeefada501ba567b5cf9467bd7a17b5e8b03f160",
+    "themes/swirldesk-sandline/firefox/userChrome.css": "35c00f60ca19a0f6dfa3503ae5c0a81fe1d905146f823740d16f7d3470517886",
+    "themes/swirldesk-sandline/fuzzel/fuzzel.ini": "35a57673043938133b8b4a1d4f4465b84f0acdde603f94b4935f19e08adf4741",
+    "themes/swirldesk-sandline/gtk/gtk-3.css": "243ab85f7ef1a49700c8b0984a9a1d4f679880609050a70d4675ec9fd754d503",
+    "themes/swirldesk-sandline/gtk/gtk-4.css": "82b02343cbe382e3a8266eecaa80431bcb47d93e1aad8bb80d14d5466a51a0cc",
+    "themes/swirldesk-sandline/gtk/settings.ini": "bcd163c10e69b4cbee9b80d01aa8a766e088e1aba7c3256a119529a0e9b24406",
+    "themes/swirldesk-sandline/hypr/appearance.conf": "85156329c33cf1e6e11ba1a731d7bed50f4ff0604febf52eea0c044ce7734089",
+    "themes/swirldesk-sandline/hypr/colors.conf": "cc72b3853c2c554f77de8496af242877958436c6389065ba5b8d7e3deea27d86",
+    "themes/swirldesk-sandline/hypr/cursor.conf": "7b837956f5464bbf8ba5f63f2bc1d839be5c843862f21faf67c074a267851c78",
+    "themes/swirldesk-sandline/hypr/gtk.conf": "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52",
+    "themes/swirldesk-sandline/hyprlock/hyprlock.conf": "c07903c4bdddf29a020229c95bd23dc234f55ebb3ee0ef2f253e875b84202a81",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/index.theme": "3dfa11f9f1caac4ff9109954d915ef1fb9306dddb74d8a8466dc3d8374ac2513",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/devices/drive-harddisk-system.svg": "aee3fbb4addd3277347f8043fe014b93d267d19afd5f51218f3e66bbf96a8054",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/devices/drive-harddisk.svg": "aee3fbb4addd3277347f8043fe014b93d267d19afd5f51218f3e66bbf96a8054",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-desktop.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-documents.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-download.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-downloads.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-home.svg": "b6b06ca2c359631e740c1cd855283d86f82adf298a08ce83e251843104a4e9a0",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-music.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-open.svg": "8cdd3b281868805318be9ce1c1aa8ecbb573826a1b31a4918f572584c4a1b870",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-pictures.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-publicshare.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-remote.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-templates.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-videos.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/inode-directory.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/network-workgroup.svg": "1ac467ee0feb27b2e6ea04ab359703e968a5abec61e3bc6d495382cebef2e98f",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-desktop.svg": "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-home.svg": "b6b06ca2c359631e740c1cd855283d86f82adf298a08ce83e251843104a4e9a0",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-trash-full.svg": "bec3a7480cfeeefe7180b57717752d5d36167b942d1b8dd0c73857c1f2b952bd",
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-trash.svg": "bec3a7480cfeeefe7180b57717752d5d36167b942d1b8dd0c73857c1f2b952bd",
+    "themes/swirldesk-sandline/kitty/kitty.conf": "6e9d9887adcae0af9c9c8cfd1f4a9813223cec65b8223c36497d202da78ee900",
+    "themes/swirldesk-sandline/qt/qt5.conf": "4b84b1c905710726c23807f3ada26775c58e096f83a2c609794582d07437fa13",
+    "themes/swirldesk-sandline/qt/qt6.conf": "bc9afba6e9b24b507ba9785294924076bac9517009f8207ac6ec9846a751b94f",
+    "themes/swirldesk-sandline/starship/starship.toml": "19e9fbf7279487f0f24ed389a049e76daca4232c24ac80b6e6fc674c63c9ba38",
+    "themes/swirldesk-sandline/theme.conf": "abec9b2e7db5ee207fafd0691d3a12c122250020619ab057dd5888456cfd39f5",
+    "themes/swirldesk-sandline/waybar/config": "099cb7a634e4510d2b5fc8994d095e647a0242db1a103a82d7345ca3afa8679d",
+    "themes/swirldesk-sandline/waybar/style.css": "1fd5ae676b871084ecfd14ddf62329f9fa8f60b700670f1d482fd80be1d49dd4",
     "themes/waybar/swirldesk-minimal/config": "10f683b0585bf0ed1a5f2b232c97fcb6f3830c8416c8bc31e30d7dec05fdcf1f",
     "themes/waybar/swirldesk-minimal/style.css": "e591099c705ffc3b3aaf02cc71a58d3038074f6449642f09cd117e20d622ea0c",
+    "wallpapers/Sandline/dune-horizon.jpg": "712f3c377eef7ad92ce4c7becf17d497da0ae393c1e9e0c57c7aa64fe70c71b3",
     "wallpapers/SwirlDeskFIELD/field-topo-aor1-ghost-1920x1200.png": "c4e3e619ef100738b0e1db9cae6dd21d359f0f38fe0c6c9039a7e21cc9fdd674",
     "wallpapers/SwirlDeskFIELD/field-topo-aor1-ghost-2560x1600.png": "27856053c9b2fc38b662beeb2471c98b7943e7e08f1b2911aeb85551c5abaa96",
     "wallpapers/SwirlDeskFIELD/field-topo-minimal-1920x1200.png": "c149fc8c3823fe09527bf29d537802c9533a0a3011e74ebd2989f5d4c7852b1b",
@@ -532,6 +751,9 @@
     "zsh/.zshrc": "011bf7200cdb8ca7aac39304d5944503d8eb0f6eb2ccd9b7dcb00d972b98703a"
   },
   "known": {
+    ".gitattributes": [
+      "e2a88b2aa56df16297b3e92d491f0a031f3ff0d5549b46aba8f618edbb6b7048"
+    ],
     ".gitignore": [
       "266dd8a7f2b5e1ba0cf76ade075028a624ba1e3b3dee8edc64bd9983f3bdaa19",
       "3cb5f486c5c010b6392e1e221056f62fac2628d24893da1b37a05ad732a093b4",
@@ -587,16 +809,28 @@
       "2267ec4a0d53b7c5e3932599a45aaac6a03c61a999d432bf0be09bff7d159867"
     ],
     "README.md": [
+      "0331433bdcdced21e171641c931250a9fbc36cd563118e9c290cfc5093f56f6a",
       "0aeb42127c6b7871cf98233357d5261631633e99eaea86b6e48ccb90fb1b899b",
+      "0b991e3788c98b427fd4dc5b384a7a0472b9aeebfdaeaae65a5165b17f4e32cc",
       "137c24b0ff2b6f7308456e7d4792be0c0b3c77a4f2c16b4f382773718ebcd09a",
+      "323b4e630a0781e6407ee580a27c4de453d7f1689dc42555564cf83f769af8bc",
+      "4f656dc5f8594a1aea8879058534762d02c1abde8a0b14485a28a3b804929ffe",
       "4ffe573af862cfba5115bb99d6ae9762644390f027b07f33408828d679d42e95",
       "6003c79ab5ba1650861e72c74e87f28ccc07d3831aed4039f4fad4b719b682f4",
       "63806bd5cf148d2aa9f54c089a0c3f1c50fa3b45add78784d9a28f77f4ebbbe6",
+      "69bf5b8770c8df0a9e7ba4ae109eb4d70a78c90a4d4dad0f42f11ba36e5eedd8",
+      "6fddf2cede57972d879024b9153674dfac665578057027059797e1e6ad8d9cb9",
+      "7873ff38a4eb2507a68b7f3e13d1be0ae639b794073cc5602de32e67c328cba4",
       "79a2fed693bfb88b801bfb0c7ded7072cc636c2012fea540cdab2c99a074e8d3",
+      "7a767ff642d829b1892eeeb41b89ad608773c609c471ba233557476bd67d8766",
       "8417fc35cb39f2b9fa642084c2f5f6626dff350cf2169669433c5c10905ba0e4",
       "9e128eb59a0131ad80e2ec75e2981ae31e8f818d21ffb65f19606dfc9d264321",
+      "a5fb1d7b8c642a49f717cf79511e782f00f0847e11d591ce202057974762d5cf",
       "afdf0e1e7fb19b973a2d498a70d652f6509a3aafb0a56209d5fe2235a986bd41",
+      "b061d4334aecfd3a0fb5fdfbb0146a8c74cf81a9d976db1d5f49cffb078e41dd",
+      "b2f39f0e2c2074e0047c2b262c3609ea1edf5e89d404879fc47a4a17fb70ab17",
       "c62682f5a86e9a64ce5711970ff4ef6d5fd10f9c7fd34b14c97f0a8b428c774f",
+      "e6a242b9f1e0f03f3386304b08906d0d1b84196fb4afe1eb860ff1fd0eef9c27",
       "f46ca2e55808f2d985f1a01e404d13a31c44a7352b5435d42b44fde313cb8995",
       "f5c0ef455772187600ce6d18d415cf43fdb4d867cf0061f45a47cce1ca5fe38a",
       "fa61a1de8410ab1a936d8261002531c37d6aabacbeff44a65a7e7baa8c425427"
@@ -606,12 +840,29 @@
       "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe",
       "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
       "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d",
+      "21ef32173c9a1e1e3349b3d3bfb6d5fad7c08f920f186e72c4d59867f70d93cd",
+      "2288b743fc620abab5864eed37dcb4da154aa8edb357879581415d35075a4737",
+      "4b66c586391685c66b9e99844c1926c66a009478d96c2382bd7fef374dd83567",
+      "56715b43632811bb508b9d34a4054c3ec214c3be8271d70fb8dd9b45f94d738e",
       "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
       "5dae0c0a5ed3cdaa78704e25bb38d72c31018311e933283d06ed4f93360bfc6c",
       "627c3715dbd8d4505f82d6d11a9c6a4ddf7a5107360578e30ce6bafc1c150d56",
+      "62e5ee6a08b566c914b278a9dab72e81cf4618451dd5c41aa748f9ebec6586f9",
       "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663",
+      "6eed8ad4a56aff588eb7f017e7494c5339943c57bdc3effd27a23c93bd264967",
       "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca",
-      "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989"
+      "78b591400c56b7b67b8cb3b2b8a8e65e9093897f02ce0878e6b5405c68620fa7",
+      "7cf4738f0e54c4745a2c69a869ff5e2b54abdad835369c944f6779a7b841cdde",
+      "8fdd116e651621c0c908362ca9075870bafbe3fc45b30c27a7a80beb8e3fa72e",
+      "ade0206f8b18b3032a489cd153e3c49c2a651d727d180f6c334c9e946db14d28",
+      "b3605b50fdff492a035fee82c6cc9489952cfd9eb79dc6f3578c22eaef239d84",
+      "b904179e521539c2ef35196c1ef635ecfd84dc33576f7dff8e8da85e4a24c640",
+      "bccc3e5d2a022e82289a8c5978d384180828aedb1b67088e6130a6e0f84fbfa4",
+      "c40277622a0ca2886567591316d3b239b3b196d4a4af5367b2c73fe79abe1651",
+      "ca3478ec598edfa40ebecb833ccfc65b655a8541bd47c5dac8788399426d679d",
+      "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989",
+      "f2530a3ed824cfaf21c0b2fd2c4dc60c15c057c288b93016f2bdc247e4545f39",
+      "ffb4a602fdae0da438159170e16ac00783f8c5b1958de6ae7c51d963b5156f0b"
     ],
     "addons/kvm_windows11/README.md": [
       "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
@@ -654,6 +905,10 @@
       "4d5df615e3543062f6bd2e697eb0e713b04b0966e1dd8210eb722da3cf81fa10",
       "a417acae4ca23a3e8c1a42ef1c2543fbc7bc603e58c0840d217040314e9a9fea"
     ],
+    "bin/swirl-firefox": [
+      "9022c881808071a4f81098acbb9d43672fdcc96076c4d726aa21e2922230520b",
+      "b6881333608504980f96847e8dc82946d76b5005e82a937945a0c8dbf9975174"
+    ],
     "bin/swirl-matrix": [
       "b824d092245052322727540d739b9dad9e8b75d4261bddc15655d3416ca7a992"
     ],
@@ -664,11 +919,23 @@
     "bin/swirl-mpv": [
       "fc4e68135a73476143328673ae079b3beab606c865728132e10dc42340f0c43d"
     ],
+    "bin/swirl-music": [
+      "97c7b7e8783b4de52b680342746f04cba75cde890d7ac522b2be04216dfaa805"
+    ],
+    "bin/swirl-notes": [
+      "3794bbe2827580ace6853200e356af6ad9040442eec8e5acb042f65baaa2d61d"
+    ],
     "bin/swirl-notify-toggle": [
       "ff33a092615fcfc80c534a9b117f205c01a4c7cf22ddc1ccfd87d0bb40288b82"
     ],
+    "bin/swirl-qt": [
+      "69fcfe66691b222b074a3bf06bb2d35a47b06d28d55161646b4cf3556774697c"
+    ],
     "bin/swirl-restart-ui": [
       "a00adbe1d5c8b3ffd3199cc384b762a02cd46404966da639e69fc1d2a03919c9"
+    ],
+    "bin/swirl-system": [
+      "15a5dc4a0e013032cc08a89a58e655f17725f6d3bfe33c19e1aac68b9575d77a"
     ],
     "bin/swirldesk-doctor": [
       "3389c7cbe33b743d9f2794eaab6d9380d47dd26e6492be9fdda2321be03f98ae"
@@ -682,37 +949,80 @@
       "d47eb703bd2d8b06c6929325bf1bb91456d62e2da7aa9729626cd22961e590f4"
     ],
     "bin/swirlfetch": [
+      "39f2c9bc72ecc6b1e2639f6c6a22f4f9077035a01d54b5410e4a27fff4b11578",
       "52ed7057bbbfaa6d63b6dafaa47979c14f6d07804b9198ca4586e513bfa30105",
+      "917f7a5a083bcb6b9411098719771fa0aa23cfe3beb7fffa918dad5a1e28e5ee",
       "98247285d3eddeb5ec67e1d02b7ed3290ddde68a7ed66184b11dac6f466453dc"
+    ],
+    "docs/ASSET_REVIEW.md": [
+      "b0fb094b9830d3b0deefc41a5b3afb1004ff036d9c9507e9aa4d2d5bd0b1d386"
     ],
     "docs/CHANGELOG.md": [
       "0d916407ffcc3419bdae91ecdcfe3408c6f3cf6b8d99a4e997ac21a910c53a64",
+      "110f46b18fdefce750aa70be29fac344fa8170d04898c6184d3ad9899dc9adeb",
       "1be939192d2379f8111bf597bac7a5c26b6e33e1a82ba72a429b6e4d5ab9bd68",
+      "23965bc01fdd2055f06a5ac98582faf72da4cc34efbd6c9faca2bc160d540008",
+      "23e34ecf49082b6ef111e25d4289563cd98352a110eec13456ab2eee9a9b2146",
+      "2a8d9c63e4a06329d14845e8c8bd90115d7c399f3d3254e490ccb862e0a25d48",
+      "2ee8e88ac23aa6438790c28c6ff320029b7e5d9f290beaef3c1cf935bda07f58",
+      "2f62b41e993261b6f27b88ad637fa0c68d161c9c50068c5864be9d4c5532a329",
+      "31a8cfde17998989132f80537c5aea1c9e8215df69a8a4a905cf63b9d3e2887e",
+      "43e06891fb892b572640b46552029f51720f312a22d27aa5fb62edfa681d3c8a",
       "5e0361c8885f57897f540e2d53483dfe66e9659450c3cfe7c3c888c9ca0d3ef2",
+      "60349619bf2bb02d60e63f254a4a602e1702793a8aa0bd9792b328388d8ba747",
       "67cc3a5179b9c4f0f001ca421d0ff82cf5bab47d169f6ed49088e5d3bd113558",
+      "6f17a37951143dfc11120a0976ab468128c5f7785347c8d63671e898ad0c7709",
       "738cfaaf370dfd298bef740404114a2a9c1f5e331fb463d4cca672c181da37f3",
       "7c7a2c5cb9b0252ec990537165df17241cf8ca996d5f50acee2dc7511e58275d",
       "7e6570433c0a1a7b843147d140c1dbf0c3249c58f85bfa8c6a3fec21cbc1e257",
+      "7fbd715f78cf92016ca2cd340dbcd85c1680ad1286f65ee9769168eeebac6d91",
+      "84a141335f82439fdf742ce6417bb4e69a1016513aec5468cad377f45e0e4869",
+      "8c58b0afad23918e9d126607259e4086ef59ebd9e9aeac39999f9f4eab28e3de",
+      "9912a1b1285012ae32954b786ca1b613a01304f90dcc15c704163be195c3c25e",
       "ae6c1d01ead9f084ac3b6da893579a5233879818e979d1eaade3433b511a30ea",
       "bb75b4ee1ce24f1418cef2e1a80978e77a6b6e8ebcab0b5ec86d3c814d3c7f3e",
+      "bd75c5f27b6aaaad2e2f8d4d8a89dca40f29adef99456b13501da8229113877d",
+      "cba4d9a9a81583255b270e24be9a0ae018e07c967a5874f101230a0ae438421c",
+      "ce48824967674270d252e50376b6d38287744803f55320110439a18b37b05376",
       "cffad1ea0584b206749a5cb1d0bdaf8142939bf32d7ce27d9f368d956100da9a",
+      "de0ca7ec6261529f40a5574fb83ac1600e6d5ffb45669645356eda23e27dac46",
       "e0d73fc356f583859d020307fcca6bbb87cde997226f0c1ef2741ac184769517",
+      "e0d9be74cc21a2e10883d674fcec35617662183101468fed141f6556e8bc7d1d",
+      "e2d78c291b7d59ccf8fa474cbd8ada002cc052fca9d3c2c92a89ef4e7f18b0d3",
       "e36c84e5ac84448e081c6b7431e2f446f2f7f7f7a1d489a430edd51fafcc2567",
       "f19280e40683a2ddaa41f7030eddff2adb9ea3d1af1a8e7eb2a44f38dfa38b05"
     ],
     "docs/DECISIONS.md": [
       "03a31a7dc88c80bf98599e83bcb5334be5b98adf0347ff1449e798dcfbbf9bf1",
+      "03d7833d9456b991c57157d9eaef88349887a937f29a72394dbdd34f7a15ff56",
       "089c6028c7015766e962b6b8ca0a7b629b49bcca33fc494998cb3e627cbb7631",
       "0f12957c041cc5ad353fe24164a28a5d73d13434941cf16a28a188d0797e8977",
+      "0f5c4812b328be61f191c14b413da045e72f942ff1890ba3e25aa50092a6f888",
+      "21a9b5777424488dff8425ae2e224759b443cf6120cc71106994245feb79c22b",
       "345a1ed42c2fa1b729d6e2fcebe212cd290bd4e8133c829842ef564be005d882",
+      "384bbdca2690a166c6ad5d427e652a4e5e52bd4faf64ca3ccbef2576d85c2eaa",
+      "393e217ac3418da1ffdc1154f13baa721fe669e3fe038a96a764845e831dc563",
+      "3fdc445b846d2db86c54a6e86cc7c6b67209738945d6679dcc0e944da8ffc170",
       "46aab2483b3cee229c96b65f2706512f8728e669aa633360b72dc4597ff7545b",
+      "5d1167e76ef8da492645556127bff205e0288f0ffac10439500f18f9185855d8",
+      "5db373dad4204056ca94b1fee22554c2bbabe3003f9594f098fb604c7177245d",
       "6a2a2e269e95d93753de6d1fefd624f377ad93b603685ece8d4af311854c430c",
+      "6ba9a57060bff5446ccb1ca0f57fde37f497589e54256d583bcdd3c5381d455b",
       "7332507f9f3072e6690d272010334749f9ae073f4627d5c2bb78641a087840fa",
+      "8ad5bbe5f81436135270c285747566138165d0db1ab4b3e3cbde29093ca25160",
+      "914ba1831fb85153056e87d3647202f0c0f3fa008e3baafeec6ff00ad18a645a",
       "916aeafb482a5fcf0c32423347eb9c07ceea26d6229ae8a14e22d3ef3b3713c7",
+      "9cbf0f9f484dce6821cc9b0670e00647f1f2043c6437fca83cdbce5d87dc0f92",
       "a102d33ec34a64f491e55d0bfb10b962433b0b7c9220584fba1e2513cc5cb8d6",
       "a326d59fbeb8c6b03879376d4d03ffffcce70f2411b2396c293a3e91482f1403",
+      "a38c6e7442dbdab9defccf16b42866408702c96e037f668de490bb04a4e0c014",
       "a73dfd238e0d459eecdda71ce7bcadaf925a1d1a90f466ddeb21ff7c97a283bc",
+      "acbee8ed035a30518bddb3f25d050e0f63dae0f9be35e4d9fea88419551b95eb",
+      "b1ca659aeeac5af3f09f570219e4a0e892099b2dcdd839815f407637bf893140",
       "b4e65a23cc5a13de4b64e75ff216cb1b2209075e1ea9016ccfcdb82debf3363c",
+      "c488a774f1d09648528163fa27ab45f51a5995bbbb7533e5c889822b178e9217",
+      "c81217cddf59d7ef662eef21f56cde5cd1ed2e1bf4690a2e83440627115b442f",
+      "e35674bba1e0deb734d82414f5c8961a0481ad9e0ceba1c77e9cdb8ad491c5ff",
       "f971e882f2d3ce58ed84c1361bd552c90c14ddfbedf094afbeaa8ca223070ece"
     ],
     "docs/DEVELOPMENT.md": [
@@ -721,37 +1031,74 @@
       "32f3f9c6d58eb9105feb7d9aaa9c1b27a6ae74fda3fd80a12b3d3a7523039092",
       "34a43906c6c43b7a264a64a9740f502d0a446858f361ade403980de80cba3b1c",
       "44a90c2c413e90a4f641c84cce77050f0427a22330dec12f60f74b6aa0ea7655",
+      "465cb39e9e16c8a9d0d614670c443553f1f082d1f0d7e374239ca5bdbb6d16cc",
       "7c47e40a3a29f4453e74ad7dcb2b047efc0ca207cf84f4c7b172f6b960ad3e88",
       "98a1d22a3382b15e24559ee34b05be23aad94a760da13b6b0e754c73c591c7a7",
       "d9ce118531e59f84def09175caf8cfef32c9552d652d55d45f3b45b8b5e04a09",
+      "f7d80f88f130c6d15f444e7aace8a7d1ff8f43c3ef025325de0522dfc1fbbd54",
       "fcb76c7a568020a3061b9cb4df32ade0f77f8c52a64759235cb969c9d3dd9274"
     ],
+    "docs/FIREFOX.md": [
+      "52893d6551085180049ea29696320302cd09515d0596c2c7c3c2c0ad8904ff16",
+      "ca632a3ed10081eef01372e8fe549b64f2215b13004363b11b468078ca15ae54"
+    ],
+    "docs/GITHUB_RELEASE_NOTES.md": [
+      "b7667b6b7c0dc6013dd0387788d30213480d5b330ffb8eacaabad3d1464a38b5"
+    ],
     "docs/GREET.md": [
-      "009d0f40776bb0f18a26e39e03da424539ff36ab4a4f158aa13d8191c0857c37"
+      "009d0f40776bb0f18a26e39e03da424539ff36ab4a4f158aa13d8191c0857c37",
+      "988b411a06b25a087dbe3d36c0802523c95b40e67cbedea50c791bd54cca0629"
     ],
     "docs/HANDOFF.md": [
       "01151ea936ecb2f7ee435b9941bf6aea647e9c9a45d3c21c9e89e80912febad7",
       "054a0ed18a1f8f63b4ca992fcbc767708e00faa4ea891f84b52257534ea9a039",
+      "06d87e8c9ed7b5daac0ea00bf0a1f4da0f2d8bca6e1518597142768db0e4118c",
       "17d12311ea94cfe4d0e4bcc001c08047096b62d99303c7159d6213c9f400aa94",
+      "1c044b843c4ea8c454deb0efa4fb994a6e583ef0da2fe987196b85a1ba4a6201",
       "1fcb195ac25f0367149295e379a65d44be7cd72dd13b7aa63f1db41876173e45",
       "2274c0f8f000bcf6d4eb95b82d8a6f2de45879900aac8fefeb3e5b0a8031bd4d",
+      "37e3f97870976d07ae508a3a0a6ac35bf914a8782ddf34a379d96bb192a95891",
+      "3b8bb3f54c0d6b0d4fcbac1d1273459ce6510dd5eb6a7ba67945008662ede3ae",
+      "41196953adb0e604f68f34a0bb91577c3b4d0a86cdd611dcd2fa26a05472076e",
+      "434aceb3c779f118b29b560f351c8ba1b214c75a185910802ea5c7da410d7aee",
+      "4376679b330eb25c9101f074f801bd12dc1a67e11ee156f046a1271f2f3b5e93",
+      "484e641fb5d1ed5827eb27655b19221ec055b2635d3fcdf45e5cd2a06f3f20d2",
       "4af26b28cb6adfb95f4159aeafe69dba11ffd46145eb56f6327f47291de17e38",
+      "54424231fdd6ecd3e705145d9b73954d8927aa50bc3ee76248569b64faa6a1ee",
+      "56ca0cda1a2e56390246b1210c6a50024632bcfb098bd3eae89001c392558f5e",
+      "57bceba3b573084adf5c7c80ef5533c5f3b088a452324e6423bb240d73da5963",
       "7b8d1fb0439263fec0bb2f6c03431ae80f01cc7e5076db6022bf20a3dc93e7de",
       "7c86f14a9277daf6a6b6f04fbce473f692ab55b03470598a9f7855e5720e70d1",
       "85b75374f4b3aa1f8882e9051ecbd6f5bdbe48ea15f0e01b69ade7d73b5a3064",
+      "a02b0b7429a11ad8b7607fe5a706b21d916264ac7eb22727c37668d9ea0f65ce",
+      "a74a40bdbb7717fb8ff0620b4c7cdd0b06dbbe81823cf3f76c5f20f078075d36",
+      "c047bea9dbf1f3842e48d9d66e91467e19d40df47ecffc609d52c214aec4ab82",
       "c514744b269bd0c5efd80e4bc9153b573e65b2daeee80b97dfd878020b2c26db",
+      "c7f446e4bfa775c5f5fcddc6ba70f4d874d87a2035f0b9b2c0ea38611b4a8a5e",
       "d8dd5cb2ecc275518b5954bd7f623771d78bb7e4ec8fe315daba9b1f4d3c3ee5",
+      "e35c3bcb955b6f475c5f9e152bed8dd9e36d1dfdc8b5a936367aee20e751e373",
+      "e6c9a2559fa9d6e3d27b39969c1e49ee75d49adbfbe8560226b8130ff5b7da60",
+      "e83863466fc9b20fdfc5fb2dbc91e84f9240559c497ffc5c24950f5b0b8dc5b1",
+      "f28146dc9a7bd9c967873e1abf681e78e0e50d0a3530d2f9cb37bd83e7fd0441",
+      "f3b9a58e67157d7a3a1d2db31fa5ffcae4786088e4b526ac56a9b06a3b79a67c",
+      "f58e8a080e9afb0daadc2ea19511b42dcddd0d5ce6f21b8ee94cea1566666171",
       "f7c5d33babc29d1c7e4e7fdd383aa8309f335e443ceafa6b5ddeb6c035299a7a",
+      "f90f123753ce3c54e1896206e0a0055b9d39e99951dc86210d9d6b1362e3ce4b",
       "fe0ec64607b12183080a8eed0d2a9fea89645d8bce5f412493d08fcb7b468afa"
     ],
     "docs/HYPRLAND_ONLY.md": [
       "436873d13f159941f58d351f43b4ce6cb6848de1dde0d6f7dac30a3fcd4a071b"
     ],
     "docs/INSTALLATION.md": [
+      "026ec46458ea1320412f1fc841d8b2a409608fc782220a7376bf3b9af0f9e250",
       "100643469d290185a9f0f4d753dcbd74659cb3d1f97243baea760026c706ebaa",
+      "121a9c197024bc841b8b431c1aa0b4cb779a893b3620aec857c85e9b8799c07e",
+      "27cdce22693e9185dcae5b973fc89532758898e7ebb1bd02cbd8b82784851581",
       "3aace019a24ed610eb707e59e36209f6aa5a831dd6715c77b36d590326eac2f6",
       "7b5241a6f49f6aa3765503f7dcdab111f52e0007243d997b1aeabf21917e90a9",
       "8064b491c4c42a7af7d7075002ce539285f1e633f218cec6d44161e38920e568",
+      "9049bd6f133bf2f26ebab6fc63355f8699b8a6e4e66797da1ade97fe189f0e52",
+      "9091716889c3cbb70ea38f80dd0c6f53dc58f324491c72337055a6972248d129",
       "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23",
       "ba9a5ed4a09db8c2e3f0631871db69b59dc0633beb9c2d22b14f618ca1a60204",
       "df276fda2a9136d8cadbfb91adf19134aa772fe3b50b063ff65a747f7849fb59",
@@ -763,56 +1110,170 @@
       "e0f25006dba530f87f6488ec9da435e12b71e47463832b94502469b73bd81f1f"
     ],
     "docs/PROJECT_STATE.md": [
+      "0259d8d443e8d4561c5a999cd34ec46bbea3bd174d795e5d5ccff41ece246351",
+      "0c6d04015f93523f25a1c787627db0e3e72f1fdfbefad76856ef7cc1b48f5daa",
       "18b3ec653382206626bf7ff866df85b81eaa130f9250d1caee0a6f30676e1d46",
       "27c6d7f14d91cdc617a13580c3ccbab457353f5a51541fa933b25bc7fa856c85",
+      "2ad6eca7048640e9b21bb1db558e2fb91eb90247c31af3c2343bc4b4217345b9",
+      "2c18628209599c8139c450d2c0138bf06d3e75582105006459c55848f1c6c49d",
+      "2d3941230074ae53a2dfc7c322d55a5c1f8099c32658963e94cf6a5c975d8671",
+      "2e6b5e2789b933f90d50388b3213b34233a0d095a24e1652e3cc70675f6e211f",
+      "2e6e5bcbdd06910244506d66d8a2157fd009ba19a6af5a2f35579c8becf08502",
       "3b4c87e12ec2503a16379986b1eaada4ec403201aa93cf4457fd135d41a0164e",
       "3c1074aa8cb84bec28c941834b3e3ffe945890640433b496d73e8215b09d39bd",
       "3c5046f9621c8dd6baaa37e1b9cade8b0857a7794b0839b99e7550edc9a50970",
+      "3eeb4cada37804da46ad040235607b35d91860ec5f2f0287a0257f863c8bf9e0",
       "3ef963c5960279c5e7a89f0cc82150264a8d98acce62ce9447a33e7059210023",
+      "57a1ac746e5ddd0325fe8dd5aa79bc3b5479942ce82edec66e6b8e79940d2b0f",
+      "59e07b64113d8a6280134cca6df276fd33da441361e1cc982b5d0b17bd552085",
       "5e1c22749f5a15c6b1bae20877045bd7f995d48895731bab15114cd483b91ccd",
+      "7349a48921af0c4d3505324f1e674c6903c638d3e7064c4428a62819b366b792",
       "8bed9f8415eb9f514d0fb568ed4fdb91bac546dff18bb98ca3995ac4e8fc16cb",
+      "8d4d5bce6e47f1fac219e02c1173bcedbcce31fa0c32b4febc9b50da754d0069",
+      "96f6d78d464457959283c838a9d2806f41841e057ea29c9a131e5ed20bfd99b5",
       "9fd430acdd8c00650167f38ce365f4748d56799016098fda72c2045b106b1b0f",
       "a11a4ea9b48aed56741585df6dd70f4e85f8f4707ea8ade91756f2d88e01d3e8",
+      "c7ca606b6eb15cb473d18ef0fb97e8a6e2e9d9826f24a6bd8ee65a4381add997",
+      "c9f7be2ed80589059034612d697e323a9fb69518cb1acbd6fa1d161538373f21",
+      "d147bf753a4c4f37b7c99cecaf01eae0a2c7a941b896d932322dabde56a267c2",
+      "df083fc17c0f3b5887b82c3488e6d57b5a4fe1f8f70cd52924c8ed8123fa0c75",
       "df2e69ecc08a0fc7cbbdb94f901e6f72cbe58c4088f2dfd553b8d1eb222bb518",
+      "e1f877511e2e5313f8f22a0b7126752fb25257120558c10b9a54409bc6c375ef",
       "ed0864f73e8c462905194c8469dd7833487195be27220b4f69ad7bca17a67e7b",
-      "edfd29cc00c7a5394603f575d2d2d6fa740c9b41cf8052cdd670b4fb6a7ce143"
+      "edfd29cc00c7a5394603f575d2d2d6fa740c9b41cf8052cdd670b4fb6a7ce143",
+      "f41560623ef10be7a4a3eba2787f40c6bebe1347661a6ba28e52e2f41de6be56",
+      "f8df04e7610a4177976b480309d1a610d8f9afb71debd493756bb20f57d9c1f0",
+      "ff7d84cedddf1bfb4efc47fcd9feaa1e36904d487e9f523ca3c9b410b58add78"
+    ],
+    "docs/PUBLICATION.md": [
+      "2d859132b8f2c8896be9efce1b424481b28b05894edf1597d35dd2d687b7df6f",
+      "c26354df5066c9ba195c3b77658a0c40c0380b16891578c74e15498c87e99aa8"
+    ],
+    "docs/RC1_AUDIT.md": [
+      "621830106ef7092f5b3245a7765d04c58a8df7798706615aac748049a1b41758",
+      "f2a8e7816bb7e44dafbdeb8459fdcd1bab01cdd0704dba3580f8a2365ab9dabc"
     ],
     "docs/RELEASE_NOTES.md": [
+      "173206c333fed496ad504ec92a21844470edc3ae6250c449e8c8dda2edc54cd6",
       "1fbfd355bf8215502ed99449b0bae84d95502fa1ec9f1892c6c07477cfe7f999",
+      "3244e9e66062d905af5f96bac3577dad907f530d0dab5c16ae8a4f8eea34f7ce",
       "376566a0d79226b1160cb64b99d462b97af63eaeb5007b64d696f8b8883841d0",
+      "47d98bb2275ff2e819beb03360452a74b5e3ca969783556dd5b2424dc2de40a4",
       "59ccbb08abb711bc461286fee4d5ff5cddc059340d3443ed960379d17d16e1d4",
+      "66e344d008c2850bfb34e72b495c08827ca7c01419d6088552d201c89654fcb6",
+      "7451a46badb93b3afb5ee58e10f754fae6751166a0e60b79ec5f95d460709b19",
+      "81409364671d3ce7ef27b600961d942c764919016223d431cdf35735f3fb1fac",
+      "86cdf8b4b21d1105627caddc8726a6612c63030f7084924d0c435ef5af56e307",
+      "89acaf17dd4445b4cf3c9c59616c5661802af1c154f2ac3bf6a09edb90bfb102",
       "91729abd374fd8c3cace9175d7ba567e436f185422f6aa2c7110a5090676965a",
+      "93fbd2bd1a47e69d9b37a41c935d5c3b63d249abedab619bce3400388117daa2",
+      "9e873767f6f521bc45a2d41394247f30ea118c6011c82b38a3165cf7f1fcf6ff",
+      "a9317e52d61b3dff56cd76d1068762aa1414645ccbcf9f552307490e9334373e",
       "afef85ae71b5c03fcccd38c67369544804b5e3110ea006e89e92b5388b6674e8",
+      "b3e0cf5bfc23f1422505a20d9b40f33d27ac9396af711a1c76cebf36d21569da",
+      "b458d5a0f9dc38d87a4e14456824d55d832b2f61b029f4f9f2b86b112537bd26",
+      "b9002c5ecd7cdd46478041ba69594496b93216bbe906e551965692406ca310c0",
+      "ba6ca45ffec691075d002305c7f509b1621b7cce5b3f9577cfcfc6bca3d7e9f1",
+      "bdfe97e72d3a30bcbfcaaf893f9b74fc41b0172952a561eb4f6736b837378f95",
       "c27975945d3bfa2b53207cba436707089329e402d282eda733b02e878db1f9c2",
+      "c508e1d1ccbd03c095bd3a1cd4dbb1488c25649b3dbbcf72ea352d2802f0437c",
       "c9446210e5f1bb98ac1278581f874f6b96be64f9f86b442838f1d1065be89712",
       "cc1491f2fea69f557f2869fbbf3c18f7d4a62775f0c2abb8ad094a08153df189",
       "cd0ba1e2a6bc02915db03d2222db74e1f0c9dec592ce448c8354092c21f3513a",
+      "d852caa6407c6829639caba7e8b5af14bf1afd1c3fa429304eda06dd18e6ff45",
       "e325fe845e94b9671d0a31892643966c9c2245e44c6035c410dc4d38c9995f86",
-      "f95f619a7fb96945f6cfa4a1ee8c5c04c99dd19aba12630a88d91b20e52fa6ef"
+      "eac4eb906449ebce99b472ffcb4b24fc5dd779ebaf8a76b419ced33e11b6b132",
+      "f1e8c0388b1f8d2994e18095cde2e1452cb451344b65beb2fc31a3dd20c267bd",
+      "f95f619a7fb96945f6cfa4a1ee8c5c04c99dd19aba12630a88d91b20e52fa6ef",
+      "fd9162d1f94c67db6adbc243acaddb1812fc4ce5d07b16d9b03386b5680ae6b6"
+    ],
+    "docs/SANDLINE.md": [
+      "04676715019553c4855bb0377b89f39f718723c9ad84d8ec186b91ca9f47197e",
+      "138d1cd25a2ae637935d7f7765d633cbd7fc361429ad424a77e2528d15c42105",
+      "3243c752c817c67d3cae0075bc0be2d9ce420df83e91a95932355e9f0f1b72ec",
+      "3bfcf398dafddd76e10ec8e16ff3195bb02533f4894acc979f4bd49a6fec3676",
+      "41810fe4bc779893d1ac9c20a0398af75a56d3a1524a60e5a267ddc971f646eb",
+      "50d39c327f83314ff40bab82102cb90cabbab167ec8462b693cf5362040c3beb",
+      "690a4e85ce4515c2b31c3c49af3780a1d806e60bc53d1808704313589a7ece76",
+      "bf27ac9e791dac5b2d1f3352fcdc57f5e03565fce472e72ef07ab23984042a10",
+      "cef6cc146f5d53d86451097092619d144b4d6fdf195af07f406e0d716e5e6239",
+      "f7339f18b1f1b7fe6783371183c4bb87a50fdd67f3ab08cb9d24130edd519779"
+    ],
+    "docs/SANDLINE_DESIGN.md": [
+      "3a72ddf340c8a51b056a51abd48578c3d36a2d4b28188b2c58e44f22e746d8b2",
+      "5a6644de128ac7e4c5f422e68fdb4a7397ba672e8b475e587387df5180a1f2f2",
+      "ada196ca1f4f81f1b3667d4d1ee5e6e0f697c7e2d6fb2d574a01341b8bfdbe71",
+      "f96b2857ba492856fd5985e351c01f9f574121645fc35cd37a24a3b311ded776"
+    ],
+    "docs/SANDLINE_MUSIC.md": [
+      "e5dcbdb492a1e3762dbf20e6d1820fe72427348b11d0816fc48d2875bc75c760"
+    ],
+    "docs/SANDLINE_NOTES.md": [
+      "1b9ce8a49a718382b884f91764a3c3dd673dd1dd11457124af5158ca25c3c542",
+      "44d2e33bb629bc8a4dafa8e2322685cb80ceb6c521bdf288007b401cac8d4a9b",
+      "d277c5ad8d96b84a3bb06fefd716e67459f2b5bed3e5d6c3bb6e59765e253a84",
+      "efa8778de407230f67b192893fb7657ba6f59b17c15ab5d6d4c07c700aa97e08"
+    ],
+    "docs/SANDLINE_PNG.md": [
+      "1246c14e3e75597c23b4ec1b1950ba68d490ccf1282bc5cecefa2a589bf87b7d",
+      "16e6413369f0381aba0b31ad74ecd3b02fc88f662fafbddb5d101e7b232f5c86",
+      "570c63d380f463cee6dcc3ca2126cf3cb607bfb484c6b89f4f6275c03cf6d384",
+      "6d8c574d93addf569c953bca01fdc768f80352de3a8a2805bb71c40d0265a0e2",
+      "d3df6748831f9c4bf9d7ef96eda3f346f539d3fef24ec5634a336d0f677a5da7"
+    ],
+    "docs/SANDLINE_SYSTEM.md": [
+      "2264f20e48564775b78c5fef2fdb8b8beb2e89df92fe6d193ae544a783ab75a8",
+      "5da52ba4c506d588c1a0cbd2b83f0559bb5ed9d14361ec52ed0a9b6df71d314c"
     ],
     "docs/SESSION_LIFECYCLE.md": [
       "18a55af68a13e3d38df3802e0180ed0353c22cefe5e78f1e03f527617c10680a",
       "beac09cf4395f761bcf7aaa857c7ff887985ce2023d9879c5a8a70350dbf1781"
     ],
     "docs/VALIDATION.md": [
+      "01e9ae2f2a6f512931af55a7dc2f72b9aff99efa638d1be98fb56d50ebf825a9",
       "0e1df85e5263f94f13d686b53fca69f353e18ca1d998f496951fd96e71537927",
       "112ab09699be16c19614a677996856813f602db05f49906827002d2375a3b9ec",
       "155087cecf3017833b48c1b648fa704043811377c0b65798f7f96af5235a4c1c",
       "16a960188ed9f529decc2831f826d0829c48630ae0df57760702b589de27f566",
       "1ac5aee270b01467206ab922a466dd43bc4a6ece4696b6cfc1e017ced8fc517f",
+      "24e4ab2011d50f12748b3b66a5054695006148624bd14a0e7b7d42abe60cd0ae",
       "2cf2db7f5e23cdb7606641f860dd2f9bc89b9141e2e78331e8fec4dec0e7a780",
+      "2fde72814ba0b1a496e81f6cdba6b9d4ef25629d696e42e231727e139f482c37",
+      "36bb03c2c975ab0f892786bb497a7f8603212b4702b069b8d4fcd1df81b0c5f3",
+      "3907628e37c91c2574009d14559a8888efead70749f183a4b0a8879710c43dd8",
+      "3bbe5593dda6ef64d966bf5abff6fdf66ffc89e6ccf9d8b927d6a0e7d8ee2e89",
       "3d07f7d10f0720cf9a98f396ade8ab51273d945be65ef9bb4eb6f2a0a9274672",
+      "3ec04e9f95dd885d759b1e7054af46d4eae087d7c4db7e5d5d2306a158188442",
       "4088babeb18643e059964faeb5f71f43929adc72ca7d39ddfe4dd249cbce2e88",
+      "577b0d725110712721c1314d41d0ce743cea6945463b9e546fd660c657098bfd",
+      "58673b0f87b8f3e1cba84e27b11a504755937c909f0609beaad8280d9b9e0e16",
+      "5ceb18c1634a6d4cf61b16b34e1ea82db5d1748eb32399433b17db38a6bc587d",
       "5df2e00fb45fe61cc9eef1222b63ced11b4e24fc3656cb0da92d0ec00bd016b7",
+      "608089967a4508d535831626329189b868811e11087064829917219ee2882c60",
       "6d72119476115fc8f5678091b23232f76439695f5fb4f1b8f4b74dd06771cd21",
+      "7a6116d77d2329c7f807615a423e1225805df0dd2b689a88e325fdc5c6cc1729",
+      "84d4841cb5ca23bdbc8e8b7d5b429d83ef3a482ced9bd557e51575330d1cd112",
       "85be31e46d62e49118d3f7a954e4aa2a72643e04be98039170e1106f198c83e7",
+      "87b88cdd5e9683e89a5be7f569e1e61ae8c74f83feb28c0b4b12116ece19d221",
+      "8a09b2177f5f1359417dc1848cb2148e1df52082c29b541ef2adf3317da01414",
       "8ff68d5a8428e805f3323a5fac63b5bccefd9310a3e751422f899eb907706f06",
+      "92046f96253c8b5f8f0e86d56cbce5bfd0d95bb426e9a2bd681a747782e6fbfd",
+      "99180aa596968ca473469c3d33d8b9f0884c13725220285c19268d801e7d1743",
       "9b456b335b00f5bd9d412a4afa621a1bc5f9b6393c7679c4ef635b5ef99caf68",
+      "a5c38e66775242473af1bfdff238d5e324820c83b96b24d1592be9a7869e8ce9",
+      "a75ffe8f478afc28d9ff715e8cb0e6cc5064f65a51973516ab5b5caa762f0b1c",
+      "adc7746203ef498bdfed504de6965fe018ad24163468192688a4d7caf7edf600",
       "b1b50640a6dde8387224558b5893017722f6812106dc04cb8b088f71244698bb",
+      "b1c91012f46e6a1a779a9337331342df6760887a5646a72007fd8b8fb87f8131",
+      "b834f5ecf013ee3480202a16bcbf972607a401f234adcfa7d3d5be242e111818",
+      "b9ff42ecd29aea074ab25822e8412e8dd37251dcfccc463fb72020334adefd29",
       "bae858df3074b7605a2ab2cfc065b34b66f1ca5dd2e95546b61f9a368fcdaa61",
+      "d042901ea850e657bbc5325736367da24a566512ffa69cd1ad1dca9f0169df15",
       "db81728d134b21996c761307004465ac5b426b673346697a75862fc9d40c7d41",
       "dd323a72de2b3ae4bc53424589a0de5e99274f915eead0d8aa68ae95656e5f57",
+      "e43b407661bc3e7bff0231dae58aea9bfd0dd30c789c84b6fb26972c7f300250",
       "ede9eb4e6a8cc6b4be7c2d9503f5ed24715c808211299257cab749cf16a0c87d",
+      "ee07b145a358caff6bf45181cd86fd91917ee117408809b10efd9abd536e6b93",
       "f08ab78a9588c775671fe681e5cd0638e202bb9fcc43bf297b37a1b43ca91e8f"
     ],
     "fastfetch/config.jsonc": [
@@ -828,6 +1289,9 @@
     "greetd/field-vt-palette": [
       "06390ab53fc42ee6bb2073874e1c71664d43ddccdcdf7b1dded7d0da734ad4b6"
     ],
+    "greetd/sandline-vt-palette": [
+      "5905d528481ff1c5e5499e0fe6471193834be2314fbfb3456225cd1cecd793e1"
+    ],
     "greetd/swirldesk-field-greet": [
       "aa5e691b23b7bebf3d5518d482a5e372cbc32f5e4be960a9ce22c0b25c9f30e6"
     ],
@@ -838,6 +1302,10 @@
       "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8"
     ],
     "greetd/swirldesk-themed-greet": [
+      "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0",
+      "cce03afd0aea5e56b5251c70431521163906c14e1be3d9f1563398148895e2d9"
+    ],
+    "greetd/swirldesk-themed-greet-v1": [
       "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0"
     ],
     "hypr/conf/autostart.conf": [
@@ -869,7 +1337,9 @@
     ],
     "hypr/hyprland.conf": [
       "03acbb5cce5f863db8aba117d5cf130e333c06d968674e7408558db8c7d1b4fe",
-      "470ee0e4b6f8041c54065dc1d181ec0d5166a316cc20365d13e9b2acca5932c0"
+      "3d6d0e2af16f119b1d9d7521050a342cc6d7084df58c12a48a99d64adcd0cc7e",
+      "470ee0e4b6f8041c54065dc1d181ec0d5166a316cc20365d13e9b2acca5932c0",
+      "529f11c51131acbf7112722d10ccc3ff8976b52904021317987cf36bd1569008"
     ],
     "hypr/hyprlock.conf": [
       "85faf0ec65ef1bc246e8ac110b46acdba2f12f0a261e57fbe693060209be9365"
@@ -895,21 +1365,55 @@
     "master/doctor.py": [
       "04b93c3772ba5f7d4998ad031fca81bc09ea2541bddf25463a59b1d79fee5e94",
       "b0bf70ba83b9310ebb9f1df9829b589792f3ed15385ae71244fb6d601d49ae70",
+      "f0f304dbaf8aebe4d9af28b98d55e19af4b1e35ee64a8073163b8ea36db6a17e",
       "ff507bd641d66957d5c221c765754eb362da7bb27ac3d53b1635801ec1e91883"
     ],
+    "master/generate_sandline_cursors.py": [
+      "607f7ec8997a1b92aed509406b0b9d3b5d9e28143aec430707f047e6843ac6f0"
+    ],
     "master/install.py": [
+      "03f3cd03c217445ddc499b01f9eb4c38da54407d3e538fca8f35b1e7551744c5",
+      "1848c336f99aeeef61b24229fda032dbb87d1af3246939324dbf3db2c9d08c88",
       "20a9016528606e0cc0aa1b12181dd387b231e3fdd7a76474039e720685411ed5",
+      "2b5e7d34c27ffac667f075f3b4dc8037bca45aba7e0473afc35ca446343ddd68",
       "5c6d06fc1e0930b9cb3afdd28a22a999ed32989ed741cda75a504d5a96de7727",
+      "7ce7640a35b5ec1e0e314259c89c57169d8c81f11891478b07d19ef104e34514",
       "889cb324d29d6ced1c9a41f85f847770f38654c36b8ca3c4fe08e21e354aac11",
+      "9ecf3b23b74943876fe555a7dacc4b9b27841bb8fc4372eef97eec73801c8ce6",
       "ae2318e80193aa89bb93699eebc6a2224b20da36025169d0c804551029e7ea28",
+      "d5150bfca5b6b4e2266fa9560a5b985995718f8325c00b79d98b9aefb39a77b4",
       "dc753391a2e57521b3c021257765c1881fcf252a8e29da86d6c891313feb31bf",
-      "e3232975e37231f74e228007b2125e541847ea0f5770a78afa4a86064d99015f"
+      "e3232975e37231f74e228007b2125e541847ea0f5770a78afa4a86064d99015f",
+      "f4d75bb0474ed4db1b7b61c79422feea185a4da1360b69c7c79f2a8e266b5fc9"
+    ],
+    "master/test_control_upgrade.py": [
+      "a0addad4643e233804b051c54ab9b0eeb405060a46f06fc8a63994a3af42bcfa"
+    ],
+    "master/test_cursor_hotfix.py": [
+      "d7f63eca590532202cdb336ff6d21e75140b5cd194d0134e4789da03bafea6c8"
+    ],
+    "master/test_cursor_hotfix_upgrade.py": [
+      "e532054ba7c7535e44f1e036f544012fe80d3e4437bc386d7d9e1da9f4e4ae5e"
+    ],
+    "master/test_design_upgrade.py": [
+      "f953e7f24b8d92babab3632b5f5261429b62ca02c17f3cb96e529414cddc4ee6"
+    ],
+    "master/test_firefox.py": [
+      "1cf8a234a3813ab7d2dc86396521a55200f12d45998840270be60dec52cc3a68",
+      "61734ce6947935ea6952b3ef1e69b9c81ecde3c1d3054334af09342098ed020e"
+    ],
+    "master/test_firefox_upgrade.py": [
+      "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b"
     ],
     "master/test_greet.py": [
+      "bc9767af93c2dcc0591dc964d6d106f8d35fce51cdd1e27dd62c13705152a5b2",
       "daa77f047e44898b79e7e114e6baa0239b90bde5b9f0213a41198d292b172ecb"
     ],
     "master/test_greet_upgrade.py": [
       "c18018706d9b635e021a30168997e179cb5af053dc9f76dab036eec84c9a6298"
+    ],
+    "master/test_hf3_upgrade.py": [
+      "a7443c880e8c03371880f2cfb52f323a6cc658484546391364de6942986a2695"
     ],
     "master/test_hyprland_only.py": [
       "44a822e46da6621e9a6ecb6760de4f944e7d4a66076a9c6535ac77aa31ffa13c",
@@ -923,6 +1427,34 @@
       "1bd193a3c58ca99d9a73e4689b074f911479807905835511f26dbaefb9e5a52f",
       "b61075ded87cdbd13a5c85e2e6b516e232141ea904218189ae2a6a3f0f3a0d8f"
     ],
+    "master/test_music_upgrade.py": [
+      "faf46412bf8154c51f4bccf29c69828127b9472d1e05f1c9d185ce322fc1a8cf"
+    ],
+    "master/test_notes_checkboxes.py": [
+      "e15e7be0c33715ba49cb050c07e8207494f23c5b4b02addce197ba9b75a0e24e",
+      "fda8a9b6921cfe472e355db413c65f76756be671c695738a16fd965df0559c84"
+    ],
+    "master/test_notes_colors_upgrade.py": [
+      "074d0401625d9342ee7580034b8b0051db629fe3bb7edf3e6c94737e5526e3d1"
+    ],
+    "master/test_notes_tabs.py": [
+      "1ee6fec28f2dbd70ed4ba9e41f69c5e3c34187cbc969287b8ac4aef52fbe46ca"
+    ],
+    "master/test_notes_tabs_upgrade.py": [
+      "3f5b62c0f0bc32b4ec469f3e2bbeea6acefa5110415ec2166a681a8a74c0f1b3"
+    ],
+    "master/test_notes_upgrade.py": [
+      "98294155b818544a0d55b737da329c78e376d00711f5066e7f465c7e9db60cdf"
+    ],
+    "master/test_rc1_gtk.py": [
+      "b22ccf2dbf36ac6143367195fcaee8062dd7673940306178be751922c9e68f9b"
+    ],
+    "master/test_rc1_inventory.py": [
+      "919567d040f51494d6306c8feb78f54628f28017e24c0fa2a78b14a62a6b430c"
+    ],
+    "master/test_rc1_upgrade.py": [
+      "bd74a496a4393ebb9118d0a4a6e17a4b13550651ac5a74815d977ff52bb8418a"
+    ],
     "master/test_rc2.py": [
       "4e1bd129c9963f56a969a4dea5eddf6b229b9c1c7ce7674aa9d754d202c6b0e4",
       "634f13eea1e5c5ed7c22492ffdb09489f036cda38ef8162602139b03f5f1d127",
@@ -931,11 +1463,49 @@
     "master/test_resilience_upgrade.py": [
       "0e541605e063d4c4b6036ca10a7c8fb8c56f482295b5b2e7e4aa801ca3b766a6"
     ],
+    "master/test_sandline.py": [
+      "0ec5d17d5a4a46de7a3ae45248d94375e3eecfbb13fdc9cb5a4da4da6a225e11",
+      "5bc57fb343921682130a969f9ef07200c522a4ff4d9e7a1b3b9440be48a40051",
+      "9e81c8f7ff1678dc9b2931a00c5282dd9ded99a2e0786416e34e25290df20053"
+    ],
+    "master/test_sandline_control.py": [
+      "8182c8b17da39a7dd47f28694b0e22f338e71a59201d01a7c8936a5d5da3df4e"
+    ],
+    "master/test_sandline_design.py": [
+      "20532f717b26e1f303875a42fedba7aec882b05d6d59967950b46dc61fced092"
+    ],
+    "master/test_sandline_icons.py": [
+      "38f2b987080413fd1afec20839acdb8c51526232cc2b892245eb9bae7a098780",
+      "ccf5322fa18c1c10effb103f018ed75c0ff4c15ebab8bf883b4beb5be9bf2306"
+    ],
+    "master/test_sandline_music.py": [
+      "abccef848e6dac22d8d9a552fcea841ef8833c562d2f2656a7758ca118e01cdc"
+    ],
+    "master/test_sandline_notes.py": [
+      "1fac017e6851120c4af48466c980ac61b460314f9761b38adf7bc4e4722caa75"
+    ],
+    "master/test_sandline_png.py": [
+      "f4089ba7999a2934bfa07ddc06fac67db628af826d81b3f476b8c79eedb546dd"
+    ],
+    "master/test_sandline_system.py": [
+      "58d8cee62bd9183109ca8e4730c8dbfd293a7cc5d2520fda88d80bc9e6b50a4c"
+    ],
+    "master/test_sandline_upgrade.py": [
+      "011707cc61616bdb8d85b07eca4262305203d011c9b01505ab12470f1dc6a6f5",
+      "ee8aa61073cc35049f9e81dc5dff041c3955745b7118045c056bb0303a119297"
+    ],
     "master/test_session_lifecycle.py": [
       "6ee7effedfeb09ebf53131548ff69841ffff558486c836f1276699b0f9612da7"
     ],
+    "master/test_system_upgrade.py": [
+      "ebaf7519770a0209829a5506f92d2826c92700656a362cd9ac4186b5939120b4"
+    ],
+    "master/test_test2_upgrade.py": [
+      "1844e73e983111633fd400814b158f0e9d41d31c87d23b61fbf6627b39aab673"
+    ],
     "master/test_theme_defaults.py": [
       "abf843bb408d68011974e68231c13c3a6e521a769565a2c01f59984e42969712",
+      "d4530d92768abbd7261d51cb9252e035d6955e4f0118edd86679d096f1dc95f3",
       "fedc3236180cf67285842d1e980645b9a69628cb747c056380f51c5b8a15c443"
     ],
     "master/test_theme_upgrade.py": [
@@ -2401,6 +2971,7 @@
     ],
     "scripts/control-center.sh": [
       "2ba5fbc403db88b274220298cf636ba328ee0c3b596ee1229fd2f73a8d3e01c4",
+      "d1c92f43a929b813323852925f5cadf3ed325e836a09679fe5714930fbba98ba",
       "f1f1e4614ba4519220bb5dd5588c74681b550a7928e91c40ac1c1ede00058999"
     ],
     "scripts/dunst-dbus-activate.sh": [
@@ -2502,13 +3073,19 @@
       "6eef965f0bfcdc1fc1031848d6477c0d632635a645915909faacf0d8202e7687"
     ],
     "scripts/greet-theme-install.sh": [
-      "3c1d915224518046c67b47324c9d665560d59223fd30c9d0d0d480db604ff202"
+      "3c1d915224518046c67b47324c9d665560d59223fd30c9d0d0d480db604ff202",
+      "96cbe06cb9adcd007145293d35e8282c38307398379d7d6ac0277919a939c482"
     ],
     "scripts/greet-theme-menu.sh": [
+      "94eb90a5ae0534d23aaa6451d2626f671b1161e0287b576879d5c772cba6f2c1",
       "a9e6bdf6775db570133b77e0d4bb28a8ecd45fc7085c5ba364834460830a76ec"
     ],
     "scripts/greet-theme.py": [
+      "2e4fc6b172b3e11f05965563a7d62fff21dce21c8cb1524e3f5875392ac3e9fa",
       "c4871924abe9071af93cff3aae19d9b3a7c43f27c18c0122979cc3afef4776fb"
+    ],
+    "scripts/gtk-theme-sync.sh": [
+      "198d401b84a3274967d27683f90eeee6014fde8b38b0ea71bacc0ab378e956b6"
     ],
     "scripts/keybinds-help-fallback.sh": [
       "77100fa16d99391e5128ac742c1bb8c218738035dfea8090327c107f6d97f06e"
@@ -2559,6 +3136,33 @@
       "a6ff419d8c4c90b8b0d391cce30491db01bc4cbf9b88e86b4da63e7e9fc0b438",
       "f63bf25a60a7cfc606d671f5a87410e407655cda8eece241da6698c3c1e14381"
     ],
+    "scripts/sandline-control-open.sh": [
+      "d0024ec9bf64f9bca0c2a268cc058f4178f5095e4fa08e2b51111141bae01ce6"
+    ],
+    "scripts/sandline-control.py": [
+      "2cedd1f404a66fd47789bf6f2908a1b9751ec4a5c417334afe5441699d324986",
+      "2f3c38388830fd838d826573a65d34e3d8d1fe3471f85eb17211c2b4d4d08bbd",
+      "5bf6c822cace3192e4f9d89919a73e2a9edcf2a3238f90cbd67693f5dc961148",
+      "f17803e52d4ac4695946a6800d1bee4f57a36d4e8fb7388df2c5888ccbcb4255",
+      "f4b1d04a3d3eaef0cf861180215938fdb2376056242324ada4c2aa68440f7869"
+    ],
+    "scripts/sandline-cursor.sh": [
+      "06cdcd03d94753aee933ebe732beaf60b9d915a20f0fdbadcf4f0889811d6aea",
+      "56f5b18b6f8639d1adf8f1d849c48f21f563c06cbed41d5561bbc34999d88fd6"
+    ],
+    "scripts/sandline-music.py": [
+      "32e60e1976c5e0eaaa72f768b9c01f26fbd85a90b79b136136117507fa32599a",
+      "dc61c035626bab6719e4313b580918052db46476155cbfea0334357694bfdff2"
+    ],
+    "scripts/sandline-notes.py": [
+      "569fc1a477b903d9d0e8675d6477dfeaae06d55e7b53c3fcd9ab1a29e5e66b1f",
+      "5d477b8f8800412aac9846d1f2991816fa53d350ddd0df8e8c74415898c0d9d2",
+      "ab6ab27546725c4424b4e9396a4d1d1ccf55ad1d5790a883ee5b1dd825a02de5",
+      "bd3c1623822d2dbd476b7acd1819bd4c1434aac66727c666508a9054a3fedf77"
+    ],
+    "scripts/sandline-system.py": [
+      "a015b7fd12f705eac14efdf7bcd71e16d53aa498ad27bcede07d0f2293015eae"
+    ],
     "scripts/screenshot.sh": [
       "a2b80e45c17797731fb4fbf0eebba37efd6f5199242612e0e64651bc7bd4fc96"
     ],
@@ -2578,10 +3182,16 @@
     ],
     "scripts/theme-switcher.sh": [
       "001d8f1838ac57ac44ddca6449fb3e6af67c998a0a701a333dcd80bfdf88c24d",
+      "29d32c5a81d065c29e64d771403fa885672057cf4ee8359c0cbd2cd571b58fe3",
+      "302898d4119509eb6439723f2aa0939d85cd4d40e5bfd3ee5302df46f3cea0e2",
+      "60a195eb39ef7fdc5415cf1b759982f980846f9c0b2b3593cad9c23b033b4ddd",
       "6d3af7922a9c52fd7cf31266f1b15d5a8105ec14f58b7b94a6cbda527de953bf",
+      "82fb8d5750452a9c4a4e1fc9351b8339916fdbcd9184093e145afa5596f67a9e",
       "a53074b5cf2acdbc02c98645d7cf89faebea00aba5b5afa92adfa0d843bb7e06",
       "a8c500253ca692d5418f963c911ae603ddb409bcb96da550834aa5335c33ca6c",
       "b38c676bdd033c5f3a8d82da514d9e37a36401cdd1761ca60c5c48ee56936a6e",
+      "c3096a7f97cedc4f718041e2bba2af2e66f97f331be99fef89c25f1b072f0c7e",
+      "c8dc835f0c79d9df3c2d038b05ec99534f33e49b45e7af16b7a0579888634b06",
       "e04e3ffbfac17b34d882cdc05f03753782ad15c42b79653a1440fbbf99580c4f"
     ],
     "scripts/toggle-notifications.sh": [
@@ -2589,8 +3199,12 @@
     ],
     "scripts/ui-start.sh": [
       "0002bcb52488351209153e7170be41b6862d0d33b1543dce8f06fc6a83c11d77",
+      "40ee4bdafbf3d06d302004821b1b29d36fba909c284f4de7e73c936a3c78b395",
+      "41cedb416b162d9b72387aa4c4c5ab461f18b6c788581cfd2f8f138a8c67c897",
       "699ff55636b144a57a80b5e85990fc3a8775dfd936b4b521940320648ed585dc",
+      "9e0ebec8d3c0b5990a8530776b34ba958840fec38d090cd4d2cb9dcfd4b667ca",
       "a978febc6e53eb51bdb55f2e2d12479c61b0eda4a884b8e77030352e82d998ec",
+      "b55602d12c180f35b3f29c03bcee9cd16fab6910b81d1f30839245a5c75eb103",
       "e1b802674efe225e6fe89d8112015b6b74b91751cbb5b8af4542dac92baf4416"
     ],
     "scripts/wallpaper-random.sh": [
@@ -2598,7 +3212,8 @@
     ],
     "scripts/wallpaper-restore.sh": [
       "525cae4052ecd2e8ca3fa925dba718c6dda45323e81769a6f1d88cc84a89f303",
-      "f45ed4cd99f64d1e14cad38ad9b58f269fb329365d51d9b0371d9cb6fb525859"
+      "f45ed4cd99f64d1e14cad38ad9b58f269fb329365d51d9b0371d9cb6fb525859",
+      "fb575b5f597fe85a20bb01c5b95b276579d2eaef159e81c9461fe67ace49ceb4"
     ],
     "scripts/wallpaper-select.sh": [
       "2010c1bd1525a0397be57151d8d479bf024ad1fb8a7d7a011cdf93aed4a77e99"
@@ -2629,11 +3244,23 @@
     "themes/swirldesk-debian/dunst/dunstrc": [
       "7293be774945ffd59c4dd50ca0aefb4a879982194ef39b4c6b2b0ffd9f4f0e1d"
     ],
+    "themes/swirldesk-debian/firefox/userChrome.css": [
+      "8a61a9586146713247636d4853ef94690d317a45d20d8ccdb6bb08fdd0d44595",
+      "bd3bc70b0595794c7d99094471cf024a403bec68ebcb77b787e5cf29d9967749"
+    ],
     "themes/swirldesk-debian/fuzzel/fuzzel.ini": [
-      "74cc46014c3b91b09a90529d450216ac6d6ece4fbbadcf3fe4835c58c1a9cd21"
+      "74cc46014c3b91b09a90529d450216ac6d6ece4fbbadcf3fe4835c58c1a9cd21",
+      "df3f6f6fa64c86aaadc7ff6ae8c01f5c2c6215895dcba2f95417e317c8c596d9"
+    ],
+    "themes/swirldesk-debian/gtk/gtk-3.css": [
+      "15d64920ef210dddddee30faacf7fcdfca20d0f2702d98ef88ea673469f7215e"
+    ],
+    "themes/swirldesk-debian/gtk/gtk-4.css": [
+      "f4f554cc6b0d37bb43fb427c9a13a28b851ea412e34cc70f81205dd86c8e57e9"
     ],
     "themes/swirldesk-debian/gtk/settings.ini": [
-      "57c4228c51f1d41393a761cac3a862b8eea895017066cf3f7a7dfe3dec631922"
+      "57c4228c51f1d41393a761cac3a862b8eea895017066cf3f7a7dfe3dec631922",
+      "ae9539359e5f8428b80439b7655aebf581c1bf2530ffb26f6e5359820d29b0f3"
     ],
     "themes/swirldesk-debian/hypr/appearance.conf": [
       "34d963f2eea63bea049329c3b085cb22c25643fb59fe7f60bd864481df4e2be0"
@@ -2643,6 +3270,78 @@
     ],
     "themes/swirldesk-debian/hypr/cursor.conf": [
       "1afa1df5e8d5048188f70624a9a901092ec7cbc68cfd605f7eb7255938e5c13c"
+    ],
+    "themes/swirldesk-debian/hypr/gtk.conf": [
+      "d0b91a53f612b18e0529ccd5c73092f7425b733a9e730a90d183e411d0a68f6e"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/index.theme": [
+      "43926025ac38fcd0f3e2a3263a72091a4373d519b7b61592784c77c534ae6241"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/apps/system-file-manager.svg": [
+      "abdaa3eb26a915cfa813610fdb4fe113285b36f65047d270cc4c0af9b5a340c7"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/devices/drive-harddisk-system.svg": [
+      "a3ce0147f2f065cdcdacc8fa0b437801e45f2581fc47e8a73289cb5b8e225f1b"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/devices/drive-harddisk.svg": [
+      "a3ce0147f2f065cdcdacc8fa0b437801e45f2581fc47e8a73289cb5b8e225f1b"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-desktop.svg": [
+      "e07a4a84d4e8da18a331f0225577ce2dfd1b26b4a3d2becad5126ee169aa7da6"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-documents.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-download.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-downloads.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-home.svg": [
+      "07c31596c4caf66f8045ac976aa2b64f3e6d23ffe9322cde9d5c0b4d75ac8836"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-music.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-open.svg": [
+      "c799065f6523816061f98e3cb954445cc59b5e335bbfa96f6f888c58842ad3ac"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-pictures.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-publicshare.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-remote.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-templates.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder-videos.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/folder.svg": [
+      "66160b72ca4e81668a2e8232861013fca29b21aa3056f8607f336c7f2b526f94"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/network-server.svg": [
+      "7e8a879cd95723faf64aa9ab814618e0f7b6739afa0969f08ef0c8c39df89e1b"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/network-workgroup.svg": [
+      "7e8a879cd95723faf64aa9ab814618e0f7b6739afa0969f08ef0c8c39df89e1b"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-desktop.svg": [
+      "e07a4a84d4e8da18a331f0225577ce2dfd1b26b4a3d2becad5126ee169aa7da6"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-home.svg": [
+      "07c31596c4caf66f8045ac976aa2b64f3e6d23ffe9322cde9d5c0b4d75ac8836"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-trash-full.svg": [
+      "99f6c92ed19637821440fe4da0b3b63947446a8f9841888ff4a61a738a8932a4"
+    ],
+    "themes/swirldesk-debian/icons/SwirlDesk-DEBIAN/scalable/places/user-trash.svg": [
+      "99f6c92ed19637821440fe4da0b3b63947446a8f9841888ff4a61a738a8932a4"
     ],
     "themes/swirldesk-debian/kitty/kitty.conf": [
       "d12a04b55e1235d788e85b43e45b76670ebfabc6aa7b0736d020c59e3a97586f"
@@ -2661,7 +3360,12 @@
     "themes/swirldesk-field/dunst/dunstrc": [
       "78b53f79bc8f06ee79e891e5a48a091fa07cba31ed0ec2f58da087d3154aafb9"
     ],
+    "themes/swirldesk-field/firefox/userChrome.css": [
+      "17ac717cb36cdddcfbf9ccc17eb50d9272d19ef06fd5c7baaef2b77e533680d2",
+      "6f214d17a9d0e8bcfb016499a972c297fcf76bf91c4fc9d317a9fbcd71cc894c"
+    ],
     "themes/swirldesk-field/fuzzel/fuzzel.ini": [
+      "900db3d69c4f2e18a6b9891278d2a2e0f002c9cc79d2be486dc941733275d710",
       "98efd80e0270c3b22ce7de3d4688dfa875129821ba636f854c6c7d5e542638b6"
     ],
     "themes/swirldesk-field/gtk/gtk-3.css": [
@@ -2682,6 +3386,9 @@
     "themes/swirldesk-field/hypr/cursor.conf": [
       "bec5c58bee95651ad13eb7d7d8a916643ed467538493dcab23070efd779e536a"
     ],
+    "themes/swirldesk-field/hypr/gtk.conf": [
+      "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52"
+    ],
     "themes/swirldesk-field/hyprlock/field-background.png": [
       "c4e3e619ef100738b0e1db9cae6dd21d359f0f38fe0c6c9039a7e21cc9fdd674"
     ],
@@ -2698,6 +3405,9 @@
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/devices/drive-harddisk.svg": [
       "89ec0fa888064a6046970e0d2f5dd600407ec2f44e4daf81228bf92331ef496b"
     ],
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-desktop.svg": [
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+    ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-documents.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
       "link:folder.svg"
@@ -2705,6 +3415,12 @@
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-download.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
       "link:folder.svg"
+    ],
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-downloads.svg": [
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+    ],
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-home.svg": [
+      "a14fe6c5634aa4120c35bb4e10e1832452c886fa32626f3352d590cdd5ea04de"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder-music.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23",
@@ -2734,6 +3450,9 @@
       "link:folder.svg"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/folder.svg": [
+      "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
+    ],
+    "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/inode-directory.svg": [
       "171192b60d4bd7e6fd0faa4c312d19a8d3797d5ed156673e985b4ff5752e3b23"
     ],
     "themes/swirldesk-field/icons/SwirlDesk-FIELD/scalable/places/network-workgroup.svg": [
@@ -2772,10 +3491,22 @@
     "themes/swirldesk-graphite/dunst/dunstrc": [
       "3ba68c6cdddd37aa164b0b3bedc968092a0a7dea7feb581c30a15cdfb5ab082e"
     ],
+    "themes/swirldesk-graphite/firefox/userChrome.css": [
+      "7ce346b2beba689d60f1e74dcb841ca7e233807b4b4417fd0ab5ed09ff391bd8",
+      "e0826f2fc8dd90e39d4ba611dfaf95eb8c9ac11a8a5c15dae737eced906e5eb2"
+    ],
     "themes/swirldesk-graphite/fuzzel/fuzzel.ini": [
+      "8b643e877db6b99007d5a40f4cc07eb64a746224a1f10a6961c6810066d005ee",
       "cf37e396463d73322c515a4219b92fda2123c098e44dfd92dcb8d69e6f4087f3"
     ],
+    "themes/swirldesk-graphite/gtk/gtk-3.css": [
+      "f4b4a1ed3dd4fb96c565e8ebb91cdf11176ebcf093089b0d29827b1816c17107"
+    ],
+    "themes/swirldesk-graphite/gtk/gtk-4.css": [
+      "10f90933b0a6477f096a21e01f8f0285aae70f76a871ce82cc41ed0af55153e3"
+    ],
     "themes/swirldesk-graphite/gtk/settings.ini": [
+      "16731e6f2ce9a1336268a09a455a94c11923e26a143f61051fc4873a53f9b597",
       "4f35ef7314a29f879513eb6628d935bddb54bd8692245bf9f505798fa5a68254"
     ],
     "themes/swirldesk-graphite/hypr/appearance.conf": [
@@ -2787,6 +3518,78 @@
     ],
     "themes/swirldesk-graphite/hypr/cursor.conf": [
       "d0bb8791de192846be6feda4e36bce757abd078c19b6839f1f5b68dc10975b44"
+    ],
+    "themes/swirldesk-graphite/hypr/gtk.conf": [
+      "53fc82453e117bcb1d344785d5877afd4b19822b1b3d30954f0e2fbe48b02f5e"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/index.theme": [
+      "55f268a9049d4ea933ca50198989ac33c8e5f52ad173a116a241101bc4a56a82"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/apps/system-file-manager.svg": [
+      "96c856ac6488f2020215a7805bc8a1bbe3dfba80dbeb969f4f2b18573e4f4ec4"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/devices/drive-harddisk-system.svg": [
+      "cacb83a16f65a75c9536451f06e4cb6c3838c26aef6db9519357e2dafbbaa17d"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/devices/drive-harddisk.svg": [
+      "cacb83a16f65a75c9536451f06e4cb6c3838c26aef6db9519357e2dafbbaa17d"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-desktop.svg": [
+      "9317b883b4e2287b8cd487702676ef9dd7dbfef208baa53440539292d227914a"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-documents.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-download.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-downloads.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-home.svg": [
+      "9a981b82eefeb5396188a6a5637b81e5adecf790121db64e609af9d9cd9690a6"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-music.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-open.svg": [
+      "12e11b736f164e0c44837c204dad7ac18dee81b332746491fb1fe3de83a04702"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-pictures.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-publicshare.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-remote.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-templates.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder-videos.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/folder.svg": [
+      "73de163e215fa9a9508938abe3bf5ce9adb796bdad67e5350c7a2978d39201f9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/network-server.svg": [
+      "e7d8a82cc78f95f6990409ceab3b97819d6892f0952dacd6db5e8085ae7c9b3b"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/network-workgroup.svg": [
+      "e7d8a82cc78f95f6990409ceab3b97819d6892f0952dacd6db5e8085ae7c9b3b"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-desktop.svg": [
+      "9317b883b4e2287b8cd487702676ef9dd7dbfef208baa53440539292d227914a"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-home.svg": [
+      "9a981b82eefeb5396188a6a5637b81e5adecf790121db64e609af9d9cd9690a6"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-trash-full.svg": [
+      "1efd6c54ff0a5a390dd98f928c5e684b4d4a387e1ced24ffc6d8ffa1dc2d7fa9"
+    ],
+    "themes/swirldesk-graphite/icons/SwirlDesk-GRAPHITE/scalable/places/user-trash.svg": [
+      "1efd6c54ff0a5a390dd98f928c5e684b4d4a387e1ced24ffc6d8ffa1dc2d7fa9"
     ],
     "themes/swirldesk-graphite/kitty/kitty.conf": [
       "ac76afc3a88be1bc46cf7834dd39ebade84cc0e57e1567859c083e057693ead8"
@@ -2831,6 +3634,10 @@
       "0011d0f8abf0d852e22aab08c62ef8d65ea040f5f9f895e9c03a03c9ef0aa2f6",
       "634bbc4f4a7389afc565e4697e2e4e3232ce3e13296dd90c92620076c37fc166"
     ],
+    "themes/swirldesk-matrix/firefox/userChrome.css": [
+      "0f626952a8e08ac54f54d23285fc757a42d8cbfd2907b5b58e045146b03f9d58",
+      "2aafb80233fdb1b148b7cc4ecff3c49fd8e16c1ef9918342b1a0cce3610ada30"
+    ],
     "themes/swirldesk-matrix/fuzzel/fuzzel.ini": [
       "a229c0ef38c0a0b3e3a80b1aa55d8be439987c0c5954c6c0fa46797ce50a06bc",
       "d0bcab8c57b9bd5f063e738b3dbf3ca153d252bc72676043d43db1325c2e46ff",
@@ -2860,6 +3667,9 @@
     ],
     "themes/swirldesk-matrix/hypr/cursor.conf": [
       "bec5c58bee95651ad13eb7d7d8a916643ed467538493dcab23070efd779e536a"
+    ],
+    "themes/swirldesk-matrix/hypr/gtk.conf": [
+      "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52"
     ],
     "themes/swirldesk-matrix/hyprlock/hyprlock.conf": [
       "230a99cc34b330515a6e93f08f5f1030824cc5751141eeab8351b2aae46cf844",
@@ -3344,11 +4154,338 @@
       "5b7aa37597930a010357d670d69f976bf4c3614182d97d0680cd8eef17927d84",
       "78a5f761e21021a596fc6237014a1b560801846bed8e22a43256ff2db38bb0df"
     ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/all-resize": [
+      "link:move"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/all-scroll": [
+      "link:move"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/arrow": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bd_double_arrow": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_left_corner": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_right_corner": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/bottom_side": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cell": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/closedhand": [
+      "link:grabbing"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/col-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/cross_reverse": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/crosshair": [
+      "681808413fa114fee851796c46b80d620222cae834c3cb368f3332bdbaebad79"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/default": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/diamond_cross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/dnd-move": [
+      "link:move"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/dnd-no-drop": [
+      "link:not-allowed"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/e-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ew-resize": [
+      "8140d66441fd0a2a553fe00397614feee721cfc3bf4d8393a950da97ef8add57"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/fd_double_arrow": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/fleur": [
+      "link:move"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/grab": [
+      "201b133e967202b293d479484f56d9f4adee417da57ebf432485ccbe9a7b9906"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/grabbing": [
+      "c846c37748910c17841ff2afe02f9dce2b4619a829f5c8458e6b823d1203dfc7"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/hand1": [
+      "link:hand2"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/hand2": [
+      "cc740518cc38e56320bcf3c6c9464bf7203ba8cb0b7ed6173d7e8d92e713f9c6"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_ptr": [
+      "f94faf0f1e7ca5d274a8829fcba9d2d467ea5e81e83f1d67ff031ea2131f08a7"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_ptr_watch": [
+      "link:progress"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/left_side": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/move": [
+      "a68574dc4731b08d86237ae9cafb85280acd2b795fee0e59e133b297e6fad0e1"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/n-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ne-resize": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nesw-resize": [
+      "d2911480398528034690f308cfa9b66c021dd1d75eaf04bbcf8fbc333fa2b18e"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/no-drop": [
+      "link:not-allowed"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/not-allowed": [
+      "d4373f059ccc911de84f69d8fe899c8cc2ad827ad4eb0da439751ac4c61742a3"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/ns-resize": [
+      "5a28e1f664fecbd4969242643bc39955bca014eb75b8d6ae290b97d066793f51"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nw-resize": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/nwse-resize": [
+      "ca886152ba04677938f98114e42e92f281fefb1f4d3d0c208e3ceb9f8bd1a3dd"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/openhand": [
+      "link:grab"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/pointer": [
+      "link:hand2"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/progress": [
+      "1eeaf1e9aecb3184724b5cb0e68bae83711d7f3063ada8c618a0988cba479287"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/right_side": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/row-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/s-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sb_h_double_arrow": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sb_v_double_arrow": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/se-resize": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/sw-resize": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/tcross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/text": [
+      "link:xterm"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_left_arrow": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_left_corner": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_right_corner": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/top_side": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/w-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/wait": [
+      "8d295fc856f7a44884c2fe4cff73f858860dbed702f45063d570bb2b7fb9bbed"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/watch": [
+      "link:wait"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors/xterm": [
+      "5922fe6af5f4fa175ea5a17265eb1b0d7896420a2ca24f99586a519f0f00cd05"
+    ],
+    "themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/index.theme": [
+      "13c8a20453d4e0dbe8d99010b6cd1ac96671b0c689b0a9501b9d594e1a0cca1e"
+    ],
+    "themes/swirldesk-sandline/dunst/dunstrc": [
+      "fa51156e0f1339e21ef0d4d8ce11f44f503cb15e60c9d4afb5889dcd4c10e89c"
+    ],
+    "themes/swirldesk-sandline/fastfetch/config.jsonc": [
+      "9f2b7d561ccce03881119bd762d808766467d841058a4e26a979c272518826a7",
+      "cf2f7f0099098a3e309cde73021dff5b2c16485c910a2bb91da36f79a40250b4"
+    ],
+    "themes/swirldesk-sandline/fastfetch/desert.png": [
+      "c25d0ae6916840cdc275a64561da68bcbd4e3ce276e7118ea60f1f199b79f33e"
+    ],
+    "themes/swirldesk-sandline/fastfetch/dunes.txt": [
+      "7b7681de1609483867db2ec5c5760765e1766bc475769cce268bb71869dca24e"
+    ],
+    "themes/swirldesk-sandline/fastfetch/plain.jsonc": [
+      "abc2fe0f7d81197a2abd9a01f4236c0bca3e94141b224714da7eb862648ee91b",
+      "c70bca13eb19ca3811193455eeefada501ba567b5cf9467bd7a17b5e8b03f160"
+    ],
+    "themes/swirldesk-sandline/firefox/userChrome.css": [
+      "35c00f60ca19a0f6dfa3503ae5c0a81fe1d905146f823740d16f7d3470517886",
+      "e9157c0823581364b1efd6de7d8a54bdd9d89522f63181ce6ab9081d1685919d"
+    ],
+    "themes/swirldesk-sandline/fuzzel/fuzzel.ini": [
+      "35a57673043938133b8b4a1d4f4465b84f0acdde603f94b4935f19e08adf4741",
+      "cbae9db61a626e6fd1723df0cdd2c914f499cc8d162042e5b29b1e6bc351ff6a"
+    ],
+    "themes/swirldesk-sandline/gtk/gtk-3.css": [
+      "243ab85f7ef1a49700c8b0984a9a1d4f679880609050a70d4675ec9fd754d503",
+      "9039ae8497adcf2638cd31f10cf0dea27bbebfeb8f661565f0c979dee0b5ec68"
+    ],
+    "themes/swirldesk-sandline/gtk/gtk-4.css": [
+      "62857d3c49928030e07e35d5c792c8588dc3c52067beb35de5892916d970638f",
+      "82b02343cbe382e3a8266eecaa80431bcb47d93e1aad8bb80d14d5466a51a0cc"
+    ],
+    "themes/swirldesk-sandline/gtk/settings.ini": [
+      "5768aa30c938622d7e39776f3c4961c255fb6745a276c1fb935e00f379289af5",
+      "bcd163c10e69b4cbee9b80d01aa8a766e088e1aba7c3256a119529a0e9b24406"
+    ],
+    "themes/swirldesk-sandline/hypr/appearance.conf": [
+      "85156329c33cf1e6e11ba1a731d7bed50f4ff0604febf52eea0c044ce7734089",
+      "9302ec25e1c7f2a54558b2411b9acb51417f845c830ef8cbd136fdf123e44602",
+      "953b11cb3d769500d803b6016c97384828928024e565009b7b0f6d7835fc6847",
+      "9d99186d82b20eec7857dfafd757a24abedb3a10ba25042c6d98693c6c871ea7",
+      "ebd99bef5e324c7d2ed58142f40ad57fb6716d7271e0252ca37a0f7c17638def"
+    ],
+    "themes/swirldesk-sandline/hypr/colors.conf": [
+      "cc72b3853c2c554f77de8496af242877958436c6389065ba5b8d7e3deea27d86"
+    ],
+    "themes/swirldesk-sandline/hypr/cursor.conf": [
+      "7b837956f5464bbf8ba5f63f2bc1d839be5c843862f21faf67c074a267851c78",
+      "d0bb8791de192846be6feda4e36bce757abd078c19b6839f1f5b68dc10975b44"
+    ],
+    "themes/swirldesk-sandline/hypr/gtk.conf": [
+      "d7456ee167ad2066157bc0454dd02d577fb9493afaf4e7a0057dcc5eade74c52"
+    ],
+    "themes/swirldesk-sandline/hyprlock/hyprlock.conf": [
+      "c07903c4bdddf29a020229c95bd23dc234f55ebb3ee0ef2f253e875b84202a81"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/index.theme": [
+      "3dfa11f9f1caac4ff9109954d915ef1fb9306dddb74d8a8466dc3d8374ac2513"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/devices/drive-harddisk-system.svg": [
+      "aee3fbb4addd3277347f8043fe014b93d267d19afd5f51218f3e66bbf96a8054"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/devices/drive-harddisk.svg": [
+      "aee3fbb4addd3277347f8043fe014b93d267d19afd5f51218f3e66bbf96a8054"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-desktop.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-documents.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-download.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-downloads.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-home.svg": [
+      "b6b06ca2c359631e740c1cd855283d86f82adf298a08ce83e251843104a4e9a0"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-music.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-open.svg": [
+      "8cdd3b281868805318be9ce1c1aa8ecbb573826a1b31a4918f572584c4a1b870"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-pictures.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-publicshare.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-remote.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-templates.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder-videos.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/folder.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/inode-directory.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/network-workgroup.svg": [
+      "1ac467ee0feb27b2e6ea04ab359703e968a5abec61e3bc6d495382cebef2e98f"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-desktop.svg": [
+      "dff3ff39fa298d2397d9315139561a19c642f48d2a576b019e3827910f9fd95b"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-home.svg": [
+      "b6b06ca2c359631e740c1cd855283d86f82adf298a08ce83e251843104a4e9a0"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-trash-full.svg": [
+      "bec3a7480cfeeefe7180b57717752d5d36167b942d1b8dd0c73857c1f2b952bd"
+    ],
+    "themes/swirldesk-sandline/icons/SwirlDesk-SANDLINE/scalable/places/user-trash.svg": [
+      "bec3a7480cfeeefe7180b57717752d5d36167b942d1b8dd0c73857c1f2b952bd"
+    ],
+    "themes/swirldesk-sandline/kitty/kitty.conf": [
+      "6e9d9887adcae0af9c9c8cfd1f4a9813223cec65b8223c36497d202da78ee900"
+    ],
+    "themes/swirldesk-sandline/qt/qt5.conf": [
+      "4b84b1c905710726c23807f3ada26775c58e096f83a2c609794582d07437fa13"
+    ],
+    "themes/swirldesk-sandline/qt/qt6.conf": [
+      "bc9afba6e9b24b507ba9785294924076bac9517009f8207ac6ec9846a751b94f"
+    ],
+    "themes/swirldesk-sandline/starship/starship.toml": [
+      "19e9fbf7279487f0f24ed389a049e76daca4232c24ac80b6e6fc674c63c9ba38"
+    ],
+    "themes/swirldesk-sandline/theme.conf": [
+      "abec9b2e7db5ee207fafd0691d3a12c122250020619ab057dd5888456cfd39f5"
+    ],
+    "themes/swirldesk-sandline/waybar/config": [
+      "099cb7a634e4510d2b5fc8994d095e647a0242db1a103a82d7345ca3afa8679d",
+      "309a2927e698b8056eac4fdde237f2128eb2c87478fc8c0b02b040ef3bae69da",
+      "30e74436186e046b70f566a6993ce656f071d6687bb6e384200febb51c240ba5",
+      "9ef9ea1ad6ae86de6ac1f317ea87cd0b3c2e0f5e4009ed7866b7c1272b1526e3"
+    ],
+    "themes/swirldesk-sandline/waybar/style.css": [
+      "1fd5ae676b871084ecfd14ddf62329f9fa8f60b700670f1d482fd80be1d49dd4",
+      "a13739b5e50687653d1be7bb21759103d13ff0eafc4101600633411c097e0c76",
+      "ccda4673c6d0a5a5cfbcbe8c36c00c88a366a5a6c88825208c5c4ecab20f2705"
+    ],
     "themes/waybar/swirldesk-minimal/config": [
       "10f683b0585bf0ed1a5f2b232c97fcb6f3830c8416c8bc31e30d7dec05fdcf1f"
     ],
     "themes/waybar/swirldesk-minimal/style.css": [
       "e591099c705ffc3b3aaf02cc71a58d3038074f6449642f09cd117e20d622ea0c"
+    ],
+    "wallpapers/Sandline/dune-horizon.jpg": [
+      "2d752218a8c18a43add7d187383682ece2bf6b0210d5d9a2ff46ee61c2310126",
+      "712f3c377eef7ad92ce4c7becf17d497da0ae393c1e9e0c57c7aa64fe70c71b3"
     ],
     "wallpapers/SwirlDeskFIELD/field-topo-aor1-ghost-1920x1200.png": [
       "c4e3e619ef100738b0e1db9cae6dd21d359f0f38fe0c6c9039a7e21cc9fdd674"
@@ -3743,5 +4880,5 @@
     "plasma/matrix/tray/StatusNotifierItem.qml",
     "plasma/matrix/tray/original-field-StatusNotifierItem.qml"
   ],
-  "version": "1.3.1"
+  "version": "1.4.0"
 }

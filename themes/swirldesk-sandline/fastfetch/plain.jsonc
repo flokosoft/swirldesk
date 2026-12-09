@@ -1,0 +1,61 @@
+{
+  "logo": {
+    "type": "file",
+    "color": {
+      "1": "38;2;143;121;93",
+      "2": "38;2;210;180;140",
+      "3": "38;2;166;138;100"
+    },
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 3
+    },
+    "source": "~/.config/swirldesk/themes/swirldesk-sandline/fastfetch/dunes.txt"
+  },
+  "display": {
+    "separator": ": ",
+    "color": {
+      "keys": "38;2;196;164;124",
+      "title": "38;2;210;180;140",
+      "output": "38;2;232;228;218",
+      "separator": "38;2;177;162;141"
+    }
+  },
+  "modules": [
+    "title",
+    {
+      "type": "separator",
+      "string": "─"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "disk",
+      "key": "Disk (/)",
+      "folders": "/"
+    }
+  ]
+}
