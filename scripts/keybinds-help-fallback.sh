@@ -19,6 +19,8 @@ describe_action() {
     case "$dispatcher" in
         exec)
             case "$target" in
+                *swirl-music*) echo "SANDLINE Music öffnen" ;;
+                *swirl-notes*) echo "SANDLINE Notes & Tasks öffnen" ;;
                 *kitty*) echo "Terminal öffnen" ;;
                 *thunar*) echo "Dateimanager öffnen" ;;
                 *firefox*) echo "Browser öffnen" ;;
@@ -141,7 +143,15 @@ while IFS= read -r line; do
 	output+=$'\n'
         continue
     fi
-done < "$CONF"
+done < <(
+    cat "$CONF"
+    # Only advertise the theme-specific binding when its theme is active.
+    root="$HOME/.config/swirldesk"
+    if [[ "$(cat "$root/state/current_theme_name" 2>/dev/null)" == swirldesk-sandline ]]; then
+        printf '\n'
+        cat "$root/themes/swirldesk-sandline/hypr/appearance.conf"
+    fi
+)
 
 # selection="$(printf "%s" "$output" | fuzzel --dmenu --prompt "Tastenkürzel: " --width 82 --lines 22)"
 selection="$(printf "%s" "$output" | fuzzel --dmenu --prompt "Tastenkürzel: " --width 96 --lines 28 --font 'JetBrainsMono Nerd Font:size=8')"

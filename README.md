@@ -1,6 +1,8 @@
-# SwirlDesk 1.4.0 — SANDLINE
+# SwirlDesk 1.4.2 — SANDLINE
 
 Debian 13 · Hyprland · five selectable themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE. **Release source prepared for maintainer review; public distribution clearance pending.** Plasma is retired. See [current handoff](docs/HANDOFF.md) and [RC1 audit](docs/RC1_AUDIT.md) before installation.
+
+Maintenance release: Music and Notes are adjacent, equally styled Waybar buttons before the workspaces on the left. With SANDLINE active, `SUPER + N` opens Notes & Tasks and `SUPER + M` opens Music. The maintainer confirmed the new layout in 1.4.2-test.1. Final promotion changes version and documentation only.
 
 SANDLINE combines warm graphite/coyote styling, original golden desert wallpaper and Kitty Fastfetch artwork (text fallback elsewhere), icon and XCursor sets, Starship prompt, native GTK Control Center, live system monitor, MPRIS music controller (SONE live-confirmed in TEST 8), and local SQLite Notes & Tasks. Firefox chrome integration is opt-in for each profile; five theme palettes, profile-local CSS, no SSC/security setting changes. Qt5/Qt6 palette setup is opt-in, not global. Optional greetd/Tuigreet supports all five palettes.
 
@@ -9,7 +11,7 @@ SANDLINE combines warm graphite/coyote styling, original golden desert wallpaper
 From a separate clean checkout or extracted archive, as your normal desktop user (not sudo). After publication, obtain a tagged checkout over SSH (GitHub SSH access required):
 
 ```bash
-git clone --branch v1.4.0 --single-branch git@github.com:flokosoft/swirldesk.git
+git clone --branch v1.4.2 --single-branch git@github.com:flokosoft/swirldesk.git
 cd swirldesk
 ```
 
@@ -35,6 +37,6 @@ Only run the last command after a conflict-free dry run. Close Notes & Tasks bef
 
 ## Release validation
 
-Version 1.4.0 is a version/documentation-only promotion of RC1. The maintainer reported all 21 live checks successful, including all five themes, Qt5/Qt6, SONE, Notes, Firefox/SSC, dock/mobile and login. RC1 recorded 172 successful automated test executions (including repeated inherited tests). Fresh APT installation on a pristine Debian 13 system and independent runtime performance measurements remain unverified. No automatic system configuration or login-manager restart. See [final publication audit](docs/PUBLICATION.md), [asset review](docs/ASSET_REVIEW.md) and [RC1 audit](docs/RC1_AUDIT.md). Public release requires maintainer clearance of code and asset rights and reconciliation with current GitHub HEAD. No remote push has been performed.
+Version 1.4.2 promotes the accepted placement preview with no runtime changes. Its 42 targeted test passes and isolated upgrades are documented in the Waybar utilities audit. Version 1.4.1 promotes the accepted TEST 2 maintenance build without runtime changes. TEST 2 recorded 42 targeted test passes and successful upgrades from 1.4.0 and TEST 1. The maintainer subsequently reported that everything works; this is user-reported feedback, not a separate per-output regression. Version 1.4.0 was a version/documentation-only promotion of RC1. The maintainer reported all 21 live checks successful, including all five themes, Qt5/Qt6, SONE, Notes, Firefox/SSC, dock/mobile and login. RC1 recorded 172 successful automated test executions (including repeated inherited tests). Fresh APT installation on a pristine Debian 13 system and independent runtime performance measurements remain unverified. No automatic system configuration or login-manager restart. See [final publication audit](docs/PUBLICATION.md), [asset review](docs/ASSET_REVIEW.md) and [RC1 audit](docs/RC1_AUDIT.md). Public release requires maintainer clearance of code and asset rights and reconciliation with current GitHub HEAD. No remote push of 1.4.2 has been performed in this preparation.
 
 [Release notes](docs/RELEASE_NOTES.md) · [Changelog](docs/CHANGELOG.md) · [Validation history](docs/VALIDATION.md) · [Project state](docs/PROJECT_STATE.md) · [Handoff](docs/HANDOFF.md) · [Decisions](docs/DECISIONS.md)

@@ -1,3 +1,15 @@
+# SwirlDesk 1.4.2 — publication handoff
+
+Use a clean SSH checkout of main. Choose the patch corresponding to its VERSION (1.4.0 or 1.4.1), run `git apply --index --check` followed by `git apply --index`, review the staged diff and run source doctor. Stop if the patch conflicts or the remote has diverged. Commit, push the release branch via SSH, merge normally, verify main and create a new annotated `v1.4.2` tag only if absent locally and remotely. Create the GitHub Release from that tag with `docs/GITHUB_RELEASE_NOTES.md`. No force push, no tag overwrite. Asset/license clearance remains pending in supplied documents. No new assets.
+
+## Historical 1.4.1 publication notes
+
+# SwirlDesk 1.4.1 — publication handoff
+
+The maintainer confirmed TEST 2 works and requested a GitHub update. Use a clean checkout of the published 1.4.0 tree, with `origin` set to `git@github.com:flokosoft/swirldesk.git`. Apply the supplied cumulative patch using `git apply --index --check` then `git apply --index`. Review staged changes and `./bin/swirldesk-doctor --source`. If the remote tree has diverged or the patch does not apply, stop and reconcile manually; never force push. Commit on a release branch, merge into main through the usual repository workflow, then create and push a new annotated `v1.4.1` tag after validating the merged tree. Create the GitHub Release from that tag with `docs/GITHUB_RELEASE_NOTES.md`; tags alone do not create a Release. No actual remote push performed here. The original code/asset clearance in ASSET_REVIEW.md remains outstanding in the supplied materials. No asset files change in 1.4.1.
+
+## Historical 1.4.0 publication notes
+
 # SwirlDesk 1.4.0 — publication handoff
 
 Status: final-version source prepared, not published. See ASSET_REVIEW.md before any public branch, tag or release upload. The supplied RC1 was verified by SHA256; the maintainer's 21/21 live acceptance is recorded in VALIDATION.md. Runtime and installer are unchanged. GitHub HEAD could not be fetched in the build environment. The original source ZIP comment identified `a21316f4fe1234d96e58ffd93b934ca20924abdb` (v1.3.1 base). Do not assume it is still the remote HEAD.

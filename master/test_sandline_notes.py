@@ -33,5 +33,5 @@ class NotesTests(unittest.TestCase):
         with patch.dict(os.environ,{'XDG_DATA_HOME':'/tmp/example'}):self.assertEqual(n.data_path(),Path('/tmp/example/swirldesk-notes/notes.sqlite3'))
         with patch.dict(os.environ,{'XDG_DATA_HOME':'relative'}):self.assertEqual(n.data_path(),Path.home()/'.local/share/swirldesk-notes/notes.sqlite3')
     def test_integration(self):
-        d=json.loads((ROOT/'themes/swirldesk-sandline/waybar/config').read_text());self.assertIn('custom/notes',d['modules-right']);self.assertIn('bin/swirl-notes',d['custom/notes']['on-click']);self.assertIn('SANDLINE NOTES',(ROOT/'themes/swirldesk-sandline/hypr/appearance.conf').read_text());self.assertIn('bin/swirl-notes',(ROOT/'scripts/sandline-control.py').read_text());self.assertTrue(os.access(ROOT/'bin/swirl-notes',os.X_OK))
+        d=json.loads((ROOT/'themes/swirldesk-sandline/waybar/config').read_text());self.assertIn('custom/notes',d['modules-left']);self.assertIn('bin/swirl-notes',d['custom/notes']['on-click']);self.assertIn('SANDLINE NOTES',(ROOT/'themes/swirldesk-sandline/hypr/appearance.conf').read_text());self.assertIn('bin/swirl-notes',(ROOT/'scripts/sandline-control.py').read_text());self.assertTrue(os.access(ROOT/'bin/swirl-notes',os.X_OK))
 if __name__=='__main__':unittest.main()

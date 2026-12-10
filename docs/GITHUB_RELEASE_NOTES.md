@@ -1,17 +1,18 @@
-# SwirlDesk 1.4.0 — SANDLINE
+# SwirlDesk 1.4.2 — SANDLINE Waybar Layout Update
 
-A complete fifth desktop theme for Debian 13 and Hyprland, focused on warm graphite, sand and gold.
+## Changes
 
-## Highlights
-- SANDLINE desktop, golden desert wallpaper, lock screen and Kitty Fastfetch artwork with text fallback.
-- Custom icon palettes for all five themes; SANDLINE XCursor and Starship prompt.
-- Native GTK Control Center, live system monitor, MPRIS music controller (SONE tested), local SQLite Notes & Tasks with Markdown export.
-- Optional Firefox chrome integration for all five themes and optional Qt5/Qt6 palettes.
-- Optional five-theme greetd/Tuigreet styling, improved GTK accent consistency and installer include ordering.
-- Existing monitor/profile, local configuration and SSC compatibility safeguards retained.
+- Music and Notes are now adjacent, equally styled buttons **before the workspace indicators**, directly after SANDLINE.
+- Both retain independent click targets, improved labels and tooltips, separated from CPU and system indicators.
+- `SUPER + M` opens Music; `SUPER + N` opens Notes & Tasks when SANDLINE is active.
+- Includes the 1.4.1 usability improvements for users upgrading directly from 1.4.0.
 
-## Install / upgrade
-See README and docs/INSTALLATION.md. Use a separate clean checkout, normal desktop user, source doctor and a conflict-free dry run. The installer does not automatically configure PAM or greetd. Close Notes & Tasks and back up your data before upgrading.
+No new dependencies, database changes, installer changes or new artwork. Other themes and Firefox/SSC integration remain unchanged.
 
-## Validation and known limits
-RC1 recorded 172 successful automated test executions; the maintainer reported all 21 live acceptance checks passing, including all five themes, Qt5/Qt6 and SONE. Final promotion changes version and documentation only. A pristine Debian 13 APT install and independent performance benchmarks have not yet been demonstrated. Qt configuration is opt-in; Firefox appearance requires explicit profile setup, and websites are not recolored. Notes data is local, not additionally encrypted.
+## Upgrade
+
+From a separate clean checkout or extracted archive, as the normal desktop user: close Notes & Tasks, back up personal data, run `./bin/swirldesk-doctor --source`, then `./install.sh --upgrade --no-packages --dry-run`. If there are no conflicts and dependencies are already installed, run `./install.sh --upgrade --no-packages`. Reselect SANDLINE.
+
+## Validation
+
+The maintainer accepted the 1.4.2-test.1 layout. Final promotion changes version and documentation only. See `docs/WAYBAR_UTILITIES_AUDIT.md` for checks and limitations.
