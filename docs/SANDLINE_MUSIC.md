@@ -1,3 +1,7 @@
+## Current scope — 1.5.0-rc.2
+
+The existing Music implementation is shared by all six built-in themes. Open via adjacent Waybar controls before workspaces, Control Center or SUPER+M. It uses the active theme palette and closes on theme change; reopen for the new palette. The historical details below describe their original implementation and subsequent fixes. See [RC2 audit](THEME_UTILITIES_RC2_AUDIT.md) for current scope and tests.
+
 ## 1.4.1-test.2 — Adjacent SANDLINE utility buttons (2026-12-10)
 
 Based on the SHA256-verified 1.4.1-test.1 archive. At the maintainer's request, Music and Notes now sit next to each other after the workspaces on the left, with matching minimum content widths, padding and height, 4px combined inner margin and larger outer margins. CPU and the remaining system modules stay on the right; the flexible center and title limit are retained. `SUPER + M` opens Music and `SUPER + N` opens Notes only in SANDLINE. Existing `SUPER + SHIFT + M` (notifications) and shared keybinds remain unchanged. Tooltips and shortcut help reflect both bindings. No new dependencies, no changes to widget implementations, database, Firefox/SSC, monitors or other themes. Live Waybar hitboxes and private keybind conflicts still require verification. Remote HEAD not checked, no push. See WAYBAR_UTILITIES_AUDIT.md.
@@ -21,3 +25,5 @@ SANDLINE-only floating centered window, no workspace pinning. GTK Application ID
 With SONE playing, verify discovery and title/artist/album, cover (if local or explicitly enabled TIDAL art), transport, seek, shuffle/repeat and volume only where supported, AUTO/manual choice with second player, close/reopen, Waybar/Control Center, theme exit and unchanged playback quality. Verify no player idle and disappearance states. If missing, inspect `playerctl -l` and SONE MPRIS settings; do not enable MCP or change sandbox permissions for this widget. Actual SONE/GTK/D-Bus integration has not yet been executed in the build environment.
 
 References: SONE upstream README https://github.com/lullabyX/sone/blob/master/README.md (MPRIS integration), MPRIS specification https://specifications.freedesktop.org/mpris/latest/Player_Interface.html.
+
+## 1.5.0-test.5 — T-SERIES Music & Notes (2026-12-10)

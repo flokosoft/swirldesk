@@ -1,8 +1,8 @@
 [Icon Theme]
 Name=SwirlDesk MATRIX
-Comment=Matrix Operator green line icon overlay
+Comment=SwirlDesk Unified Icons 1.6.0
 Inherits=Papirus-Dark,Papirus,Adwaita,hicolor
-Directories=scalable/apps,scalable/places,scalable/devices,scalable/mimetypes,scalable/status
+Directories=scalable/apps,scalable/places,scalable/devices,scalable/mimetypes,scalable/actions,scalable/status
 
 [scalable/apps]
 Size=48
@@ -31,6 +31,13 @@ MinSize=8
 MaxSize=512
 Type=Scalable
 Context=MimeTypes
+
+[scalable/actions]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Actions
 
 [scalable/status]
 Size=48

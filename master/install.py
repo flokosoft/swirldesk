@@ -137,11 +137,11 @@ def links():
     for p in (t/'hypr/conf').glob('*.conf'): out[HOME/'.config/hypr/conf'/p.name]=p
     if (current/'fastfetch/config.jsonc').is_file(): out[HOME/'.config/fastfetch/config.jsonc']=current/'fastfetch/config.jsonc'
     out[HOME/'.zshrc']=t/'zsh/.zshrc'
-    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field'),('SwirlDesk-SANDLINE','swirldesk-sandline'),('SwirlDesk-DEBIAN','swirldesk-debian'),('SwirlDesk-GRAPHITE','swirldesk-graphite')]:
+    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field'),('SwirlDesk-SANDLINE','swirldesk-sandline'),('SwirlDesk-DEBIAN','swirldesk-debian'),('SwirlDesk-GRAPHITE','swirldesk-graphite'),('SwirlDesk-T-SERIES','swirldesk-tseries')]:
         out[HOME/'.local/share/icons'/name]=t/'themes'/theme/'icons'/name
-    cursor='SwirlDesk-Sandline-Cursors'
-    out[HOME/'.local/share/icons'/cursor]=t/'themes/swirldesk-sandline/cursors'/cursor
-    out[HOME/'.icons'/cursor]=t/'themes/swirldesk-sandline/cursors'/cursor
+    for theme,cursor in [('swirldesk-sandline','SwirlDesk-Sandline-Cursors'),('swirldesk-tseries','SwirlDesk-TSeries-Cursors')]:
+        out[HOME/'.local/share/icons'/cursor]=t/'themes'/theme/'cursors'/cursor
+        out[HOME/'.icons'/cursor]=t/'themes'/theme/'cursors'/cursor
     return out
 
 def main():
@@ -167,6 +167,16 @@ def main():
             kept.append(rel);continue
         if a.upgrade and rel in FIELD_ALIASES and dst.is_symlink():
             if equivalent_field_alias(rel,src,dst): aliases.append(rel);continue
+            # Unified icons have distinct folder/device glyphs. Migrate only the
+            # exact historical internal alias whose canonical bytes are known.
+            canonical=TARGET/FIELD_ALIASES[rel]
+            raw=Path(os.readlink(dst))
+            if (not raw.is_absolute() and '..' not in raw.parts
+                    and old in known.get(rel,[])
+                    and within(canonical,TARGET) and not canonical.is_symlink()
+                    and canonical.is_file() and dst.resolve()==canonical
+                    and signature(canonical) in known.get(FIELD_ALIASES[rel],[])):
+                plan.append((src,dst,old));continue
             conflicts.append(rel);continue
         if old==want: continue
         if exists(dst) and old not in known.get(rel,[]) and not equivalent_field_workspace_fix(rel,src,dst): conflicts.append(rel);continue
@@ -255,7 +265,7 @@ def main():
         if not src.exists(): print('WARN Quelle fehlt',src);continue
         if exists(dst):
             if dst.is_symlink() and dst.resolve()==src.resolve(): continue
-            if a.upgrade or dst.is_dir() or dst.is_symlink() or dst in (HOME/'.config/starship.toml', HOME/'.local/share/icons/SwirlDesk-Sandline-Cursors', HOME/'.icons/SwirlDesk-Sandline-Cursors'): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
+            if a.upgrade or dst.is_dir() or dst.is_symlink() or dst in (HOME/'.config/starship.toml', HOME/'.local/share/icons/SwirlDesk-Sandline-Cursors', HOME/'.icons/SwirlDesk-Sandline-Cursors', HOME/'.local/share/icons/SwirlDesk-TSeries-Cursors', HOME/'.icons/SwirlDesk-TSeries-Cursors'): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
             b=backup/'home'/dst.relative_to(HOME);b.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(dst,b);dst.unlink()
         dst.parent.mkdir(parents=True,exist_ok=True);dst.symlink_to(src)
     wall=HOME/'Bilder/Wallpapers';wall.mkdir(parents=True,exist_ok=True)

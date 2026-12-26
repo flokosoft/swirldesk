@@ -4,7 +4,9 @@ import ctypes as C, ast, os, sys
 from pathlib import Path
 if not os.environ.get("DISPLAY"):
     raise SystemExit("No X display; run under xvfb-run -a")
-p=Path(__file__).resolve().parents[1]/"scripts/sandline-notes.py"; tree=ast.parse(p.read_text()); css=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='CSS' for t in n.targets))
+tseries='--tseries' in sys.argv
+css_name='TSERIES_CSS' if tseries else 'CSS'
+p=Path(__file__).resolve().parents[1]/"scripts/sandline-notes.py"; tree=ast.parse(p.read_text()); css=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id==css_name for t in n.targets))
 if '--global' in sys.argv:
     css=(p.parents[1]/'themes/swirldesk-sandline/gtk/gtk-3.css').read_text()
 P=C.c_void_p; I=C.c_int; S=C.c_char_p
@@ -13,7 +15,7 @@ def bind(lib,n,r,*a):
  f=getattr(lib,n);f.restype=r;f.argtypes=list(a);return f
 bind(k,'gtk_init',None,P,P)(None,None)
 win=bind(k,'gtk_window_new',P,I)(0); bind(k,'gtk_window_set_default_size',None,P,I,I)(win,320,180)
-ctx=bind(k,'gtk_widget_get_style_context',P,P)(win);bind(k,'gtk_style_context_add_class',None,P,S)(ctx,b'sand-notes')
+ctx=bind(k,'gtk_widget_get_style_context',P,P)(win);bind(k,'gtk_style_context_add_class',None,P,S)(ctx,b'tseries-notes' if tseries else b'sand-notes')
 provider=bind(k,'gtk_css_provider_new',P)(); err=P(); ret=bind(k,'gtk_css_provider_load_from_data',I,P,S,C.c_ssize_t,C.POINTER(P))(provider,css.encode(),-1,C.byref(err)); assert ret and not err.value, 'GTK CSS parse failed'
 sc=bind(g,'gdk_screen_get_default',P)();bind(k,'gtk_style_context_add_provider_for_screen',None,P,P,C.c_uint)(sc,provider,610)
 box=bind(k,'gtk_box_new',P,I,I)(1,10);bind(k,'gtk_container_set_border_width',None,P,C.c_uint)(box,16);bind(k,'gtk_container_add',None,P,P)(win,box)
@@ -34,8 +36,15 @@ assert channels in (3,4)
 buf=C.string_at(raw,stride*179+320*channels)
 def color_count(rgb,x0,x1,y0,y1):
  return sum(buf[y*stride+x*channels:y*stride+x*channels+3]==bytes(rgb) for y in range(y0,y1) for x in range(x0,x1))
-assert color_count((166,138,100),0,40,0,45)>10, 'unchecked border not coyote'
-assert color_count((210,180,140),0,40,40,75)>60, 'checked fill not sand'
-assert color_count((34,35,33),0,40,40,75)>3, 'dark check mark missing'
-assert color_count((113,103,91),0,40,75,115)>40, 'disabled fill not muted'
-print('PASS: native GTK3 checkbox CSS parses; unchecked border, sand fill, dark check and disabled fill rendered')
+if tseries:
+ assert color_count((140,37,44),0,40,0,45)>10, 'unchecked border not red'
+ assert color_count((140,37,44),0,40,40,75)>60, 'checked fill not red'
+ assert color_count((255,255,255),0,40,40,75)>3, 'white check mark missing'
+ assert color_count((85,87,91),0,40,75,115)>40, 'disabled fill not gray'
+ print('PASS: native GTK3 T-SERIES unchecked border, red fill, white check and disabled fill rendered')
+else:
+ assert color_count((166,138,100),0,40,0,45)>10, 'unchecked border not coyote'
+ assert color_count((210,180,140),0,40,40,75)>60, 'checked fill not sand'
+ assert color_count((34,35,33),0,40,40,75)>3, 'dark check mark missing'
+ assert color_count((113,103,91),0,40,75,115)>40, 'disabled fill not muted'
+ print('PASS: native GTK3 checkbox CSS parses; unchecked border, sand fill, dark check and disabled fill rendered')

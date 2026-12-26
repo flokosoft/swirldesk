@@ -3,15 +3,15 @@
 import configparser, os, re, shutil, subprocess, tempfile, unittest, xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-NAMES=('debian','field','graphite','matrix','sandline')
+NAMES=('debian','field','graphite','matrix','sandline','tseries')
 class Inventory(unittest.TestCase):
- def test_five_theme_assets(self):
+ def test_six_theme_assets(self):
   for name in NAMES:
    with self.subTest(theme=name):
     p=ROOT/'themes'/('swirldesk-'+name)
     for rel in ('hypr/colors.conf','hypr/appearance.conf','hypr/cursor.conf','hypr/gtk.conf','gtk/settings.ini','gtk/gtk-3.css','gtk/gtk-4.css','firefox/userChrome.css','waybar/config','waybar/style.css','fuzzel/fuzzel.ini','dunst/dunstrc','kitty/kitty.conf'):
      self.assertTrue((p/rel).is_file(),rel)
-    gtk=configparser.ConfigParser();gtk.read(p/'gtk/settings.ini');icon=gtk['Settings']['gtk-icon-theme-name'];self.assertEqual(icon,'SwirlDesk-'+name.upper());self.assertTrue((p/'icons'/icon/'index.theme').is_file());self.assertIn('icon-theme='+icon,(p/'fuzzel/fuzzel.ini').read_text())
+    gtk=configparser.ConfigParser();gtk.read(p/'gtk/settings.ini');icon=gtk['Settings']['gtk-icon-theme-name'];self.assertEqual(icon,'SwirlDesk-'+('T-SERIES' if name=='tseries' else name.upper()));self.assertTrue((p/'icons'/icon/'index.theme').is_file());self.assertIn('icon-theme='+icon,(p/'fuzzel/fuzzel.ini').read_text())
     wall=re.search(r'^THEME_WALLPAPER="([^"]+)"', (p/'theme.conf').read_text(),re.M).group(1);self.assertTrue((ROOT/wall).is_file(),wall)
  def test_svg_xml(self):
   count=0

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """On-demand GTK3 notes and tasks. Local SQLite, no service or network."""
 import os
+import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -9,8 +11,8 @@ from datetime import datetime, timezone
 ROOT = Path.home()/'.config/swirldesk'
 
 def active_theme():
-    try: return (ROOT/'state/current_theme_name').read_text().strip() == 'swirldesk-sandline'
-    except OSError: return False
+    try: return (ROOT/'state/current_theme_name').read_text().strip()
+    except OSError: return None
 
 def data_path():
     base = Path(os.environ.get('XDG_DATA_HOME') or Path.home()/'.local/share')
@@ -62,8 +64,8 @@ class Store:
         q=query.casefold().strip()
         return [dict(r) for r in rows if (kind is None or r['kind']==kind) and (not hide_done or not r['done']) and (not q or q in '\n'.join((r['title'],r['body'],r['category'])).casefold())]
 
-def markdown(rows):
-    parts=['# SANDLINE Notes & Tasks\n']
+def markdown(rows, name='SANDLINE'):
+    parts=[f'# {name} Notes & Tasks\n']
     for r in rows:
         title=' '.join(r['title'].split()) or 'Ohne Titel'
         category=' '.join(r['category'].split())
@@ -73,11 +75,11 @@ def markdown(rows):
         if r['body']: parts.append(r['body']+'\n')
     return '\n'.join(parts)
 
-def export(path,rows):
+def export(path,rows,name='SANDLINE'):
     # Never overwrite an existing export or follow a destination symlink.
     fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
     try:
-        with os.fdopen(fd,'w',encoding='utf-8') as f: f.write(markdown(rows))
+        with os.fdopen(fd,'w',encoding='utf-8') as f: f.write(markdown(rows,name))
     except BaseException:
         Path(path).unlink(missing_ok=True)
         raise
@@ -114,8 +116,63 @@ CSS='''window.sand-notes {background:#272825;color:#e8e4da;}
 
 '''
 
+TSERIES_CSS = '''window.tseries-notes {background:#141516;color:#e6e6e6;}
+.tseries-notes label {color:#e6e6e6;}
+.tseries-notes .brand {color:#ff7777;font-size:19px;font-weight:bold;}
+.tseries-notes .muted {color:#b7b7ba;font-size:11px;}
+.tseries-notes button,.tseries-notes entry {background-image:none;background-color:#1b1d20;color:#e6e6e6;border:1px solid #414348;border-radius:2px;padding:5px;box-shadow:none;}
+.tseries-notes button:hover,.tseries-notes button:checked,.tseries-notes button.view-active {background:#602529;color:#ff7777;}
+.tseries-notes button:disabled {opacity:.45;}
+.tseries-notes list,.tseries-notes textview,.tseries-notes textview text {background:#1b1d20;color:#e6e6e6;}
+.tseries-notes row:selected {background:#602529;color:#e6e6e6;}
+.tseries-notes textview text selection,.tseries-notes entry selection {background:#8c252c;color:#ffffff;}
+/* GTK draws check indicators in their own CSS nodes, not as ordinary buttons. */
+.tseries-notes checkbutton check {
+  min-width:16px;min-height:16px;margin-right:5px;
+  background-image:none;background-color:#1b1d20;color:#ff7777;
+  border:1px solid #8c252c;border-radius:2px;box-shadow:none;
+  -gtk-icon-shadow:none;
+}
+.tseries-notes checkbutton:hover check {background-color:#35373b;border-color:#ff7777;}
+.tseries-notes checkbutton:focus check {outline:1px solid #ff7777;outline-offset:2px;}
+.tseries-notes checkbutton check:checked,.tseries-notes checkbutton check:indeterminate {
+  background-image:none;background-color:#8c252c;color:#ffffff;
+  border-color:#ff7777;box-shadow:none;
+  -gtk-icon-source:builtin;
+}
+.tseries-notes checkbutton:hover check:checked,.tseries-notes checkbutton:hover check:indeterminate {
+  background-color:#a52830;border-color:#ff7777;color:#ffffff;
+}
+.tseries-notes checkbutton:disabled check {background-color:#1b1d20;border-color:#55575b;color:#b7b7ba;opacity:.65;}
+.tseries-notes checkbutton:disabled check:checked,.tseries-notes checkbutton:disabled check:indeterminate {background-color:#55575b;border-color:#55575b;color:#e6e6e6;}
+
+
+.tseries-notes entry:focus,.tseries-notes button:focus,.tseries-notes textview:focus {outline-color:#ff7777;border-color:#ff7777;}
+.tseries-notes searchentry {background-color:#1b1d20;color:#e6e6e6;}
+'''
+
+# Keep a single application ID across themes: one editor/controller per session.
+PROFILES = {
+    'swirldesk-sandline': dict(name='SANDLINE', css=CSS, style='sand-notes', brand='N O T E S  &  T A S K S'),
+    'swirldesk-tseries': dict(name='T-SERIES', css=TSERIES_CSS, style='tseries-notes', brand='NOTES & TASKS'),
+}
+
+# Additional built-in palettes use the same scoped widget CSS structure.
+# One palette registry keeps Music and Notes visually consistent; the reviewed
+# SANDLINE and T-SERIES styles above remain independent and unchanged.
+for key, palette in json.loads(Path(__file__).with_name('widget-palettes.json').read_text()).items():
+    style = key + '-notes'
+    css = TSERIES_CSS.replace('tseries-notes', style)
+    css = re.sub(r'#[0-9a-f]{6}\b', lambda m: palette['colors'][m.group(0)], css)
+    css = css.replace('border-radius:2px', f"border-radius:{palette['radius']}px")
+    PROFILES['swirldesk-' + key] = dict(name=palette['name'], css=css, style=style, brand='NOTES & TASKS')
+
+def notes_profile(theme):
+    return PROFILES.get(theme)
+
 def main():
-    if os.geteuid()==0 or not active_theme(): print('Als normaler Benutzer SANDLINE aktivieren.',file=sys.stderr);return 1
+    theme=active_theme();profile=notes_profile(theme)
+    if os.geteuid()==0 or profile is None: print('Als normaler Benutzer ein unterstütztes SwirlDesk-Theme aktivieren.',file=sys.stderr);return 1
     try:
         import gi
         gi.require_version('Gtk','3.0')
@@ -133,14 +190,18 @@ def main():
         def error(self,e):
             self.status.set_text('Nicht gespeichert: '+str(e))
         def do_activate(self):
+            if active_theme()!=theme:
+                if self.win:self.win.close()
+                else:self.quit()
+                return
             if self.win:self.win.present();return
             try:self.store=Store(data_path())
             except (OSError,ValueError,sqlite3.Error) as e: print('Notizspeicher: '+str(e),file=sys.stderr);self.quit();return
-            w=Gtk.ApplicationWindow(application=self,title='SANDLINE NOTES');self.win=w;w.set_default_size(710,490);w.get_style_context().add_class('sand-notes')
+            w=Gtk.ApplicationWindow(application=self,title=profile['name']+' NOTES');self.win=w;w.set_default_size(710,490);w.get_style_context().add_class(profile['style'])
             w.connect('delete-event',self.before_close);w.connect('destroy',self.closed);w.connect('key-press-event',lambda win,e:(win.close() or True) if e.keyval==Gdk.KEY_Escape else False)
-            css=Gtk.CssProvider();css.load_from_data(CSS.encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),css,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
+            css=Gtk.CssProvider();css.load_from_data(profile['css'].encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),css,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
             outer=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=9);outer.set_border_width(14);w.add(outer)
-            head=Gtk.Box(spacing=8);outer.pack_start(head,False,False,0);self.label(head,'N O T E S  &  T A S K S','brand');close=Gtk.Button(label='×');close.connect('clicked',lambda *_:w.close());head.pack_end(close,False,False,0)
+            head=Gtk.Box(spacing=8);outer.pack_start(head,False,False,0);self.label(head,profile['brand'],'brand');close=Gtk.Button(label='×');close.connect('clicked',lambda *_:w.close());head.pack_end(close,False,False,0)
             tabs=Gtk.Box(spacing=6);outer.pack_start(tabs,False,False,0);self.notes=Gtk.Button(label='Notizen');self.tasks=Gtk.Button(label='Aufgaben')
             for b,k in ((self.notes,'note'),(self.tasks,'task')):tabs.pack_start(b,True,True,0);b.connect('clicked',lambda _,k=k:self.change_kind(k))
             self.update_view_buttons()
@@ -159,7 +220,7 @@ def main():
             w.show_all();self.refresh();self.timer=GLib.timeout_add_seconds(1,self.tick)
         def tick(self):
             if not self.win:return False
-            if not active_theme():self.win.close()
+            if active_theme()!=theme:self.win.close()
             return bool(self.win)
         def changed(self,*_):
             if self.loading or self.current is None:return
@@ -224,9 +285,9 @@ def main():
         def do_export(self,_,single=False):
             if not self.flush():return
             rows=[self.store.get(self.current)] if single and self.current is not None else self.store.list()
-            d=Gtk.FileChooserDialog(title='Markdown exportieren',parent=self.win,action=Gtk.FileChooserAction.SAVE);d.add_buttons('Abbrechen',Gtk.ResponseType.CANCEL,'Exportieren',Gtk.ResponseType.OK);d.set_current_name('sandline-notizen-'+datetime.now().strftime('%Y%m%d-%H%M%S')+'.md');ok=d.run()==Gtk.ResponseType.OK;path=d.get_filename();d.destroy()
+            d=Gtk.FileChooserDialog(title='Markdown exportieren',parent=self.win,action=Gtk.FileChooserAction.SAVE);d.add_buttons('Abbrechen',Gtk.ResponseType.CANCEL,'Exportieren',Gtk.ResponseType.OK);d.set_current_name(profile['name'].lower()+'-notizen-'+datetime.now().strftime('%Y%m%d-%H%M%S')+'.md');ok=d.run()==Gtk.ResponseType.OK;path=d.get_filename();d.destroy()
             if ok and path:
-                try:export(path,rows);self.status.set_text('Markdown exportiert')
+                try:export(path,rows,profile['name']);self.status.set_text('Markdown exportiert')
                 except OSError as e:self.status.set_text('Export nicht möglich: '+str(e))
         def before_close(self,*_):return not self.flush()
         def closed(self,*_):

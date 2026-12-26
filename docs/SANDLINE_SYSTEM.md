@@ -9,3 +9,6 @@ New native GTK3/Cairo on-demand system monitor (`swirl-system`): CPU counter del
 ## Usage / live acceptance
 
 Select SANDLINE, click CPU/RAM/disk in Waybar or open Control Center → Übersicht → SANDLINE Systemmonitor öffnen. Alternatively `swirl-system` from a terminal. `swirl-system --snapshot` prints a local JSON sample (first waits one second); no GTK needed for diagnostics. If GTK/Cairo is missing: `sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-3.0`. Test graphs as workload changes, network traffic, AC unplug/replug, both batteries if present, multiple opens, Escape and theme change. Compare memory to /proc/meminfo, disk to df (reserved blocks can affect percentages), temperature to sensor labels. Physical interface traffic not per-application or internet-only. No fixed graph placement, no autostart, no click to kill processes.
+
+
+## 1.5.0-test.4 — T-SERIES System Monitor (2026-12-10)

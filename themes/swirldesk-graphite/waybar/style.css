@@ -113,3 +113,52 @@ tooltip label {
     font-size: 16px;
     margin-right: 14px;
 }
+
+/* Adjacent independent utility controls before workspace navigation. */
+#custom-music, #custom-notes {
+    color: #7aa2f7;
+    background: #2a2e36;
+    border: 1px solid #495367;
+    border-radius: 7px;
+    margin: 3px 1px;
+    padding: 0 6px;
+    min-width: 56px;
+    font-weight: bold;
+}
+#custom-music { margin-left: 4px; }
+#custom-notes { margin-right: 6px; }
+#custom-music:hover, #custom-notes:hover {
+    background: #39465d;
+    border-color: #7aa2f7;
+    color: #dce0e8;
+}
+
+/* WireGuard: existing NetworkManager profile status and toggle. */
+#custom-wireguard { padding: 0 5px; margin-right: 5px; color: @muted; }
+#custom-wireguard.connected { color: @active2; }
+#custom-wireguard.disconnected { color: @muted; }
+#custom-wireguard:hover { background: @bg-hover; }
+
+/* BEGIN SwirlDesk Unified Status Icons 1.6.0-test.4 */
+/* Theme accent for working state. Preserve status classes and original commands. */
+#custom-wireguard.connected,
+#custom-wireguard.active,
+#network.ethernet,
+#network.wifi,
+#network.linked,
+#custom-battery.battery,
+#custom-battery.plugged,
+#custom-battery.charging,
+#battery.plugged,
+#battery.charging,
+#pulseaudio,
+#custom-exit,
+#tray > .active {
+    color: #aab2c0;
+}
+#custom-wireguard,
+#custom-wireguard.disconnected,
+#custom-wireguard.inactive {
+    color: rgba(170, 178, 192, 0.55);
+}
+/* END SwirlDesk Unified Status Icons 1.6.0-test.4 */

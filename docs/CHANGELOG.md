@@ -1,3 +1,12 @@
+## 1.6.0 — unified desktop and tray (candidate)
+
+Consolidates the previous desktop maintenance work and unified icons. Six complete theme palettes, consistent Music/Notes access, shared native widgets, original brand-neutral T-SERIES art and 1,755 SVGs. Waybar 0.16.0 is an optional Debian 13 amd64 backport, not an automatic package replacement.
+
+NetworkManager retains its own changing icon name and native menu; Signal, Nextcloud and Bitwarden use named theme glyphs. A fixed glyph is not an unread-count or status indicator. App-specific badge/attention behavior is not guaranteed. Waybar 0.12 continues with application-supplied tray icons.
+
+Existing unknown local changes are protected by installer conflict checks. The release tree is not a copy of an installed desktop. See INSTALLATION.md. The integrated public candidate needs maintainer review before publication; earlier private live results do not constitute a full public edition live acceptance.
+
+
 ## 1.4.2 — SANDLINE Waybar layout (2026-12-10)
 
 The maintainer accepted the 1.4.2-test.1 layout and requested publication. Exact SHA256-verified preview promoted with version and documentation changes only; manifest refreshed. Music and Notes stay together immediately after SANDLINE and before workspaces. SUPER + M/N, independent click actions, labels and geometry are unchanged. No new dependencies, assets, database or installer changes. The user acceptance covers the layout, not a new full independent graphical regression. Publication of 1.4.1 remains unconfirmed; provide separate cumulative patches from exact 1.4.0 and 1.4.1 sources. Use the patch matching the clean main checkout, validate before commit, and never force-push or overwrite a tag. Historical asset/license clearance remains open. See WAYBAR_UTILITIES_AUDIT.md and PUBLICATION.md. No remote verification or push performed here.

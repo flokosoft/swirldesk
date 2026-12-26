@@ -30,12 +30,13 @@ class Utilities(unittest.TestCase):
         for key,app in [('N','notes'),('M','music')]:
             pattern=re.compile(r'^\s*bind[a-z]*\s*=\s*(?:SUPER|\$mainMod)\s*,\s*'+key+r'\s*,',re.I|re.M)
             hits=[p for p in files if pattern.search(p.read_text())]
-            self.assertEqual(hits,[THEME/'hypr/appearance.conf'])
-            self.assertEqual(len(pattern.findall(hits[0].read_text())),1)
-            self.assertIn(f'bind = SUPER, {key}, exec, ~/.config/swirldesk/bin/swirl-{app}',hits[0].read_text())
+            self.assertEqual(set(hits),set((ROOT/'themes').glob('swirldesk-*/hypr/appearance.conf')))
+            for path in hits:
+                self.assertEqual(len(pattern.findall(path.read_text())),1)
+                self.assertIn(f'bind = SUPER, {key}, exec, ~/.config/swirldesk/bin/swirl-{app}',path.read_text())
             self.assertIn(f'SUPER + {key}',self.config[f'custom/{app}']['tooltip-format'])
         self.assertIn('$mainMod SHIFT, M, exec, ~/.config/swirldesk/scripts/toggle-notifications.sh',(ROOT/'hypr/conf/keybinds.conf').read_text())
-    def test_help_only_in_sandline(self):
+    def test_help_in_sandline_and_graphite(self):
         with tempfile.TemporaryDirectory() as d:
             home=Path(d);conf=home/'.config/hypr/conf';conf.mkdir(parents=True);(conf/'keybinds.conf').write_text('bind = SUPER, E, exec, thunar\n')
             state=home/'.config/swirldesk/state';state.mkdir(parents=True);(state.parent/'themes').symlink_to(ROOT/'themes',target_is_directory=True)
@@ -44,5 +45,5 @@ class Utilities(unittest.TestCase):
                 (state/'current_theme_name').write_text(name+'\n')
                 result=subprocess.run(['bash',str(ROOT/'scripts/keybinds-help-fallback.sh')],env={**os.environ,'HOME':str(home),'PATH':str(binpath)+':'+os.environ['PATH']},capture_output=True,text=True)
                 self.assertEqual(result.returncode,0,result.stderr)
-                text=(home/'help-output').read_text();self.assertIn('Dateimanager öffnen',text);self.assertEqual('SUPER + N ' in text,name.endswith('sandline'));self.assertEqual('SUPER + M ' in text,name.endswith('sandline'));self.assertEqual('SANDLINE Music öffnen' in text,name.endswith('sandline'))
+                text=(home/'help-output').read_text();self.assertIn('Dateimanager öffnen',text);self.assertIn('SUPER + N ',text);self.assertIn('SUPER + M ',text);self.assertIn(name.split('-')[-1].upper()+' Music öffnen',text)
 if __name__=='__main__': unittest.main()

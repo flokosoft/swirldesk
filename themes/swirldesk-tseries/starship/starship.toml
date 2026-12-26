@@ -1,0 +1,42 @@
+# T-SERIES // compact two-line prompt, no custom commands or network requests
+add_newline = true
+command_timeout = 800
+format = "$username$hostname$directory$git_branch$git_status$cmd_duration$line_break$character"
+
+[username]
+show_always = true
+style_user = "bold #ff7777"
+style_root = "bold #ff5050"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "#ff7777"
+format = "[@$hostname]($style)  "
+
+[directory]
+style = "#e6e6e6"
+truncation_length = 4
+truncate_to_repo = false
+read_only = " RO"
+read_only_style = "#ff5050"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = "git:"
+style = "#9cbf87"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "#ff7777"
+format = '([$all_status$ahead_behind]($style) )'
+
+[cmd_duration]
+min_time = 1500
+style = "#b7b7ba"
+format = "[$duration]($style) "
+
+[character]
+success_symbol = "[❯](bold #ff7777)"
+error_symbol = "[❯](bold #ff5050)"
+vimcmd_symbol = "[❮](bold #9cbf87)"

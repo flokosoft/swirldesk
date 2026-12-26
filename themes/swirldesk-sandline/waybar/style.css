@@ -143,3 +143,33 @@ tooltip label {
 }
 /* Inset the system group on the opposite side. */
 #cpu { padding-left: 5px; }
+
+/* WireGuard: existing NetworkManager profile status and toggle. */
+#custom-wireguard { padding: 0 5px; margin-right: 5px; color: @muted; }
+#custom-wireguard.connected { color: @active2; }
+#custom-wireguard.disconnected { color: @muted; }
+#custom-wireguard:hover { background: @bg-hover; }
+
+/* BEGIN SwirlDesk Unified Status Icons 1.6.0-test.4 */
+/* Theme accent for working state. Preserve status classes and original commands. */
+#custom-wireguard.connected,
+#custom-wireguard.active,
+#network.ethernet,
+#network.wifi,
+#network.linked,
+#custom-battery.battery,
+#custom-battery.plugged,
+#custom-battery.charging,
+#battery.plugged,
+#battery.charging,
+#pulseaudio,
+#custom-exit,
+#tray > .active {
+    color: #d2b48c;
+}
+#custom-wireguard,
+#custom-wireguard.disconnected,
+#custom-wireguard.inactive {
+    color: rgba(210, 180, 140, 0.55);
+}
+/* END SwirlDesk Unified Status Icons 1.6.0-test.4 */

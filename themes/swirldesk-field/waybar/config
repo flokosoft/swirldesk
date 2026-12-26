@@ -3,16 +3,15 @@
   "position": "top",
   "height": 30,
   "spacing": 0,
-
   "modules-left": [
     "custom/fieldmark",
+    "custom/music",
+    "custom/notes",
     "hyprland/workspaces"
   ],
-
   "modules-center": [
     "hyprland/window"
   ],
-
   "modules-right": [
     "custom/field-sys",
     "custom/field-comms",
@@ -23,7 +22,6 @@
     "tray",
     "custom/exit"
   ],
-
   "custom/fieldmark": {
     "format": "FIELD //",
     "tooltip": true,
@@ -32,16 +30,14 @@
     "on-click-right": "~/.config/swirldesk/scripts/field-wallpaper-profile.sh",
     "on-click-middle": "~/.config/swirldesk/scripts/about.sh"
   },
-
   "hyprland/workspaces": {
     "disable-scroll": true,
     "all-outputs": true,
     "format": "{name}"
   },
-
   "hyprland/window": {
     "format": "{}",
-    "max-length": 62,
+    "max-length": 22,
     "separate-outputs": true,
     "rewrite": {
       "(.*) — Mozilla Firefox": "WEB // $1",
@@ -52,7 +48,6 @@
       "FIELD STATUS": "STATUS // LOCAL NODE"
     }
   },
-
   "custom/field-sys": {
     "exec": "~/.config/swirldesk/scripts/field-waybar-sys.sh",
     "return-type": "json",
@@ -61,7 +56,6 @@
     "on-click": "~/.config/swirldesk/scripts/field-status-toggle.sh",
     "on-click-right": "kitty --class btop-floating -e btop"
   },
-
   "custom/field-comms": {
     "exec": "~/.config/swirldesk/scripts/field-waybar-comms.sh",
     "return-type": "json",
@@ -70,7 +64,6 @@
     "on-click": "nm-connection-editor",
     "on-click-right": "~/.config/swirldesk/scripts/wireguard-toggle.sh"
   },
-
   "custom/notifications": {
     "exec": "~/.config/swirldesk/scripts/notification-status.sh",
     "return-type": "json",
@@ -78,14 +71,12 @@
     "on-click": "~/.config/swirldesk/scripts/toggle-notifications.sh",
     "tooltip": true
   },
-
   "pulseaudio": {
     "format": "AUD {volume:02}",
     "format-muted": "AUD --",
     "on-click": "pavucontrol",
     "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
   },
-
   "custom/field-power": {
     "exec": "~/.config/swirldesk/scripts/field-waybar-power.sh",
     "return-type": "json",
@@ -94,22 +85,33 @@
     "on-click": "~/.config/swirldesk/scripts/field-status-toggle.sh",
     "on-click-right": "~/.config/swirldesk/scripts/power-menu.sh"
   },
-
   "custom/field-time": {
     "exec": "~/.config/swirldesk/scripts/field-waybar-time.sh",
     "return-type": "json",
     "interval": 10,
     "tooltip": true
   },
-
   "tray": {
     "icon-size": 14,
-    "spacing": 6
+    "spacing": 6,
+    "icons": {"Signal_status_icon_1": "swirldesk-tray-chat", "Nextcloud": "swirldesk-tray-cloud", "bitwarden": "swirldesk-tray-shield"}
   },
-
   "custom/exit": {
     "format": "",
     "tooltip": false,
     "on-click": "~/.config/swirldesk/scripts/power-menu.sh"
-  }
+  },
+  "custom/music": {
+    "format": "♫ MUSIC",
+    "tooltip": true,
+    "tooltip-format": "FIELD Music · MPRIS · SUPER + M",
+    "on-click": "~/.config/swirldesk/bin/swirl-music"
+  },
+  "custom/notes": {
+    "format": "NOTES",
+    "tooltip": true,
+    "tooltip-format": "FIELD Notes & Tasks · SUPER + N",
+    "on-click": "~/.config/swirldesk/bin/swirl-notes"
+  },
+  "fixed-center": false
 }

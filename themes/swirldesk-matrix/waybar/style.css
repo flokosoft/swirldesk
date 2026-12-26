@@ -29,3 +29,42 @@ tooltip { background: #030805; border: 1px solid @line; padding: 7px; }
 tooltip label { color: @fg; }
 #tray > .passive { -gtk-icon-effect: dim; }
 #tray > .needs-attention { background: #183523; }
+
+/* Adjacent independent utility controls before workspace navigation. */
+#custom-music, #custom-notes {
+    color: #42ff88;
+    background: #080f0b;
+    border: 1px solid #254b33;
+    border-radius: 0px;
+    margin: 3px 1px;
+    padding: 0 6px;
+    min-width: 56px;
+    font-weight: bold;
+}
+#custom-music { margin-left: 4px; }
+#custom-notes { margin-right: 6px; }
+#custom-music:hover, #custom-notes:hover {
+    background: #173b25;
+    border-color: #42ff88;
+    color: #b6e4c4;
+}
+
+/* BEGIN SwirlDesk Unified Status Icons 1.6.0-test.4 */
+/* Theme accent for working state. Preserve status classes and original commands. */
+#custom-wireguard.connected,
+#custom-wireguard.active,
+#custom-battery.battery,
+#custom-battery.plugged,
+#custom-battery.charging,
+#battery.plugged,
+#battery.charging,
+#custom-exit,
+#tray > .active {
+    color: #42ff88;
+}
+#custom-wireguard,
+#custom-wireguard.disconnected,
+#custom-wireguard.inactive {
+    color: rgba(66, 255, 136, 0.55);
+}
+/* END SwirlDesk Unified Status Icons 1.6.0-test.4 */

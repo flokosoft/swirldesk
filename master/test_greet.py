@@ -29,11 +29,11 @@ class Greet(unittest.TestCase):
     def run_wrapper(self, theme):
         self.pref.write_text(theme)
         return subprocess.check_output(['sh',str(self.wrapper)],env=self.env,text=True).splitlines()
-    def test_five_palettes(self):
-        for name, border in [('field','yellow'),('matrix','green'),('debian','red'),('graphite','gray'),('sandline','yellow')]:
+    def test_six_palettes(self):
+        for name, border in [('field','yellow'),('matrix','green'),('debian','red'),('graphite','gray'),('sandline','yellow'),('tseries','red')]:
             for mode in ('auto','fixed'):
                 args = self.run_wrapper(f'{mode}:{name}\n')
-                self.assertIn(f'SWIRLDESK // {name.upper()}',args)
+                self.assertIn('SWIRLDESK // '+('T-SERIES' if name=='tseries' else name.upper()),args)
                 self.assertIn('/usr/local/bin/swirldesk-session',args)
                 self.assertIn('--remember-user-session',args)
                 self.assertIn('--asterisks',args)

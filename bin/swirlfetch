@@ -17,4 +17,18 @@ if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-sandline 
     fi
     exec fastfetch --config "$fetchdir/config.jsonc" "$@"
 fi
+if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-tseries ]]; then
+    fetchdir="$ROOT/themes/swirldesk-tseries/fastfetch"
+    if [[ $# == 0 && -t 0 && -t 1 && -n ${KITTY_WINDOW_ID:-} && ${TERM:-} == xterm-kitty && -z ${TMUX:-}${STY:-}${SSH_CONNECTION:-} && -r "$fetchdir/industrial.png" && ${SWIRLDESK_FETCH_TEXT:-0} != 1 ]]; then
+        cols=$(tput cols 2>/dev/null || true)
+        if [[ $cols =~ ^[0-9]+$ ]] && (( cols >= 72 )); then
+            # Square transparent canvas centers the original neutral emblem
+            # within the system-data rows without relying on logo padding support.
+            width=18; height=8
+            if (( cols >= 96 )); then width=20; height=9; fi
+            exec fastfetch --config "$fetchdir/config.jsonc" --logo-type kitty-direct --logo "$fetchdir/industrial.png" --logo-width "$width" --logo-height "$height"
+        fi
+    fi
+    exec fastfetch --config "$fetchdir/config.jsonc" "$@"
+fi
 exec fastfetch --config "$ROOT/fastfetch/config.jsonc" "$@"

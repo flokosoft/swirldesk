@@ -2,7 +2,7 @@
 import os, shutil, subprocess, tempfile, unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-THEMES=('field','matrix','debian','graphite','sandline')
+THEMES=('field','matrix','debian','graphite','sandline','tseries')
 class Firefox(unittest.TestCase):
     def setUp(self):
         tmp=tempfile.TemporaryDirectory();self.addCleanup(tmp.cleanup);self.home=Path(tmp.name)

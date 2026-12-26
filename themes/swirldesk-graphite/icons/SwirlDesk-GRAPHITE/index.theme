@@ -1,8 +1,8 @@
 [Icon Theme]
 Name=SwirlDesk GRAPHITE
-Comment=Slate/graphite folder/device icon overlay for SwirlDesk
+Comment=SwirlDesk Unified Icons 1.6.0
 Inherits=Papirus-Dark,Papirus,Adwaita,hicolor
-Directories=scalable/apps,scalable/places,scalable/devices
+Directories=scalable/apps,scalable/places,scalable/devices,scalable/mimetypes,scalable/actions,scalable/status
 
 [scalable/apps]
 Size=48
@@ -24,3 +24,24 @@ MinSize=8
 MaxSize=512
 Type=Scalable
 Context=Devices
+
+[scalable/mimetypes]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=MimeTypes
+
+[scalable/actions]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Actions
+
+[scalable/status]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Status

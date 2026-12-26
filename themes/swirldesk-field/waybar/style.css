@@ -157,3 +157,50 @@ tooltip label { color: @fg; }
     color: @khaki;
     border-bottom-color: rgba(179, 160, 109, 0.42);
 }
+
+/* Adjacent independent utility controls before workspace navigation. */
+#custom-music, #custom-notes {
+    color: #b3a06d;
+    background: #11140f;
+    border: 1px solid #505846;
+    border-radius: 0px;
+    margin: 3px 1px;
+    padding: 0 6px;
+    min-width: 56px;
+    font-weight: bold;
+}
+#custom-music { margin-left: 4px; }
+#custom-notes { margin-right: 6px; }
+#custom-music:hover, #custom-notes:hover {
+    background: #403b2a;
+    border-color: #b3a06d;
+    color: #d9d3c3;
+}
+
+/* BEGIN SwirlDesk Unified Status Icons 1.6.0-test.4 */
+/* Theme accent for working state. Preserve status classes and original commands. */
+#custom-wireguard.connected,
+#custom-wireguard.active,
+#custom-battery.battery,
+#custom-battery.plugged,
+#custom-battery.charging,
+#battery.plugged,
+#battery.charging,
+#custom-exit,
+#tray > .active {
+    color: #b3a06d;
+}
+#custom-wireguard,
+#custom-wireguard.disconnected,
+#custom-wireguard.inactive {
+    color: rgba(179, 160, 109, 0.55);
+}
+/* FIELD retains the COMMS/PWR data-strip layout. */
+#custom-field-comms.online,
+#custom-field-comms.vpn,
+#custom-field-power.normal,
+#custom-field-power.plugged,
+#custom-field-power.charging {
+    color: #b3a06d;
+}
+/* END SwirlDesk Unified Status Icons 1.6.0-test.4 */

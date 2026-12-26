@@ -8,7 +8,7 @@ import stat
 import sys
 
 PREFERENCE = Path('/var/lib/swirldesk-greet/theme')
-THEMES = ('field', 'matrix', 'debian', 'graphite', 'sandline')
+THEMES = ('field', 'matrix', 'debian', 'graphite', 'sandline', 'tseries')
 
 
 def desktop_theme():

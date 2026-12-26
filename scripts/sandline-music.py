@@ -2,6 +2,7 @@
 """On-demand GTK3 MPRIS controller; no audio pipeline or persistent service."""
 import math
 import os
+import json
 import re
 import stat
 import sys
@@ -20,8 +21,8 @@ TIDAL_HOSTS = {'resources.tidal.com', 'images.tidal.com'}
 
 
 def active_theme():
-    try: return (ROOT/'state/current_theme_name').read_text().strip() == 'swirldesk-sandline'
-    except OSError: return False
+    try: return (ROOT/'state/current_theme_name').read_text().strip()
+    except OSError: return None
 
 
 def clean(v, default=''):
@@ -152,8 +153,55 @@ CSS='''window.sand-music {background:#272825;color:#e8e4da;}
 '''
 
 
+TSERIES_CSS = '''window.tseries-music {background:#141516;color:#e6e6e6;}
+.tseries-music label {color:#e6e6e6;}
+.tseries-music .brand {color:#ff7777;font-size:19px;font-weight:bold;}
+.tseries-music .title {font-size:19px;font-weight:bold;}
+.tseries-music .muted {color:#b7b7ba;font-size:11px;}
+.tseries-music .accent {color:#ff7777;}
+.tseries-music .tile {background:#1b1d20;border:1px solid #414348;border-radius:2px;padding:12px;}
+.tseries-music button {background-image:none;box-shadow:none;background-color:#2b2d31;color:#e6e6e6;border:1px solid #414348;border-radius:2px;padding:6px;}
+.tseries-music button:hover {background:#602529;}
+.tseries-music button:disabled {opacity:.4;}
+.tseries-music button.primary {background:#8c252c;color:#ffffff;font-weight:bold;}
+.tseries-music button.primary label {color:#ffffff;}
+.tseries-music scale trough {background:#35373b;min-height:5px;border-radius:2px;}
+.tseries-music scale highlight {background:#d32f2f;border-radius:2px;}
+.tseries-music scale slider {background:#ff7777;border-color:#414348;}
+
+.tseries-music checkbutton check {background-image:none;background-color:#1b1d20;color:#ff7777;border:1px solid #8c252c;border-radius:2px;box-shadow:none;}
+.tseries-music checkbutton check:checked,.tseries-music checkbutton check:indeterminate {background-image:none;background-color:#8c252c;color:#ffffff;border-color:#ff7777;}
+.tseries-music checkbutton:hover check {border-color:#ff7777;}
+.tseries-music checkbutton:disabled check {border-color:#55575b;opacity:.65;}
+.tseries-music checkbutton:disabled check:checked {background-color:#55575b;color:#e6e6e6;}
+.tseries-music button:focus,.tseries-music checkbutton:focus check,.tseries-music scale:focus slider {outline-color:#ff7777;}
+
+.tseries-music checkbutton check:checked,.tseries-music checkbutton check:indeterminate {-gtk-icon-source:builtin;-gtk-icon-shadow:none;}
+.tseries-music button:focus,.tseries-music combobox button:focus {border-color:#ff7777;}
+'''
+
+# Keep a single application ID across themes: one editor/controller per session.
+PROFILES = {
+    'swirldesk-sandline': dict(name='SANDLINE', css=CSS, style='sand-music', brand='N O W  P L A Y I N G'),
+    'swirldesk-tseries': dict(name='T-SERIES', css=TSERIES_CSS, style='tseries-music', brand='MUSIC'),
+}
+
+# Additional built-in palettes use the same scoped widget CSS structure.
+# One palette registry keeps Music and Notes visually consistent; the reviewed
+# SANDLINE and T-SERIES styles above remain independent and unchanged.
+for key, palette in json.loads(Path(__file__).with_name('widget-palettes.json').read_text()).items():
+    style = key + '-music'
+    css = TSERIES_CSS.replace('tseries-music', style)
+    css = re.sub(r'#[0-9a-f]{6}\b', lambda m: palette['colors'][m.group(0)], css)
+    css = css.replace('border-radius:2px', f"border-radius:{palette['radius']}px")
+    PROFILES['swirldesk-' + key] = dict(name=palette['name'], css=css, style=style, brand='MUSIC')
+
+def music_profile(theme):
+    return PROFILES.get(theme)
+
 def main():
-    if not active_theme(): print('SANDLINE aktivieren.',file=sys.stderr);return 1
+    theme=active_theme();profile=music_profile(theme)
+    if profile is None: print('Ein unterstütztes SwirlDesk-Theme aktivieren.',file=sys.stderr);return 1
     try:
         import gi
         gi.require_version('Gtk','3.0')
@@ -182,11 +230,15 @@ def main():
                 return False
             s.connect('button-press-event',press);s.connect('button-release-event',release);s.connect('key-release-event',lambda w,e:(callback(w.get_value()/100),False)[1] if e.keyval in (Gdk.KEY_Left,Gdk.KEY_Right,Gdk.KEY_Up,Gdk.KEY_Down,Gdk.KEY_Home,Gdk.KEY_End,Gdk.KEY_Page_Up,Gdk.KEY_Page_Down) else False);return s
         def do_activate(self):
+            if active_theme()!=theme:
+                if self.win:self.win.close()
+                else:self.quit()
+                return
             if self.win:self.win.present();return
-            w=Gtk.ApplicationWindow(application=self,title='SANDLINE MUSIC');self.win=w;w.set_default_size(440,360);w.get_style_context().add_class('sand-music');w.connect('destroy',self.closed);w.connect('key-press-event',lambda win,event:(win.close() or True) if event.keyval==Gdk.KEY_Escape else False)
-            css=Gtk.CssProvider();css.load_from_data(CSS.encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),css,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
+            w=Gtk.ApplicationWindow(application=self,title=profile['name']+' MUSIC');self.win=w;w.set_default_size(440,360);w.get_style_context().add_class(profile['style']);w.connect('destroy',self.closed);w.connect('key-press-event',lambda win,event:(win.close() or True) if event.keyval==Gdk.KEY_Escape else False)
+            css=Gtk.CssProvider();css.load_from_data(profile['css'].encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),css,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
             outer=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=10);outer.set_border_width(14);w.add(outer)
-            head=Gtk.Box(spacing=10);outer.pack_start(head,False,False,0);self.label(head,'N O W  P L A Y I N G','brand');close=Gtk.Button(label='×');close.connect('clicked',lambda *_:w.close());head.pack_end(close,False,False,0)
+            head=Gtk.Box(spacing=10);outer.pack_start(head,False,False,0);self.label(head,profile['brand'],'brand');close=Gtk.Button(label='×');close.connect('clicked',lambda *_:w.close());head.pack_end(close,False,False,0)
             self.combo=Gtk.ComboBoxText();self.combo.connect('changed',self.pick);outer.pack_start(self.combo,False,False,0)
             card=Gtk.Box(spacing=12);card.get_style_context().add_class('tile');outer.pack_start(card,False,False,0)
             self.image=Gtk.Image.new_from_icon_name('audio-x-generic',Gtk.IconSize.DIALOG);self.image.set_pixel_size(104);self.image.set_size_request(108,108);card.pack_start(self.image,False,False,0)
@@ -207,7 +259,7 @@ def main():
             if self.selected:self.update_art(self.selected['art'])
         def tick(self):
             if not self.win:return False
-            if not active_theme():self.win.close();return False
+            if active_theme()!=theme:self.win.close();return False
             if not self.busy:
                 self.busy=True
                 def work():

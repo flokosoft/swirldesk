@@ -53,10 +53,10 @@ for req in hypr/colors.conf hypr/appearance.conf hypr/cursor.conf hypr/gtk.conf 
     fi
 done
 
-# Register SANDLINE cursor before selecting it. Do not overwrite private icons.
-if [[ "$choice" == swirldesk-sandline && -x "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" ]]; then
-    if ! "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" register; then
-        notify-send 'SwirlDesk' 'SANDLINE Cursor fehlt oder ist lokal angepasst' || true
+# Register custom cursor before selecting it. Do not overwrite private icons.
+if [[ "$choice" == swirldesk-sandline || "$choice" == swirldesk-tseries ]]; then
+    if ! "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" register "$choice"; then
+        notify-send 'SwirlDesk' 'Theme-Cursor fehlt oder ist lokal angepasst' || true
         exit 1
     fi
 fi
@@ -77,22 +77,20 @@ fi
 fetch_link="$HOME/.config/fastfetch/config.jsonc"
 fetch_default="$HOME/.config/swirldesk/fastfetch/config.jsonc"
 fetch_sandline="$THEMES_DIR/swirldesk-sandline/fastfetch/config.jsonc"
+fetch_tseries="$THEMES_DIR/swirldesk-tseries/fastfetch/config.jsonc"
+fetch_target="$fetch_default"
+case "$choice" in
+    swirldesk-sandline) fetch_target="$fetch_sandline" ;;
+    swirldesk-tseries) fetch_target="$fetch_tseries" ;;
+esac
 if [ -L "$fetch_link" ]; then
     fetch_current="$(readlink -f "$fetch_link")"
-    if [[ "$fetch_current" == "$fetch_default" || "$fetch_current" == "$fetch_sandline" ]]; then
-        if [[ "$choice" == swirldesk-sandline ]]; then
-            ln -sfn "$fetch_sandline" "$fetch_link"
-        else
-            ln -sfn "$fetch_default" "$fetch_link"
-        fi
+    if [[ "$fetch_current" == "$fetch_default" || "$fetch_current" == "$fetch_sandline" || "$fetch_current" == "$fetch_tseries" || $(readlink -- "$fetch_link") == "$CURRENT_THEME_LINK/fastfetch/config.jsonc" ]]; then
+        ln -sfn "$fetch_target" "$fetch_link"
     fi
 elif [ ! -e "$fetch_link" ]; then
     mkdir -p "$(dirname "$fetch_link")"
-    if [[ "$choice" == swirldesk-sandline ]]; then
-        ln -s "$fetch_sandline" "$fetch_link"
-    else
-        ln -s "$fetch_default" "$fetch_link"
-    fi
+    ln -s "$fetch_target" "$fetch_link"
 fi
 
 # Waybar
@@ -132,7 +130,7 @@ fi
 # Register selected overlay without deleting other themes or private icons.
 icon_theme="$(sed -n 's/^gtk-icon-theme-name=//p' "$selected/gtk/settings.ini" | head -n1)"
 icon_ready=1
-if [[ "$icon_theme" =~ ^SwirlDesk-(FIELD|MATRIX|DEBIAN|GRAPHITE|SANDLINE)$ ]]; then
+if [[ "$icon_theme" =~ ^SwirlDesk-(FIELD|MATRIX|DEBIAN|GRAPHITE|SANDLINE|T-SERIES)$ ]]; then
     icon_source="$selected/icons/$icon_theme"
     icon_link="$HOME/.local/share/icons/$icon_theme"
     if [ ! -f "$icon_source/index.theme" ]; then
@@ -188,7 +186,7 @@ starship_managed=0
 if [ -L "$starship_link" ]; then
     starship_target=$(readlink -f -- "$starship_link")
     if [[ $(readlink -- "$starship_link") == "$CURRENT_THEME_LINK/starship/starship.toml" ]]; then starship_managed=1; fi
-    for t in field matrix sandline debian graphite; do
+    for t in field matrix sandline debian graphite tseries; do
         if [[ "$starship_target" == "$THEMES_DIR/swirldesk-$t/starship/starship.toml" ]]; then starship_managed=1; fi
     done
 fi
@@ -281,7 +279,7 @@ fi
 
 hyprctl reload 2>/dev/null
 # Explicit runtime application after reload, including restoring the next theme.
-if [[ "$choice" == swirldesk-sandline || "$previous_theme" == swirldesk-sandline ]]; then
+if [[ "$choice" == swirldesk-sandline || "$previous_theme" == swirldesk-sandline || "$choice" == swirldesk-tseries || "$previous_theme" == swirldesk-tseries ]]; then
     if [[ -x "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" ]]; then
         "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" apply >/dev/null 2>&1 || notify-send 'SwirlDesk' 'Cursor-Anwendung nicht bestätigt' || true
     fi

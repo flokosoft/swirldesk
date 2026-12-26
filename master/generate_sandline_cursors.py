@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'themes/swirldesk-sandline/cursors/SwirlDesk-Sandline-Cursors/cursors'
 SIZES=(24,32,48)
-FILL='#d2b48c'; OUTLINE='#292723'
+FILL='#d2b48c'; OUTLINE='#292723'; SPINNER_IDLE='#796a57'
 # Coordinates are on a 32x32 design grid. Hotspots use the same grid.
 ALIASES={
  'left_ptr':('default','arrow','top_left_arrow'),
@@ -36,7 +36,7 @@ def draw_cursor(name,size,frame):
     def spinner(cx,cy,r):
         for i in range(8):
             a=i*math.pi/4; x=cx+r*math.cos(a);y=cy+r*math.sin(a); rr=1.5
-            col=FILL if (i-frame)%8<3 else '#796a57'
+            col=FILL if (i-frame)%8<3 else SPINNER_IDLE
             d.ellipse(((x-rr)*f,(y-rr)*f,(x+rr)*f,(y+rr)*f),fill=col,outline=OUTLINE,width=round(.55*f))
     if name in ('left_ptr','progress'):
         poly([(4,3),(4,24),(10,18),(15,29),(19,27),(14,17),(23,17)])

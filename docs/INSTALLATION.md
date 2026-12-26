@@ -1,6 +1,6 @@
 ## 1.4.0 — release preparation (2026-12-09)
 
-Base: verified RC1 archive SHA256 `cdd3e0b9fdac7eb5ec0984393d3e16ce1e009458e16564b80aead20f78a8c442`. Maintainer reported 21/21 successful live acceptance checks (including Qt5/Qt6, all five themes, monitor dock/mobile, SSC Firefox, all three widgets, login and lock). This is user-reported, not an independently witnessed system run. No runtime, package-list, artwork or installer changes; only version, public-facing documentation and regenerated manifest. Historical first-name references generalized for publication. Feature freeze continues. Prepared source is not published or cleared for redistribution; no project LICENSE in supplied archive, historical assets need provenance and permission review, current GitHub HEAD not independently retrievable. Pristine Debian APT and independent resource benchmarks remain unverified. See PUBLICATION.md and ASSET_REVIEW.md. Original 1.3.1 Git archive identifies commit `a21316f4fe1234d96e58ffd93b934ca20924abdb`; reconcile remote via SSH before importing. No force push or history rewrite. All earlier entries are historical.
+Base: verified RC1 archive SHA256 `cdd3e0b9fdac7eb5ec0984393d3e16ce1e009458e16564b80aead20f78a8c442`. Maintainer reported 21/21 successful live acceptance checks (including Qt5/Qt6, all six themes, monitor dock/mobile, SSC Firefox, all three widgets, login and lock). This is user-reported, not an independently witnessed system run. No runtime, package-list, artwork or installer changes; only version, public-facing documentation and regenerated manifest. Historical first-name references generalized for publication. Feature freeze continues. Prepared source is not published or cleared for redistribution; no project LICENSE in supplied archive, historical assets need provenance and permission review, current GitHub HEAD not independently retrievable. Pristine Debian APT and independent resource benchmarks remain unverified. See PUBLICATION.md and ASSET_REVIEW.md. Original 1.3.1 Git archive identifies commit `a21316f4fe1234d96e58ffd93b934ca20924abdb`; reconcile remote via SSH before importing. No force push or history rewrite. All earlier entries are historical.
 
 ## 1.4.0-rc.1 — feature freeze / quality assurance (2026-12-09)
 
@@ -33,7 +33,7 @@ Upgrade: separate extracted source, normal user, `./bin/swirldesk-doctor --sourc
 
 ---
 
-# SwirlDesk 1.3.1 — Installation, upgrade and recovery
+# SwirlDesk 1.6.0 — Installation, upgrade and recovery
 
 Run the central installer as the desktop user, not sudo, from a separate clean checkout or extracted archive. Never copy release files directly over the running tree. Back up your installed tree and personal configurations separately and privately. The installer uses sudo only for optional package operations.
 
@@ -44,7 +44,7 @@ Run the central installer as the desktop user, not sudo, from a separate clean c
 ./install.sh --fresh
 ```
 
-Optional `--enable-backports` explicitly authorizes adding official Debian 13 backports. Use `--no-packages` only if all dependencies are present. Install JetBrainsMono Nerd Font separately and ensure ~/.local/bin is in PATH. Debian theme is the initial default. Select any of the five themes with Super+Shift+T. No automatic display manager, PAM or default shell changes. Real fresh APT install remains unverified. Plasma and the former `--plasma` option are retired. Do not apply historical overlays.
+Optional `--enable-backports` explicitly authorizes adding official Debian 13 backports. Use `--no-packages` only if all dependencies are present. Install JetBrainsMono Nerd Font separately and ensure ~/.local/bin is in PATH. Debian theme is the initial default. Select any of the six themes with Super+Shift+T. No automatic display manager, PAM or default shell changes. Real fresh APT install remains unverified. Plasma and the former `--plasma` option are retired. Do not apply historical overlays.
 
 ## Upgrade
 

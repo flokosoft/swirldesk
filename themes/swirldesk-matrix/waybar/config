@@ -9,6 +9,8 @@
     "hyprland/window"
   ],
   "modules-center": [
+    "custom/music",
+    "custom/notes",
     "hyprland/workspaces"
   ],
   "modules-right": [
@@ -98,16 +100,9 @@
     "icon-size": 14,
     "spacing": 4,
     "icons": {
-      "signal": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-chat.svg",
-      "Signal": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-chat.svg",
-      "signal-desktop": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-chat.svg",
-      "org.signal.Signal": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-chat.svg",
-      "bitwarden": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-vault.svg",
-      "Bitwarden": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-vault.svg",
-      "com.bitwarden.desktop": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-vault.svg",
-      "nextcloud": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-cloud.svg",
-      "Nextcloud": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-cloud.svg",
-      "com.nextcloud.desktopclient.nextcloud": "$HOME/.config/swirldesk/themes/swirldesk-matrix/icons/SwirlDesk-MATRIX/scalable/apps/matrix-cloud.svg"
+      "Signal_status_icon_1": "swirldesk-tray-chat",
+      "Nextcloud": "swirldesk-tray-cloud",
+      "bitwarden": "swirldesk-tray-shield"
     }
   },
   "custom/exit": {
@@ -135,5 +130,18 @@
   "margin-top": 6,
   "margin-left": 10,
   "margin-right": 10,
-  "margin-bottom": 0
+  "margin-bottom": 0,
+  "custom/music": {
+    "format": "♫ MUSIC",
+    "tooltip": true,
+    "tooltip-format": "MATRIX Music · MPRIS · SUPER + M",
+    "on-click": "~/.config/swirldesk/bin/swirl-music"
+  },
+  "custom/notes": {
+    "format": "NOTES",
+    "tooltip": true,
+    "tooltip-format": "MATRIX Notes & Tasks · SUPER + N",
+    "on-click": "~/.config/swirldesk/bin/swirl-notes"
+  },
+  "fixed-center": false
 }

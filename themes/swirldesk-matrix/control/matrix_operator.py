@@ -19,6 +19,7 @@ def script(name):
 
 
 ACTIONS = [
+    ('music', [str(ROOT/'bin/swirl-music')]), ('notes & tasks', [str(ROOT/'bin/swirl-notes')]),
     ('search applications', script('launcher.sh')), ('system monitor', ['kitty', '--class', 'btop-floating', '-e', 'btop']),
     ('network settings', ['nm-connection-editor']), ('toggle VPN', script('wireguard-toggle.sh')),
     ('audio mixer', ['pavucontrol']), ('bluetooth', ['blueman-manager']),

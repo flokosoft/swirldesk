@@ -25,7 +25,7 @@ class Control(unittest.TestCase):
             home=Path(d);r=home/'.config/swirldesk';(r/'state').mkdir(parents=True);(r/'scripts').mkdir();(r/'themes/swirldesk-matrix/control').mkdir(parents=True)
             for path in ('scripts/sandline-control-open.sh','scripts/field-control-toggle.sh','themes/swirldesk-matrix/control/open.sh','scripts/control-center-fallback.sh'):
                 p=r/path;p.write_text('#!/bin/sh\nprintf "%s" "'+path+'"\n');p.chmod(0o755)
-            for theme,expected in [('sandline','scripts/sandline-control-open.sh'),('field','scripts/field-control-toggle.sh'),('matrix','themes/swirldesk-matrix/control/open.sh'),('debian','scripts/control-center-fallback.sh'),('graphite','scripts/control-center-fallback.sh')]:
+            for theme,expected in [('sandline','scripts/sandline-control-open.sh'),('tseries','scripts/sandline-control-open.sh'),('field','scripts/field-control-toggle.sh'),('matrix','themes/swirldesk-matrix/control/open.sh'),('debian','scripts/control-center-fallback.sh'),('graphite','scripts/control-center-fallback.sh')]:
                 (r/'state/current_theme_name').write_text('swirldesk-'+theme+'\n')
                 p=subprocess.run(['bash',str(ROOT/'scripts/control-center.sh')],env={**os.environ,'HOME':str(home)},capture_output=True,text=True,check=True)
                 self.assertEqual(p.stdout,expected)

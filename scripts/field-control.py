@@ -228,6 +228,11 @@ class FieldControl(Gtk.Window):
             ("RUN", lambda *_: spawn("fuzzel")), ("WALLPAPER", self.open_wallpaper),
         ]), False, False, 0)
 
+        actions.pack_start(self.button_row([
+            ("MUSIC", lambda *_: spawn("~/.config/swirldesk/bin/swirl-music")),
+            ("NOTES & TASKS", lambda *_: spawn("~/.config/swirldesk/bin/swirl-notes")),
+        ]), False, False, 0)
+
         visual = self.section("[06] VISUAL PROFILE")
         outer.pack_start(visual, False, False, 0)
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6)

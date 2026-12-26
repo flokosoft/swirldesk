@@ -27,3 +27,7 @@ local/
 /fonts/
 *.bak
 *.old
+
+# Personal icon catalog / generated caches
+/tools/icon-builder/local-aliases.private.json
+**/icon-theme.cache

@@ -22,6 +22,7 @@ check() {
     if sudo cmp -s "$ROOT/greetd/swirldesk-field-greet" "$WRAPPER"; then echo 'Known FIELD greeter';
     elif sudo cmp -s "$ROOT/greetd/swirldesk-themed-greet" "$WRAPPER"; then echo 'Themed greeter already installed';
     elif sudo cmp -s "$ROOT/greetd/swirldesk-themed-greet-v1" "$WRAPPER"; then echo 'Known previous themed greeter';
+    elif sudo cmp -s "$ROOT/greetd/swirldesk-themed-greet-v2" "$WRAPPER"; then echo 'Known previous themed greeter';
     else fail 'Unknown installed greeter; inspect differences before migration'; fi
 }
 replace_wrapper() {

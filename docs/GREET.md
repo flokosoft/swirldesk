@@ -26,3 +26,8 @@ FIELD: LOGIN; MATRIX: login theme; DEBIAN/GRAPHITE: SESSION login theme. All use
 ## Validation
 
 `master/test_greet.py` uses temporary state and mock `tuigreet`/`setvtrgb`, tests four theme names and colors, authentication-related argument preservation, invalid input fallback, AUTO/fixed mode, symlink rejection and control entries. Run unprivileged. Real system install, actual console palette and login/restore tests require Debian with the existing FIELD configuration. Do not treat simulated tests as real PAM or console validation.
+
+
+## 1.5.0-test.1 — T-SERIES
+
+1.5.0-test.1 adds auto:tseries/fixed:tseries (red VGA). The optional installer recognizes the previous exact wrapper, no restart.

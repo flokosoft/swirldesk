@@ -16,6 +16,6 @@ paths=sorted(ROOT.glob('themes/*/gtk/gtk-3.css'))
 for p in paths:
  provider=new(); err=P(); assert load(provider,p.read_bytes(),-1,C.byref(err)) and not err.value,str(p);unref(provider);print('PASS',p.relative_to(ROOT))
 for p in sorted(ROOT.glob('scripts/sandline-*.py')):
- tree=ast.parse(p.read_text()); css=[ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='CSS' for t in n.targets)]
+ tree=ast.parse(p.read_text()); css=[ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id in ('CSS','TSERIES_CSS') for t in n.targets)]
  for value in css:
   provider=new();err=P();assert load(provider,value.encode(),-1,C.byref(err)) and not err.value,str(p);unref(provider);print('PASS',p.relative_to(ROOT))

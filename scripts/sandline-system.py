@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""On-demand SANDLINE monitor. Local read-only Linux counters, no daemon."""
+"""On-demand shared SANDLINE / T-SERIES monitor. Local read-only Linux counters, no daemon."""
 from collections import deque
 from pathlib import Path
 import json
@@ -194,13 +194,49 @@ window.sand-system {background:#272825;color:#e8e4da;}
 '''
 
 
+TSERIES_CSS = '''
+window.tseries-system {background:#141516;color:#e6e6e6;}
+.tseries-system label {color:#e6e6e6;font-family:"Noto Sans",sans-serif;font-size:12px;}
+.tseries-system .brand {color:#ff7777;font-size:20px;font-weight:bold;letter-spacing:2px;}
+.tseries-system .muted {color:#b7b7ba;font-size:11px;}
+.tseries-system .cpu {color:#ff7777;font-size:23px;font-weight:bold;}
+.tseries-system .ram {color:#e6e6e6;font-size:23px;font-weight:bold;}
+.tseries-system .net {color:#ff7777;font-size:16px;font-weight:bold;}
+.tseries-system .tile {background:#1b1d20;border:1px solid #414348;border-radius:3px;padding:10px;}
+.tseries-system button {background-image:none;background-color:#2b2d31;color:#e6e6e6;border:1px solid #414348;border-radius:3px;padding:6px;box-shadow:none;}
+.tseries-system button:hover {background:#602529;border-color:#ff7777;}
+.tseries-system button:focus {border-color:#ff7777;outline-color:#ff7777;}
+.tseries-system progressbar trough {background:#35373b;min-height:6px;border:none;border-radius:1px;}
+.tseries-system progressbar progress {background:#d32f2f;min-height:6px;border:none;border-radius:1px;}
+'''
+
+# Keep the SANDLINE palette and application ID unchanged. Graph colors are
+# explicit rather than derived from GTK so draw() follows the chosen profile.
+PROFILES = {
+    'swirldesk-sandline': dict(name='SANDLINE', brand='S Y S T E M',
+        css=CSS, style='sand-system', app_id='de.swirldesk.SandlineSystem',
+        grid=(.29,.27,.23), cpu=(.824,.706,.549), ram=(.616,.733,.765),
+        rx=(.706,.765,.608), tx=(.616,.733,.765)),
+    'swirldesk-tseries': dict(name='T-SERIES', brand='SYSTEM',
+        css=TSERIES_CSS, style='tseries-system', app_id='de.swirldesk.TSeriesSystem',
+        grid=(.255,.263,.282), cpu=(1,.467,.467), ram=(.9,.9,.9),
+        rx=(1,.467,.467), tx=(.71,.71,.73)),
+}
+
+
+def system_profile(theme):
+    return PROFILES.get(theme)
+
+
 def main():
     if sys.argv[1:] == ['--snapshot']:
         s=Sampler(); s.sample(); time.sleep(1); print(json.dumps(s.sample(),ensure_ascii=False,indent=2)); return 0
     if sys.argv[1:]:
         print('Usage: swirl-system [--snapshot]',file=sys.stderr);return 2
-    if read(ROOT/'state/current_theme_name') != 'swirldesk-sandline':
-        print('SANDLINE ist nicht aktiv.',file=sys.stderr);return 1
+    theme = read(ROOT/'state/current_theme_name')
+    profile = system_profile(theme)
+    if profile is None:
+        print('Systemmonitor ist nur in SANDLINE und T-SERIES verfügbar.',file=sys.stderr);return 1
     try:
         import gi
         gi.require_version('Gtk','3.0')
@@ -211,7 +247,7 @@ def main():
 
     class Monitor(Gtk.Application):
         def __init__(self):
-            super().__init__(application_id='de.swirldesk.SandlineSystem')
+            super().__init__(application_id=profile['app_id'])
             self.win=None; self.timer=0; self.s=Sampler(); self.labels={}; self.graphs=[]
         def label(self, parent, text='', style=None, expand=False):
             l=Gtk.Label(label=text,xalign=0);l.set_line_wrap(True)
@@ -227,7 +263,7 @@ def main():
             area=Gtk.DrawingArea();area.set_size_request(160,72);row.pack_start(area,True,True,0);area.connect('draw',self.draw,series);self.graphs.append(area)
         def draw(self,area,cr,series):
             w,h=max(1,area.get_allocated_width()-4),max(1,area.get_allocated_height()-6)
-            cr.save();cr.translate(2,3);cr.set_source_rgb(.29,.27,.23);cr.set_line_width(.7);cr.set_dash([3,4])
+            cr.save();cr.translate(2,3);cr.set_source_rgb(*profile['grid']);cr.set_line_width(.7);cr.set_dash([3,4])
             for i in range(5):
                 y=h*i/4;cr.move_to(0,y);cr.line_to(w,y)
             cr.stroke();cr.set_dash([])
@@ -242,16 +278,17 @@ def main():
                     cr.stroke()
             cr.restore();return False
         def do_activate(self):
+            if read(ROOT/'state/current_theme_name') != theme: self.quit();return
             if self.win is not None:self.win.present();return
             self.s=Sampler(); self.labels={}; self.graphs=[]
-            w=Gtk.ApplicationWindow(application=self,title='SANDLINE SYSTEM');self.win=w;w.set_default_size(420,490);w.get_style_context().add_class('sand-system')
+            w=Gtk.ApplicationWindow(application=self,title=profile['name']+' SYSTEM');self.win=w;w.set_default_size(420,490);w.get_style_context().add_class(profile['style'])
             w.connect('destroy',self.closed);w.connect('key-press-event',lambda win,event:(win.close() or True) if event.keyval==Gdk.KEY_Escape else False)
-            provider=Gtk.CssProvider();provider.load_from_data(CSS.encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),provider,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
+            provider=Gtk.CssProvider();provider.load_from_data(profile['css'].encode());Gtk.StyleContext.add_provider_for_screen(Gdk.Screen.get_default(),provider,Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION+10)
             outer=self.box(10);outer.set_border_width(14);w.add(outer)
             header=Gtk.Box(spacing=6);outer.pack_start(header,False,False,0);brand=self.box(1);header.pack_start(brand,True,True,0)
-            self.label(brand,'S Y S T E M','brand');self.label(brand,socket.gethostname()+'  /  SANDLINE','muted')
+            self.label(brand,profile['brand'],'brand');self.label(brand,socket.gethostname()+'  /  '+profile['name'],'muted')
             close=Gtk.Button(label='×');close.connect('clicked',lambda *_:w.close());header.pack_end(close,False,False,0)
-            self.metric(outer,'PROCESSOR','cpu','cpu',[('cpu',(.824,.706,.549))]);self.metric(outer,'MEMORY','ram','ram',[('ram',(.616,.733,.765))]);self.metric(outer,'NETWORK ↓ / ↑','net','net',[('rx',(.706,.765,.608)),('tx',(.616,.733,.765))])
+            self.metric(outer,'PROCESSOR','cpu','cpu',[('cpu',profile['cpu'])]);self.metric(outer,'MEMORY','ram','ram',[('ram',profile['ram'])]);self.metric(outer,'NETWORK ↓ / ↑','net','net',[('rx',profile['rx']),('tx',profile['tx'])])
             d=self.tile(outer);self.label(d,'ROOT /','muted');self.labels['disk']=self.label(d,'N/A');self.bar=Gtk.ProgressBar();d.pack_start(self.bar,False,False,0)
             p=self.tile(outer);self.labels['power']=self.label(p,'N/A');self.labels['uptime']=self.label(p,'N/A','muted');self.footer=self.label(outer,'60 Messpunkte · ca. 1 s · Netzwerk: autoskaliert','muted')
             w.show_all()
@@ -261,7 +298,7 @@ def main():
             self.win=None;self.quit()
         def tick(self):
             if self.win is None:return False
-            if read(ROOT/'state/current_theme_name') != 'swirldesk-sandline':self.win.close();return False
+            if read(ROOT/'state/current_theme_name') != theme:self.win.close();return False
             v=self.s.sample(); t=v['temperature'];m=v['memory'];d=v['disk'];n=v['network']
             values={'cpu':f'{v["cpu"]:.0f}%' if v['cpu'] is not None else 'N/A','cpu_detail':f'{t[0]:.0f} °C · {t[1]}' if t else 'Temperatur N/A','ram':f'{v["ram"]:.0f}%' if m else 'N/A','ram_detail':f'{gib(m[0])} / {gib(m[1])}' if m else 'RAM N/A','net':f'↓ {rate(n[0])}\n↑ {rate(n[1])}' if n else 'N/A','net_detail':', '.join(v['interfaces']) or 'Keine physische Schnittstelle','disk':f'{gib(d[0])} / {gib(d[1])} · {d[0]/d[1]*100:.0f}%' if d else 'N/A','power':(' · '.join(v['batteries']) or 'Keine Akkudaten')+'\n'+v['ac'],'uptime':'UPTIME '+(v['uptime'] or 'N/A')}
             for k,l in self.labels.items():l.set_text(values[k])

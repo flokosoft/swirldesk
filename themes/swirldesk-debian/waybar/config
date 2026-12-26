@@ -3,16 +3,15 @@
   "position": "top",
   "height": 30,
   "spacing": 0,
-
   "modules-left": [
     "custom/appmenuicon",
+    "custom/music",
+    "custom/notes",
     "hyprland/workspaces"
   ],
-
   "modules-center": [
     "hyprland/window"
   ],
-
   "modules-right": [
     "cpu",
     "memory",
@@ -26,7 +25,6 @@
     "tray",
     "custom/exit"
   ],
-
   "custom/appmenuicon": {
     "format": "",
     "tooltip": true,
@@ -34,7 +32,6 @@
     "on-click": "~/.config/swirldesk/scripts/control-center.sh",
     "on-click-right": "~/.config/swirldesk/scripts/about.sh"
   },
-
   "hyprland/workspaces": {
     "disable-scroll": true,
     "all-outputs": true,
@@ -54,13 +51,11 @@
       "default": ""
     }
   },
-
   "hyprland/window": {
     "format": "{}",
-    "max-length": 80,
+    "max-length": 22,
     "separate-outputs": true
   },
-
   "cpu": {
     "format": " {usage}%",
     "interval": 2,
@@ -69,7 +64,6 @@
     "on-click": "~/.config/swirldesk/scripts/system-info.sh",
     "on-click-right": "kitty --class btop-floating -e btop"
   },
-
   "memory": {
     "format": " {percentage}%",
     "interval": 2,
@@ -78,7 +72,6 @@
     "on-click": "~/.config/swirldesk/scripts/system-info.sh",
     "on-click-right": "kitty --class btop-floating -e btop"
   },
-
   "disk": {
     "path": "/",
     "format": "󰋊 {percentage_used}%",
@@ -88,7 +81,6 @@
     "on-click": "~/.config/swirldesk/scripts/system-info.sh",
     "on-click-right": "kitty --class btop-floating -e btop"
   },
-
   "network": {
     "interval": 2,
     "format-wifi": " {signalStrength}%",
@@ -97,37 +89,36 @@
     "tooltip-format": "{ifname}\nIP: {ipaddr}\nDown: {bandwidthDownBits}\nUp: {bandwidthUpBits}",
     "on-click": "nm-connection-editor"
   },
-
   "custom/wireguard": {
-      "exec": "~/.config/swirldesk/scripts/wg-status.sh",
-      "return-type": "json",
-      "interval": 5,
-      "on-click": "~/.config/swirldesk/scripts/wireguard-toggle.sh"
+    "exec": "~/.config/swirldesk/scripts/wg-status.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "~/.config/swirldesk/scripts/wireguard-toggle.sh"
   },
-
   "pulseaudio": {
     "format": "{icon} {volume}%",
     "format-muted": "󰖁 muted",
     "format-icons": {
       "headphone": "",
       "headset": "󰋎",
-      "default": ["", "", ""]
+      "default": [
+        "",
+        "",
+        ""
+      ]
     },
     "on-click": "pavucontrol"
   },
-
   "custom/battery": {
     "exec": "~/.config/swirldesk/scripts/battery-waybar.sh",
     "return-type": "json",
     "interval": 10,
     "tooltip": true
   },
-
   "clock": {
     "format": " {:%H:%M}",
     "tooltip-format": "<big>{:%A, %d. %B %Y}</big>"
   },
-
   "custom/notifications": {
     "exec": "~/.config/swirldesk/scripts/notification-status.sh",
     "return-type": "json",
@@ -135,15 +126,27 @@
     "on-click": "~/.config/swirldesk/scripts/toggle-notifications.sh",
     "tooltip": true
   },
-
   "tray": {
     "icon-size": 16,
-    "spacing": 8
+    "spacing": 8,
+    "icons": {"Signal_status_icon_1": "swirldesk-tray-chat", "Nextcloud": "swirldesk-tray-cloud", "bitwarden": "swirldesk-tray-shield"}
   },
-
   "custom/exit": {
     "format": "",
     "tooltip": false,
     "on-click": "~/.config/swirldesk/scripts/power-menu.sh"
-  }
+  },
+  "custom/music": {
+    "format": "♫ MUSIC",
+    "tooltip": true,
+    "tooltip-format": "DEBIAN Music · MPRIS · SUPER + M",
+    "on-click": "~/.config/swirldesk/bin/swirl-music"
+  },
+  "custom/notes": {
+    "format": "NOTES",
+    "tooltip": true,
+    "tooltip-format": "DEBIAN Notes & Tasks · SUPER + N",
+    "on-click": "~/.config/swirldesk/bin/swirl-notes"
+  },
+  "fixed-center": false
 }

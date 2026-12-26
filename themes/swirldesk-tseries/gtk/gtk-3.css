@@ -1,0 +1,237 @@
+/* SwirlDesk T-SERIES // GTK3 v0.5
+ * Industrial workstation: matte black, red accents, high-contrast text.
+ */
+@define-color T-SERIES_bg #141516;
+@define-color T-SERIES_surface #1b1d20;
+@define-color T-SERIES_surface2 #2b2d31;
+@define-color T-SERIES_surface3 #35373b;
+@define-color T-SERIES_text #e6e6e6;
+@define-color T-SERIES_muted #b7b7ba;
+@define-color T-SERIES_coyote #d32f2f;
+@define-color T-SERIES_khaki #ff7777;
+@define-color T-SERIES_olive #9cbf87;
+@define-color T-SERIES_ranger #686b70;
+@define-color T-SERIES_warning #e0b36e;
+@define-color T-SERIES_red #ff7676;
+
+@define-color theme_bg_color @T-SERIES_bg;
+@define-color theme_fg_color @T-SERIES_text;
+@define-color theme_base_color @T-SERIES_surface;
+@define-color theme_text_color @T-SERIES_text;
+@define-color theme_selected_bg_color #602529;
+@define-color theme_selected_fg_color @T-SERIES_text;
+@define-color insensitive_bg_color #0b0b0c;
+@define-color insensitive_fg_color #919398;
+
+window,
+.background {
+    background-color: @T-SERIES_bg;
+    color: @T-SERIES_text;
+}
+
+headerbar,
+.titlebar,
+toolbar {
+    background-image: none;
+    background-color: @T-SERIES_surface;
+    color: @T-SERIES_text;
+    border: 0;
+    border-bottom: 1px solid alpha(@T-SERIES_coyote, 0.34);
+    box-shadow: none;
+}
+
+headerbar,
+.titlebar { min-height: 30px; }
+toolbar { padding: 3px 5px; }
+
+headerbar button,
+.titlebar button,
+toolbar button,
+button {
+    background-image: none;
+    background-color: transparent;
+    color: @T-SERIES_text;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    box-shadow: none;
+    min-height: 24px;
+}
+
+button:hover,
+toolbar button:hover {
+    background-color: @T-SERIES_surface3;
+    border-color: alpha(@T-SERIES_coyote, 0.38);
+}
+
+button:checked,
+button:active {
+    background-color: #53282a;
+    border-color: alpha(@T-SERIES_coyote, 0.72);
+    color: @T-SERIES_khaki;
+}
+
+entry,
+searchentry {
+    background-color: #0b0b0c;
+    color: @T-SERIES_text;
+    border: 1px solid alpha(@T-SERIES_coyote, 0.34);
+    border-radius: 4px;
+    box-shadow: none;
+    min-height: 26px;
+}
+
+entry:focus,
+searchentry:focus {
+    border-color: @T-SERIES_coyote;
+    box-shadow: inset 2px 0 alpha(@T-SERIES_khaki, 0.42);
+}
+
+/* Thunar location/path buttons: compact instrument-strip feel. */
+.path-bar button,
+.path-bar .button {
+    background-color: #0b0b0c;
+    color: @T-SERIES_muted;
+    border-color: alpha(@T-SERIES_coyote, 0.22);
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+.path-bar button:hover,
+.path-bar .button:hover {
+    color: @T-SERIES_khaki;
+    border-color: alpha(@T-SERIES_coyote, 0.55);
+}
+
+menu,
+.menu,
+popover,
+.context-menu {
+    background-color: @T-SERIES_surface;
+    color: @T-SERIES_text;
+    border: 1px solid alpha(@T-SERIES_coyote, 0.38);
+    border-radius: 4px;
+}
+
+menuitem,
+modelbutton { min-height: 24px; }
+menuitem:hover,
+modelbutton:hover {
+    background-color: #53282a;
+    color: @T-SERIES_khaki;
+}
+
+.view,
+treeview,
+iconview {
+    background-color: @T-SERIES_bg;
+    color: @T-SERIES_text;
+}
+
+.view:selected,
+treeview:selected,
+iconview:selected {
+    background-color: #602529;
+    color: @T-SERIES_text;
+}
+
+.view:hover,
+treeview:hover {
+    background-color: alpha(@T-SERIES_coyote, 0.07);
+}
+
+.sidebar,
+.sidebar .view,
+placessidebar,
+placessidebar viewport {
+    background-color: #18191b;
+    color: @T-SERIES_muted;
+}
+
+.sidebar row,
+placessidebar row { min-height: 29px; }
+.sidebar .view:selected,
+.sidebar row:selected,
+placessidebar row:selected {
+    background-color: #53282a;
+    color: @T-SERIES_khaki;
+    border-left: 2px solid @T-SERIES_coyote;
+}
+
+notebook > header {
+    background-color: #0b0b0c;
+    border-bottom: 1px solid alpha(@T-SERIES_coyote, 0.30);
+}
+notebook > header tab {
+    background-color: transparent;
+    color: @T-SERIES_muted;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 4px 10px;
+}
+notebook > header tab:checked {
+    color: @T-SERIES_khaki;
+    border-bottom-color: @T-SERIES_coyote;
+}
+
+statusbar {
+    background-color: #0b0b0c;
+    color: @T-SERIES_muted;
+    border-top: 1px solid alpha(@T-SERIES_coyote, 0.22);
+    padding: 2px 6px;
+}
+
+scrollbar {
+    background-color: transparent;
+}
+scrollbar slider {
+    background-color: #686b70;
+    border-radius: 4px;
+    min-width: 5px;
+    min-height: 5px;
+}
+scrollbar slider:hover { background-color: @T-SERIES_coyote; }
+
+separator {
+    background-color: alpha(@T-SERIES_coyote, 0.20);
+    min-width: 1px;
+    min-height: 1px;
+}
+
+tooltip {
+    background-color: @T-SERIES_surface;
+    color: @T-SERIES_text;
+    border: 1px solid alpha(@T-SERIES_coyote, 0.55);
+    border-radius: 0;
+}
+
+/* RC1: explicit accent states; do not inherit blue Adwaita indicators. */
+@define-color accent_color #ff7777;
+@define-color accent_bg_color #d32f2f;
+@define-color accent_fg_color #0b0b0c;
+check, radio {
+    background-image: none; background-color: #1b1d20;
+    color: #ff7777; border: 1px solid #d32f2f; box-shadow: none;
+}
+check { border-radius: 4px; }
+radio { border-radius: 50%; }
+check:checked, check:indeterminate, radio:checked {
+    background-image: none; background-color: #ff7777;
+    border-color: #ff7777; color: #0b0b0c; box-shadow: none;
+}
+check:hover, radio:hover { border-color: #ff7777; }
+check:checked:hover, radio:checked:hover { background-color: #ef6565; }
+check:disabled, radio:disabled { border-color: #686b70; color: #b7b7ba; }
+check:checked:disabled, radio:checked:disabled, check:indeterminate:disabled {
+    background-color: #686b70; border-color: #686b70; color: #e6e6e6;
+}
+switch { background-image: none; background-color: #37393d; border: 1px solid #686b70; box-shadow: none; color: #e6e6e6; }
+switch:checked { background-image: none; background-color: #d32f2f; border-color: #ff7777; color: #0b0b0c; }
+switch slider { background-image: none; background-color: #e6e6e6; border: 1px solid #686b70; box-shadow: none; }
+switch:checked slider { background-color: #0b0b0c; border-color: #0b0b0c; }
+switch:disabled { opacity: 0.55; }
+scale trough, progressbar trough { background-image: none; background-color: #37393d; border-color: #686b70; box-shadow: none; }
+scale highlight, progressbar progress { background-image: none; background-color: #d32f2f; border-color: #d32f2f; box-shadow: none; }
+scale slider { background-image: none; background-color: #ff7777; border-color: #686b70; box-shadow: none; }
+scale:disabled { opacity: 0.55; }
+button:focus, checkbutton:focus check, radiobutton:focus radio, switch:focus, scale:focus slider { outline-color: #ff7777; }
+entry selection, textview text selection { background-color: #602529; color: #e6e6e6; }
+row:selected { background-color: #53282a; color: #e6e6e6; }

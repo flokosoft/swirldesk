@@ -1,0 +1,65 @@
+{
+  "logo": {
+    "type": "file",
+    "color": {
+      "1": "38;2;123;126;132",
+      "2": "38;2;230;230;230",
+      "3": "38;2;255;75;75"
+    },
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 3
+    },
+    "source": "~/.config/swirldesk/themes/swirldesk-tseries/fastfetch/industrial.txt"
+  },
+  "display": {
+    "separator": ": ",
+    "color": {
+      "keys": "38;2;255;119;119",
+      "title": "38;2;255;119;119",
+      "output": "38;2;230;230;230",
+      "separator": "38;2;155;157;162"
+    }
+  },
+  "modules": [
+    "title",
+    {
+      "type": "separator",
+      "string": "─"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "host",
+      "key": "Model"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "disk",
+      "key": "Disk (/)",
+      "folders": "/"
+    }
+  ]
+}

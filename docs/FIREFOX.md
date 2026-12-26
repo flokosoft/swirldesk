@@ -15,3 +15,8 @@ Close Firefox and run `swirl-firefox disable 'PROFILE'`. Only known managed CSS 
 ## Validation
 
 Test actual ESR startup in the SSC sandbox; switch all five themes and restart Firefox for each. Check tab text, active accent, context menus, URL field and security configuration. Test relogin. Native dialogs and website colors remain outside scope. GTK integration from HF2 unchanged. Previous HF2 symlink-only workflow superseded. No weakening sandbox to expose SwirlDesk paths.
+
+
+## 1.5.0-test.1 — T-SERIES
+
+1.5.0-test.1 adds a sixth palette T-SERIES through the existing registered-profile CSS synchronization. No additional profile registration needed, restart Firefox.

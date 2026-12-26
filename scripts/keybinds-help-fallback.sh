@@ -12,6 +12,17 @@ if [ ! -f "$CONF" ]; then
     exit 1
 fi
 
+theme="$(cat "$HOME/.config/swirldesk/state/current_theme_name" 2>/dev/null)"
+case "$theme" in
+    swirldesk-tseries) widget_label=T-SERIES ;;
+    swirldesk-field) widget_label=FIELD ;;
+    swirldesk-matrix) widget_label=MATRIX ;;
+    swirldesk-debian) widget_label=DEBIAN ;;
+    swirldesk-graphite) widget_label=GRAPHITE ;;
+    swirldesk-sandline) widget_label=SANDLINE ;;
+    *) widget_label=SwirlDesk ;;
+esac
+
 describe_action() {
     local dispatcher="$1"
     local target="$2"
@@ -19,8 +30,8 @@ describe_action() {
     case "$dispatcher" in
         exec)
             case "$target" in
-                *swirl-music*) echo "SANDLINE Music öffnen" ;;
-                *swirl-notes*) echo "SANDLINE Notes & Tasks öffnen" ;;
+                *swirl-music*) echo "$widget_label Music öffnen" ;;
+                *swirl-notes*) echo "$widget_label Notes & Tasks öffnen" ;;
                 *kitty*) echo "Terminal öffnen" ;;
                 *thunar*) echo "Dateimanager öffnen" ;;
                 *firefox*) echo "Browser öffnen" ;;
@@ -147,10 +158,11 @@ done < <(
     cat "$CONF"
     # Only advertise the theme-specific binding when its theme is active.
     root="$HOME/.config/swirldesk"
-    if [[ "$(cat "$root/state/current_theme_name" 2>/dev/null)" == swirldesk-sandline ]]; then
-        printf '\n'
-        cat "$root/themes/swirldesk-sandline/hypr/appearance.conf"
-    fi
+    case "$theme" in
+        swirldesk-field|swirldesk-matrix|swirldesk-debian|swirldesk-graphite|swirldesk-sandline|swirldesk-tseries)
+            printf '\n'
+            cat "$root/themes/$theme/hypr/appearance.conf" ;;
+    esac
 )
 
 # selection="$(printf "%s" "$output" | fuzzel --dmenu --prompt "Tastenkürzel: " --width 82 --lines 22)"

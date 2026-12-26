@@ -1,3 +1,7 @@
+# Historical MATRIX development record
+
+**Historical only:** the current release is integrated. Do not apply these old overlays or copy files over an installed desktop. Use the root installer and current README.
+
 # SwirlDesk MATRIX 0.1.0 — Hyprland TEST
 
 ## Installation

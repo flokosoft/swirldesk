@@ -1,0 +1,510 @@
+{
+  "apps": {
+    "terminal": [
+      "foot",
+      "footclient",
+      "kitty",
+      "mini.xterm",
+      "xterm",
+      "Alacritty",
+      "utilities-terminal",
+      "org.kde.konsole",
+      "org.xfce.terminalemulator",
+      "org.gnome.Terminal",
+      "matrix-terminal"
+    ],
+    "folder": [
+      "thunar",
+      "Thunar",
+      "org.xfce.thunar",
+      "org.xfce.filemanager",
+      "system-file-manager",
+      "org.kde.dolphin",
+      "org.gnome.Nautilus",
+      "pcmanfm",
+      "matrix-files"
+    ],
+    "compass": [
+      "firefox",
+      "firefox-esr",
+      "org.mozilla.firefox",
+      "matrix-firefox"
+    ],
+    "chromium": [
+      "chromium",
+      "chromium-browser",
+      "google-chrome"
+    ],
+    "browser": [
+      "web-browser",
+      "org.xfce.webbrowser",
+      "brave",
+      "brave-browser",
+      "com.brave.Browser",
+      "applications-internet",
+      "matrix-browser",
+      "matrix-brave"
+    ],
+    "vault": [
+      "bitwarden",
+      "Bitwarden",
+      "com.bitwarden.desktop",
+      "kwalletmanager",
+      "matrix-vault"
+    ],
+    "chat": [
+      "signal-desktop",
+      "signal",
+      "Signal",
+      "org.signal.Signal",
+      "matrix-chat"
+    ],
+    "cloud": [
+      "Nextcloud",
+      "nextcloud",
+      "com.nextcloud.desktopclient.nextcloud",
+      "matrix-cloud"
+    ],
+    "mail": [
+      "thunderbird",
+      "org.mozilla.Thunderbird",
+      "org.xfce.mailreader"
+    ],
+    "calendar": [
+      "calendar",
+      "office-calendar",
+      "org.gnome.Calendar"
+    ],
+    "music": [
+      "sone"
+    ],
+    "wave": [
+      "com.mastermindzh.tidal-hifi",
+      "tidal",
+      "multimedia-player"
+    ],
+    "play": [
+      "mpv",
+      "vlc",
+      "org.videolan.VLC"
+    ],
+    "mic": [
+      "mumble",
+      "info.mumble.Mumble"
+    ],
+    "mixer": [
+      "multimedia-volume-control",
+      "pavucontrol",
+      "org.pulseaudio.pavucontrol"
+    ],
+    "vm": [
+      "qemu",
+      "virt-manager"
+    ],
+    "remote": [
+      "FreeRDP",
+      "virt-viewer"
+    ],
+    "display-layout": [
+      "nwg-displays"
+    ],
+    "settings": [
+      "preferences-system",
+      "org.gnome.Settings",
+      "org.kde.systemsettings",
+      "org.xfce.settings.manager",
+      "org.xfce.settings.default-applications",
+      "org.xfce.settings.editor"
+    ],
+    "theme": [
+      "org.xfce.settings.appearance",
+      "preferences-desktop-theme",
+      "preferences-desktop-theme-global"
+    ],
+    "palette": [
+      "org.xfce.settings.color"
+    ],
+    "keyboard": [
+      "org.xfce.settings.keyboard"
+    ],
+    "mouse": [
+      "org.xfce.settings.mouse"
+    ],
+    "accessibility": [
+      "org.xfce.settings.accessibility"
+    ],
+    "printer": [
+      "printer"
+    ],
+    "usb": [
+      "org.xfce.volman"
+    ],
+    "monitor": [
+      "org.xfce.settings.display",
+      "preferences-desktop-display-randr"
+    ],
+    "network": [
+      "preferences-system-network"
+    ],
+    "bluetooth": [
+      "blueman",
+      "blueman-device"
+    ],
+    "key": [
+      "org.gnome.seahorse.Application",
+      "dialog-password",
+      "preferences-desktop-user-password"
+    ],
+    "shield": [
+      "security-medium",
+      "lynis"
+    ],
+    "users": [
+      "preferences-system-users"
+    ],
+    "chart": [
+      "btop",
+      "onlinequoteseditor5",
+      "org.gnome.SystemMonitor",
+      "org.kde.plasma-systemmonitor",
+      "utilities-system-monitor"
+    ],
+    "activity": [
+      "htop",
+      "org.wireshark.Wireshark"
+    ],
+    "launch": [
+      "rofi",
+      "fuzzel",
+      "system-run",
+      "system-search",
+      "yad"
+    ],
+    "code": [
+      "gvim",
+      "vim",
+      "code",
+      "codium",
+      "com.visualstudio.code",
+      "dev.zed.Zed"
+    ],
+    "chip": [
+      "jetbrains-clion"
+    ],
+    "toolbox": [
+      "jetbrains-toolbox"
+    ],
+    "drawing": [
+      "gimp",
+      "libreoffice-draw"
+    ],
+    "image": [
+      "display-im7.q16",
+      "swayimg"
+    ],
+    "office": [
+      "libreoffice-startcenter",
+      "onlyoffice-desktopeditors"
+    ],
+    "doc": [
+      "libreoffice-writer"
+    ],
+    "sheet": [
+      "libreoffice-calc"
+    ],
+    "slides": [
+      "libreoffice-impress"
+    ],
+    "database": [
+      "libreoffice-base"
+    ],
+    "math": [
+      "libreoffice-math"
+    ],
+    "pdf": [
+      "org.pwmt.zathura"
+    ],
+    "notes": [
+      "obsidian"
+    ],
+    "archive": [
+      "org.gnome.FileRoller",
+      "xarchiver"
+    ],
+    "finance": [
+      "kmymoney"
+    ],
+    "game": [
+      "steam"
+    ],
+    "screenshot": [
+      "spectacle",
+      "org.kde.spectacle"
+    ],
+    "help": [
+      "org.gnome.Yelp"
+    ],
+    "bookmark": [
+      "bookmarks-organize"
+    ],
+    "map": [
+      "map-globe"
+    ],
+    "power": [
+      "preferences-system-power-management",
+      "system-shutdown"
+    ],
+    "download": [
+      "get-hot-new-stuff"
+    ],
+    "php": [
+      "jetbrains-phpstorm"
+    ],
+    "python": [
+      "jetbrains-pycharm"
+    ],
+    "dotnet": [
+      "jetbrains-rider"
+    ]
+  },
+  "places": {
+    "folder": [
+      "folder",
+      "inode-directory",
+      "folder-home",
+      "user-home",
+      "folder-desktop",
+      "user-desktop",
+      "folder-documents",
+      "folder-download",
+      "folder-downloads",
+      "folder-music",
+      "folder-pictures",
+      "folder-videos",
+      "folder-publicshare",
+      "folder-templates",
+      "folder-remote"
+    ],
+    "network": [
+      "network-workgroup",
+      "network-server"
+    ],
+    "bookmark": [
+      "user-bookmarks"
+    ],
+    "trash": [
+      "user-trash"
+    ],
+    "trash-full": [
+      "user-trash-full"
+    ],
+    "folder-open": [
+      "folder-open"
+    ],
+    "search": [
+      "folder-saved-search"
+    ]
+  },
+  "devices": {
+    "monitor": [
+      "computer",
+      "video-display"
+    ],
+    "drive": [
+      "drive-harddisk",
+      "drive-harddisk-system",
+      "drive-harddisk-solidstate"
+    ],
+    "usb": [
+      "drive-removable-media",
+      "drive-removable-media-usb",
+      "media-flash",
+      "media-flash-usb"
+    ],
+    "headphones": [
+      "audio-headphones"
+    ],
+    "audio": [
+      "audio-card"
+    ],
+    "bluetooth": [
+      "bluetooth"
+    ]
+  },
+  "mimetypes": {
+    "file": [
+      "application-octet-stream",
+      "unknown",
+      "application-x-generic"
+    ],
+    "doc": [
+      "text-plain",
+      "text-x-generic",
+      "x-office-document",
+      "application-msword",
+      "application-vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "application-vnd.oasis.opendocument.text"
+    ],
+    "pdf": [
+      "application-pdf"
+    ],
+    "sheet": [
+      "x-office-spreadsheet",
+      "text-csv",
+      "application-vnd.ms-excel",
+      "application-vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application-vnd.oasis.opendocument.spreadsheet"
+    ],
+    "slides": [
+      "x-office-presentation",
+      "application-vnd.ms-powerpoint",
+      "application-vnd.openxmlformats-officedocument.presentationml.presentation",
+      "application-vnd.oasis.opendocument.presentation"
+    ],
+    "drawing": [
+      "x-office-drawing"
+    ],
+    "database": [
+      "x-office-database",
+      "application-vnd.sqlite3",
+      "application-x-sqlite3"
+    ],
+    "image": [
+      "image-x-generic",
+      "image-png",
+      "image-jpeg",
+      "image-gif",
+      "image-webp",
+      "image-svg+xml"
+    ],
+    "music": [
+      "audio-x-generic",
+      "audio-mpeg",
+      "audio-flac",
+      "audio-x-wav",
+      "audio-ogg"
+    ],
+    "video": [
+      "video-x-generic",
+      "video-mp4",
+      "video-x-matroska",
+      "video-webm"
+    ],
+    "archive": [
+      "application-zip",
+      "package-x-generic",
+      "application-x-compressed-tar",
+      "application-x-tar",
+      "application-x-7z-compressed",
+      "application-x-rar",
+      "application-x-gzip",
+      "application-gzip",
+      "application-x-xz"
+    ],
+    "code": [
+      "text-x-script",
+      "text-x-python",
+      "text-x-php",
+      "text-x-shellscript",
+      "application-json",
+      "text-x-yaml",
+      "application-yaml",
+      "text-x-csrc",
+      "text-x-c++src",
+      "text-x-java",
+      "text-html",
+      "text-css",
+      "application-javascript",
+      "application-xml",
+      "text-markdown"
+    ],
+    "drive": [
+      "application-x-iso9660-image",
+      "application-x-cd-image",
+      "application-x-raw-disk-image"
+    ],
+    "science": [
+      "application-x-scientific"
+    ]
+  },
+  "actions": {
+    "plus": [
+      "document-new",
+      "tab-new",
+      "window-new"
+    ],
+    "save": [
+      "document-save"
+    ],
+    "copy": [
+      "edit-copy"
+    ],
+    "paste": [
+      "edit-paste"
+    ],
+    "trash": [
+      "edit-delete"
+    ],
+    "edit": [
+      "document-edit"
+    ],
+    "search": [
+      "edit-find"
+    ],
+    "download": [
+      "document-save-as"
+    ],
+    "close": [
+      "window-close"
+    ],
+    "sync": [
+      "view-refresh"
+    ],
+    "link": [
+      "insert-link"
+    ]
+  },
+  "status": {
+    "wifi": [
+      "network-wireless",
+      "nm-device-wireless"
+    ],
+    "bluetooth": [
+      "bluetooth-active"
+    ],
+    "lock": [
+      "changes-prevent",
+      "security-high"
+    ],
+    "battery": [
+      "battery-good"
+    ],
+    "warning": [
+      "dialog-warning"
+    ],
+    "check": [
+      "emblem-default"
+    ],
+    "info": [
+      "dialog-information"
+    ],
+    "chat": [
+      "signal-tray",
+      "signal-desktop-tray",
+      "signal-tray-icon"
+    ],
+    "cloud": [
+      "nextcloud-ok",
+      "nextcloud-tray"
+    ],
+    "vault": [
+      "bitwarden-tray"
+    ],
+    "location": [
+      "mark-location-symbolic"
+    ],
+    "settings": [
+      "applications-system-symbolic"
+    ]
+  }
+}
