@@ -1,0 +1,42 @@
+# FLIGHTDECK // compact two-line prompt, no custom commands or network requests
+add_newline = true
+command_timeout = 800
+format = "$username$hostname$directory$git_branch$git_status$cmd_duration$line_break$character"
+
+[username]
+show_always = true
+style_user = "bold #91df79"
+style_root = "bold #ff8588"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "#91df79"
+format = "[@$hostname]($style)  "
+
+[directory]
+style = "#ecf3f6"
+truncation_length = 4
+truncate_to_repo = false
+read_only = " RO"
+read_only_style = "#ff8588"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = "git:"
+style = "#91df79"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "#8ce8ee"
+format = '([$all_status$ahead_behind]($style) )'
+
+[cmd_duration]
+min_time = 1500
+style = "#a8becd"
+format = "[$duration]($style) "
+
+[character]
+success_symbol = "[❯](bold #8ce8ee)"
+error_symbol = "[❯](bold #ff8588)"
+vimcmd_symbol = "[❮](bold #91df79)"

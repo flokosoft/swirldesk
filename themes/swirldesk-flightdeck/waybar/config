@@ -1,0 +1,150 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 0,
+  "modules-left": [
+    "custom/appmenuicon",
+    "image#flightdeck-wing",
+    "custom/music",
+    "custom/notes"
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "network",
+    "custom/wireguard",
+    "custom/battery",
+    "clock",
+    "pulseaudio",
+    "custom/notifications",
+    "tray",
+    "custom/exit"
+  ],
+  "custom/appmenuicon": {
+    "format": "FLIGHTDECK",
+    "tooltip": true,
+    "tooltip-format": "FLIGHTDECK · SwirlDesk Control Center · SUPER+Space",
+    "on-click": "~/.config/swirldesk/scripts/control-center.sh",
+    "on-click-right": "~/.config/swirldesk/scripts/about.sh"
+  },
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{id}",
+    "persistent-workspaces": {
+      "*": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  "cpu": {
+    "format": "CPU {usage}%",
+    "interval": 2,
+    "tooltip": true,
+    "tooltip-format": "CPU-Auslastung: {usage}%\nLinksklick: Systemmonitor · Rechtsklick: btop",
+    "on-click": "~/.config/swirldesk/bin/swirl-system",
+    "on-click-right": "kitty --class btop-floating -e btop"
+  },
+  "memory": {
+    "format": "RAM {used:0.1f}G/{total:0.0f}G",
+    "interval": 2,
+    "tooltip": true,
+    "tooltip-format": "RAM-Auslastung: {used:0.1f}G / {total:0.1f}G\nLinksklick: Systemmonitor · Rechtsklick: btop",
+    "on-click": "~/.config/swirldesk/bin/swirl-system",
+    "on-click-right": "kitty --class btop-floating -e btop"
+  },
+  "network": {
+    "interval": 2,
+    "format-wifi": "NET ↑{bandwidthUpBits} ↓{bandwidthDownBits}",
+    "format-ethernet": "NET ↑{bandwidthUpBits} ↓{bandwidthDownBits}",
+    "format-disconnected": "NET offline",
+    "tooltip-format": "{ifname} · {ipaddr}\nUp: {bandwidthUpBits}\nDown: {bandwidthDownBits}",
+    "on-click": "nm-connection-editor"
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "󰖁",
+    "format-icons": {
+      "headphone": "",
+      "headset": "󰋎",
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "on-click": "pavucontrol",
+    "tooltip-format": "Volume: {volume}%"
+  },
+  "custom/battery": {
+    "exec": "~/.config/swirldesk/scripts/flightdeck-status.py battery",
+    "return-type": "json",
+    "interval": 10,
+    "tooltip": true
+  },
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip-format": "<big>{:%A, %d. %B %Y}</big>"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 6,
+    "icons": {
+      "Signal_status_icon_1": "swirldesk-tray-chat",
+      "Nextcloud": "swirldesk-tray-cloud",
+      "bitwarden": "swirldesk-tray-shield"
+    }
+  },
+  "custom/exit": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "~/.config/swirldesk/scripts/power-menu.sh"
+  },
+  "fixed-center": true,
+  "custom/music": {
+    "format": "MUSIC",
+    "tooltip": true,
+    "tooltip-format": "FLIGHTDECK Music · MPRIS · SUPER + M",
+    "on-click": "~/.config/swirldesk/bin/swirl-music"
+  },
+  "custom/notes": {
+    "format": "NOTES",
+    "tooltip": true,
+    "tooltip-format": "FLIGHTDECK Notes & Tasks · SUPER + N",
+    "on-click": "~/.config/swirldesk/bin/swirl-notes"
+  },
+  "custom/wireguard": {
+    "exec": "~/.config/swirldesk/scripts/wg-status.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "~/.config/swirldesk/scripts/wireguard-toggle.sh",
+    "tooltip": true
+  },
+  "custom/notifications": {
+    "exec": "~/.config/swirldesk/scripts/flightdeck-status.py notifications",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "~/.config/swirldesk/scripts/toggle-notifications.sh",
+    "tooltip": true
+  },
+  "image#flightdeck-wing": {
+    "path": "~/.config/swirldesk/themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/swirldesk-flightdeck.svg",
+    "size": 28,
+    "tooltip": false,
+    "on-click": "~/.config/swirldesk/scripts/control-center.sh",
+    "on-click-right": "~/.config/swirldesk/scripts/about.sh"
+  }
+}

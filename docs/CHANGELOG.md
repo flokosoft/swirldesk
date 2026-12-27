@@ -1,3 +1,7 @@
+## 1.7.0 — FLIGHTDECK (2026-12-27)
+
+Seventh desktop theme; shared original wing mark, aviation wallpaper, compact native Control Center, full palette and icon integration. Accepted design from test.1/test.2 consolidated in the release tree. Optional Waybar backport remains byte-identical. Earlier entries are historical.
+
 ## 1.6.0 — unified desktop and tray (candidate)
 
 Consolidates the previous desktop maintenance work and unified icons. Six complete theme palettes, consistent Music/Notes access, shared native widgets, original brand-neutral T-SERIES art and 1,755 SVGs. Waybar 0.16.0 is an optional Debian 13 amd64 backport, not an automatic package replacement.

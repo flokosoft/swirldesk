@@ -10,6 +10,7 @@ plugin="qt${version}ct"
 active=$(cat "$ROOT/state/current_theme_name" 2>/dev/null || true)
 case "$active" in
     swirldesk-tseries) palette_theme=swirldesk-tseries; palette_name=SwirlDesk-T-SERIES ;;
+    swirldesk-flightdeck) palette_theme=swirldesk-flightdeck; palette_name=SwirlDesk-FLIGHTDECK ;;
     *) palette_theme=swirldesk-sandline; palette_name=SwirlDesk-SANDLINE ;;
 esac
 case "$mode" in
@@ -28,7 +29,7 @@ case "$mode" in
         ;;
     run)
         [[ $# -ge 1 ]] || usage
-        if [[ "$active" == swirldesk-sandline || "$active" == swirldesk-tseries ]]; then
+        if [[ "$active" == swirldesk-sandline || "$active" == swirldesk-tseries || "$active" == swirldesk-flightdeck ]]; then
             command -v "$plugin" >/dev/null || { echo "Install $plugin first." >&2; exit 1; }
             exec env QT_QPA_PLATFORMTHEME="$plugin" "$@"
         fi

@@ -17,8 +17,8 @@
     "FIELD-v1.1.txt": "17f416a247fd7bc47ec3bca8308d58157a15f8f81de0ab29839a81ab62d87ab0",
     "FIELD-v1.2.txt": "2267ec4a0d53b7c5e3932599a45aaac6a03c61a999d432bf0be09bff7d159867",
     "LICENSE": "2af0f45a8910d964122c734246752108987c54d96198c57ec7d01a8342bb1b10",
-    "README.md": "28fde6de5c0047087472156a3c0cdd183a77e53f3c1c16541521b70c63c95476",
-    "VERSION": "cb1d9a30bc4ab8a397f39b7d786bb82aca0b816077eefc35d7c822017d75f6a5",
+    "README.md": "0b5624ae7fce8663b80ff46f2cb64c6e9a49d8b605598bc1631348263eeeb0bb",
+    "VERSION": "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed",
     "addons/kvm_windows11/README.md": "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
     "addons/kvm_windows11/config.example": "25d1a84c2b669496764c0ee009f5f68b721e0ef5fa052a4365963768a0dbba4c",
     "addons/kvm_windows11/install.sh": "56179b2587a50ddd327bbada397827f3bc21d59e11ae53e6f3b06a7f99e5415c",
@@ -31,33 +31,34 @@
     "bin/start-toolbox": "db8db8cdc38ce7bdee63f13bf91b8bdfcd47ca68054616d1d8db9690ebc029f5",
     "bin/swirl-control": "c8850a76aac1032744d74d4ab5f290a848640e823e6058e1dd4571ee0593c258",
     "bin/swirl-field": "a417acae4ca23a3e8c1a42ef1c2543fbc7bc603e58c0840d217040314e9a9fea",
-    "bin/swirl-firefox": "88f6fd08a564672ebf984da5d062611b5149d96b8b3f443f7229edf4aac5f0d6",
+    "bin/swirl-firefox": "dc3374bc6d30fc6a0ce2664b42fdfe222d3115a51b8ca096bd0592ee2dff2522",
     "bin/swirl-monitors": "ec9a31fcf622e08031869f21b86aa86af4af2f4fb01a1285f957a1e9bfdcc29c",
     "bin/swirl-mpv": "fc4e68135a73476143328673ae079b3beab606c865728132e10dc42340f0c43d",
     "bin/swirl-music": "874ff185c466aa59fe7983da010fa30560d0d3b27c95ac2f96ac8076209d9db7",
     "bin/swirl-notes": "ff159a1533ffdc37b3fda33ffd40e8611e79d58026bc23e6addf6fac7c76d25e",
     "bin/swirl-notify-toggle": "ff33a092615fcfc80c534a9b117f205c01a4c7cf22ddc1ccfd87d0bb40288b82",
-    "bin/swirl-qt": "92ea1355c16825334b4a43084d426955515abda6cbdd365e54c1d7946bf0892d",
+    "bin/swirl-qt": "6774da2063eda990f3bd318d2d35959620d671d19865350cd4be69e2d2eedfd4",
     "bin/swirl-restart-ui": "a00adbe1d5c8b3ffd3199cc384b762a02cd46404966da639e69fc1d2a03919c9",
     "bin/swirl-system": "dd23e8ed8ec0e2fabb67827ea4a3d4e8e3e43c7b0d41ddfa1d3d0da67f5c0f7b",
     "bin/swirldesk-doctor": "3389c7cbe33b743d9f2794eaab6d9380d47dd26e6492be9fdda2321be03f98ae",
     "bin/swirldesk-session": "30ac65cfc01229b6ffe27d5fe075be0996cb2c277c7d61dcec26881debc8321b",
-    "bin/swirlfetch": "66cf9b794c68503108bb87c199b338e693ff07096fffcd3cbf73e5cc8611e06e",
-    "docs/ASSET_REVIEW.md": "e7491f427da7189b21460ad3c0bee0c9b2145a9e79b19a8acd3b6e2139d8c2b1",
-    "docs/CHANGELOG.md": "789dad71f9a159ec02f060d638f6583fb349bb134f7b26a9062f5061caf57c6e",
+    "bin/swirlfetch": "68e1e57a8f21e42668b9627fd825ff2576d8340e661dcb9165cbf9de56467f81",
+    "docs/ASSET_REVIEW.md": "417b219e4ab9ce02b7902478c88e557a31482584081be05052c7c540e26901fd",
+    "docs/CHANGELOG.md": "aa7359efb472742e730f18024f9f98aa29a6d0d6e445e0fd7ebc72dc8e12c555",
     "docs/DECISIONS.md": "2fb0937e22f601b4cb15db777815499752ed41018006e872c575a8249fc9a13e",
     "docs/DEVELOPMENT.md": "f7d80f88f130c6d15f444e7aace8a7d1ff8f43c3ef025325de0522dfc1fbbd54",
-    "docs/FIREFOX.md": "9de7787e3afe09d76780560a85645c9e4648c53360a366013c4bab3e644c02a4",
-    "docs/GITHUB_RELEASE_NOTES.md": "3726686d552915818377f6d2c678581f76ca9d1680deb730fce5797071794e02",
-    "docs/GREET.md": "666f9c61b3e2741bd0645779e98a2ab8bfff255905e20ca601beab3ebbe668cc",
+    "docs/FIREFOX.md": "6b48f7590b3f2779cac85f511a542337b6b4e4a53eaf99131811234ec3f302b2",
+    "docs/FLIGHTDECK.md": "f20fcd0bd203340acd8e7687e101d67c82ca057eb5c1484cca73ca3e88fe74c5",
+    "docs/GITHUB_RELEASE_NOTES.md": "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
+    "docs/GREET.md": "d276547c2daadf1e50926cbe1d663389ccc3043ef4d358d1bd32abc414e12257",
     "docs/HANDOFF.md": "f258c6b74bb6de899be8a2f1a4b674dcd4c14d78627adea57210905d89e2a039",
     "docs/HYPRLAND_ONLY.md": "436873d13f159941f58d351f43b4ce6cb6848de1dde0d6f7dac30a3fcd4a071b",
-    "docs/INSTALLATION.md": "964e0b8e28e24b983110021eb8625765ec1a07bf7df27e9d49b5155e492e342b",
+    "docs/INSTALLATION.md": "b863a4357f900ab13067977240c86e3fc31a92a8de6311771bd948d9f1eb3ec3",
     "docs/MONITORS.md": "319cb99c1c06bff3b12d18ab606b06472bcecfaf7c4eb11d2628e0c610f65f71",
-    "docs/PROJECT_STATE.md": "54288dde452b448c15401b24acadc62544e85d5925747f63fd78d807bbb53290",
+    "docs/PROJECT_STATE.md": "1ab7af039aabc73b881a9facc94b2d04414f7d4b42ad13aaf213ff06d778d586",
     "docs/PUBLICATION.md": "e45bf2a48898ac0b9f69a00a0a12060834e8238ad0b06c43cfd1385d2bb6536a",
     "docs/RC1_AUDIT.md": "f2a8e7816bb7e44dafbdeb8459fdcd1bab01cdd0704dba3580f8a2365ab9dabc",
-    "docs/RELEASE_NOTES.md": "3726686d552915818377f6d2c678581f76ca9d1680deb730fce5797071794e02",
+    "docs/RELEASE_NOTES.md": "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
     "docs/SANDLINE.md": "f89bec7e978338ea3b3490e1338e4f883c617c33c9f9a89e7d8e2d81285f630d",
     "docs/SANDLINE_DESIGN.md": "3a72ddf340c8a51b056a51abd48578c3d36a2d4b28188b2c58e44f22e746d8b2",
     "docs/SANDLINE_MUSIC.md": "698a405cbd42170cdf9f5429d4f8bb5258674f9176cfde58d760266854d36906",
@@ -67,8 +68,8 @@
     "docs/SESSION_LIFECYCLE.md": "beac09cf4395f761bcf7aaa857c7ff887985ce2023d9879c5a8a70350dbf1781",
     "docs/TSERIES.md": "e8a7d6db95a026daf644fc8b017391de4bc9d22558a106158c2959692be7b61b",
     "docs/TSERIES_DESIGN.md": "4a57e89a4066426357bcc6a65a0e05b17b4ed8d653d04cf4d9314d2b59f0c6f6",
-    "docs/UNIFIED_ICONS.md": "3408c7dce255b6426db1ab37b226016c3825203f6f93763bbdf799ab87920495",
-    "docs/VALIDATION.md": "f095cd1810ff3c8b6e6f9baf51dfc464a525ae7f7fcc0087c630170a08b2a633",
+    "docs/UNIFIED_ICONS.md": "951b525cacea88400f1efbe93810d6d111a055dc0d27d1f8f0378a0c407b62ca",
+    "docs/VALIDATION.md": "cb821d5a479d8a25821fc76b950e818684015fa4ead35fae98c4039293bf5a2f",
     "docs/WAYBAR_BACKPORT.md": "530929fcdc81c90987538eecc73de01495385f4754125d290f4352fcb5547239",
     "docs/WAYBAR_UTILITIES_AUDIT.md": "cdd23de71aca3b4f69d02f9085cf76977bfa96ba3f7a9db4544817aa917990a6",
     "fastfetch/config.jsonc": "567a071ee6fd5e2b4508bebaf6a826c4d80ad1bc2fc2595c12a0a6f8eada3093",
@@ -93,19 +94,21 @@
     "hypr/hyprlock.conf": "85faf0ec65ef1bc246e8ac110b46acdba2f12f0a261e57fbe693060209be9365",
     "install.sh": "555185117b986aa58f932c07d3f1b8313d42bdb94cc38865310dba03618f43b0",
     "link.sh": "9712477698be16674da69bd9591d854a43a3e085cdfaf744e0cffc0e4f69b70f",
-    "master/doctor.py": "118b4a75bb913aa28b9b32a8a2d1ec6aa345e102bf0cc7ccb48347aa6bb64095",
+    "master/doctor.py": "eb99c7f322d1165d3b50178a9bf6c37522af25341cb8fa61b3304c224a27aa0d",
+    "master/generate_flightdeck_cursors.py": "6ed7a67f261a0db05f7ab349928ede9c0065a00b843251c79d723efba477f36a",
     "master/generate_sandline_cursors.py": "ca0cc99a2118e40c83c69f2b2c7464ced12dfcf95bc9c0f80812bcc1c69ee8f2",
     "master/generate_tseries_cursors.py": "cbe4c9442f4ad3b8ec48b3a43b6d833be2f33885fc8522bad3b2ec5d91ee14af",
     "master/generate_tseries_wallpaper.py": "aeb0f116b9bf578e39014bce66d513328c880b9347db41451ce50d3860b7d929",
-    "master/install.py": "171b8e86b81bfa9eac1b78078dfb0403251cc8ed0219446128541a2738504cef",
+    "master/install.py": "6cd0a31818f2196a24cf8644a8f3169cbaaf0175e755863be0e0401f64541b9b",
     "master/test_all_theme_widget_css.py": "53fd557e14cdf18d5ffa5493e3d4fa86ac05f54a4e4734b126e2f3c463670935",
-    "master/test_all_theme_widgets.py": "3614ab9b6f26ace7451e35237e21a7dc72d0ad84cd7565a702c8e4d21a97c56b",
+    "master/test_all_theme_widgets.py": "65c073a040b31cc3b0df48c6045e3cdbb23614b7181cba54bee8279c3ec6c453",
     "master/test_control_upgrade.py": "a0addad4643e233804b051c54ab9b0eeb405060a46f06fc8a63994a3af42bcfa",
     "master/test_cursor_hotfix.py": "d7f63eca590532202cdb336ff6d21e75140b5cd194d0134e4789da03bafea6c8",
     "master/test_cursor_hotfix_upgrade.py": "e532054ba7c7535e44f1e036f544012fe80d3e4437bc386d7d9e1da9f4e4ae5e",
     "master/test_design_upgrade.py": "f953e7f24b8d92babab3632b5f5261429b62ca02c17f3cb96e529414cddc4ee6",
     "master/test_firefox.py": "f2e777fcc4a722707b88b9ed80b4732d1725315d2cd2bf2cf6d99c24ed011284",
     "master/test_firefox_upgrade.py": "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b",
+    "master/test_flightdeck_upgrade.py": "793775736027b839d5bcf49752f01df20458c3099902b1accd2f787cc00d32b3",
     "master/test_greet.py": "6a5d18905a0c560d0465b696f940b5450769e810641a8360410aa3243520218f",
     "master/test_greet_upgrade.py": "c18018706d9b635e021a30168997e179cb5af053dc9f76dab036eec84c9a6298",
     "master/test_hf3_upgrade.py": "a7443c880e8c03371880f2cfb52f323a6cc658484546391364de6942986a2695",
@@ -285,8 +288,8 @@
     "scripts/about.sh": "1ecd085daaddf398799385d0c0ba086814013e862e37a11080d12093de786aa3",
     "scripts/battery-waybar.sh": "6b26f28554be2ea4743092e88f8b33be04d63b9c5ed61394e9d68b40f870e4d4",
     "scripts/clipboard.sh": "36ef20e2fcd9e090047fcafceec04df3083d3610b5c52189e7222de34e97f90a",
-    "scripts/control-center-fallback.sh": "35f4c5958cd31a7b56d8e092e7cb073715c4a30e10b90d1e1b42e79968b7682a",
-    "scripts/control-center.sh": "1a0dfff5adf12ff961b2971401f8c6f5b7f3de0dd81d0c31354d2908aaa873be",
+    "scripts/control-center-fallback.sh": "6bcf957d29ec09c79bfe47a9328bb6f02d4f2532005dd8cc0df2ad663a4ea52b",
+    "scripts/control-center.sh": "99399d0dbb4807c9ff5a9ff165328b4a7d00ef99dd9e4f7817add9b5bd4be113",
     "scripts/dunst-dbus-activate.sh": "88c5ae804f3e36749efb6e5a15ee95c12f245389a5d91bf86aae9bf718e191e2",
     "scripts/dunst-start.sh": "79aae15d135449aaee798a28a89ed2277fc07acf0e1c5794c041a5a705d5c90b",
     "scripts/field-control-toggle.sh": "58ae1fec24e5dcded7212f7031c9f5e9f51b15a7c7b2c4f92cde005fd035c914",
@@ -318,11 +321,13 @@
     "scripts/field-waybar-power.sh": "051ee40c06f70fdd3166f51f19169864e5a69a7636ea55685694fb1fcb774d9d",
     "scripts/field-waybar-sys.sh": "bc1fd9a3087996370b2ad57394ef5da9a8ae94fb85a2e99c9afaa7ed9bea4277",
     "scripts/field-waybar-time.sh": "6eef965f0bfcdc1fc1031848d6477c0d632635a645915909faacf0d8202e7687",
+    "scripts/flightdeck-control.py": "e1a282be7118e9bb0de978725881857bb893de239ec696f42edb36961447e65d",
+    "scripts/flightdeck-status.py": "ff8f423ad3635502d6b69a5e8b894aa113637f16982b810bebfc9761af38e010",
     "scripts/greet-theme-install.sh": "2e41070b15523d811486dc21addd125e50704ba4de5044ae05cf24b6ae4277e8",
     "scripts/greet-theme-menu.sh": "67ea37fbc50c846cd501091e5c3042952df47a1f6018d5b74b22f134a7f09f06",
     "scripts/greet-theme.py": "f1aa4340d0c5852343ad54de6a9e12f74f0882f32a6d7a1525840233ce6b63b8",
-    "scripts/gtk-theme-sync.sh": "dab781a1d969f01ae5053337a98c1f5f901717b28bbe4190944b4856c8468c49",
-    "scripts/keybinds-help-fallback.sh": "88a6541bc275bbf0ea284e22762dba0620ca334f5a477d0da6b04631458993b3",
+    "scripts/gtk-theme-sync.sh": "9c5ddef815cdd5505fafd5795a414236b0ff391472cd87b8bc339afa68f152c4",
+    "scripts/keybinds-help-fallback.sh": "b26867e7006d6ce95beedd9f8810d291020a0fff4fee85f5ef913fa0772b695d",
     "scripts/keybinds-help.sh": "35247ff5c1ba7ad3bc99d0a70c4ad7caf767e2c7a9450cce1b09555af6f3ce51",
     "scripts/launcher.sh": "9aaff7c971d11f6a737228de110b497b07850be4a282a6d7054224506ce43736",
     "scripts/lid-monitor.sh": "8a1a525e540f69bd7e1519937733fcaa8f490da86cc16e6e3f9370b0332a7c4e",
@@ -337,25 +342,25 @@
     "scripts/restart-ui.sh": "a6ff419d8c4c90b8b0d391cce30491db01bc4cbf9b88e86b4da63e7e9fc0b438",
     "scripts/sandline-control-open.sh": "f0182d5950c35a58c39edf81fbc8eb981488a4f49d8a699e85d08cf5a0ce07d2",
     "scripts/sandline-control.py": "32cf11b12519fe1068ce44cab830754680d60b6ede700ac461c366c5aae85a8b",
-    "scripts/sandline-cursor.sh": "23a2c2b773daeaad6bc7e74229e5ed32de4d50593f4f7dbc59205a7af27fa32a",
+    "scripts/sandline-cursor.sh": "a2f1f7d64aa20d58a1fba119a4644f7715033e9da28055d78db7af7b2eaaea2c",
     "scripts/sandline-music.py": "adb8863cd2540ad590d944c95121994eadcadcd0d56cfa94ecad9a49491cef40",
     "scripts/sandline-notes.py": "c6b94dad7fb814241c603d61e4e859a1a925e7c0c20800667a94b5c2a1a94afb",
-    "scripts/sandline-system.py": "40d2afd80fd027b4712ad2e4cb9ce87e411451f7ab2b3b810d3fd23b28e107a5",
+    "scripts/sandline-system.py": "f40c72cc09b9fbec6544664af9c20d5a778f2a593b17f7cea1d16c2be111574d",
     "scripts/screenshot.sh": "a2b80e45c17797731fb4fbf0eebba37efd6f5199242612e0e64651bc7bd4fc96",
     "scripts/session-logout.sh": "ec8e077a53bd30d25bcfef98e96e18cc1be2883984185e3754039f51ec93edd3",
     "scripts/session-portal.sh": "3310d48cf612ab8d32044794a8843590fd0ad14255dcd86f44add8676823a8d9",
     "scripts/set-display-name.sh": "2ed8965f2ba411df3217e2cb5e5d05b09ebbba38083731f96eedf9959bc642ef",
     "scripts/system-info.sh": "7fc52eae353485ff3dcba88aa97f294c709a35500622e99ccaf1183158068b50",
-    "scripts/theme-switcher.sh": "c66e0565ef9ee79e125fc9d3491d637fae1a45dfa5da62ae83ac0bbb6f2346f3",
+    "scripts/theme-switcher.sh": "dcf6891adbc895df48f222c995bfded5bb4d888b1f4c242ab9c4adf5b36394e4",
     "scripts/toggle-notifications.sh": "513bd7f1f881f7beaf7c27827c3dc25be15aff2f98ed4aa4866bd0faf42809bb",
-    "scripts/ui-start.sh": "117b866a2fd7f8c6fe47a5e4a853624e5fbef406c124dc4171afe28b8a674a8c",
+    "scripts/ui-start.sh": "e5194a216108803cb82f29efa76b2fff63b0e647159211212506219b45e409df",
     "scripts/wallpaper-random.sh": "c2d5bece4db719224d150346b41d7c78a49f594fabc85061b6fb246768309c45",
-    "scripts/wallpaper-restore.sh": "886a892312606c5fab83def009e1bea4584fa9ac90b35af0a129e7659c388d30",
+    "scripts/wallpaper-restore.sh": "37dff4c954fbdc00fffe76d1677dcd1c7c9adf14fab61e294b91d7f2f53192f9",
     "scripts/wallpaper-select.sh": "2010c1bd1525a0397be57151d8d479bf024ad1fb8a7d7a011cdf93aed4a77e99",
     "scripts/waybar-restart.py": "ba358f41c0d9822e046868f772a8944b43f55fd3894d56b5a98fc688d14e05dc",
     "scripts/waybar-theme.sh": "bc98978db21a200a2619b204702f9ee7f472678d243698fad12709630b8cc3bd",
     "scripts/wg-status.sh": "98bcebe3eb7cc8f0546ce922f6fd24cc12ab61408761b3eca3a553e04b79c519",
-    "scripts/widget-palettes.json": "73eba85ce4a59c3335bd60b57f942733115d43af08c7de42a9b8a8d04ca5b23b",
+    "scripts/widget-palettes.json": "66b6353734646f226b10b4cc05bb493943e22cfab1c38906c5f1c1f76b61bac6",
     "scripts/wireguard-toggle.sh": "f027f71a22f8f74d1637914b22e1a7cbc8723a9e29c8da9cb3fa677789f3bbbe",
     "themes/dunst/dunstrc": "383ea8c0688306b1ea1c29aa76ab62b14d61e32382e63497ac94fb82730143e0",
     "themes/fuzzel/swirldesk.ini": "c417b1cac11a6265bf4ad7d68eca716076796f4cab4e6638b9bc579a8bcf19a2",
@@ -977,6 +982,379 @@
     "themes/swirldesk-field/theme.conf": "1e5a31c3cba7fc5cca1c29b85de60bb50acb5492d3fc06883c5f8adc93a633bc",
     "themes/swirldesk-field/waybar/config": "f0d55e44c7580d7d94a444059a3804d586ccbea092dc51a0d4a6b68dc6c0dc06",
     "themes/swirldesk-field/waybar/style.css": "c15974f0f5d4d0b753740ea554c311dabaefb878528e1fab4ccbef492a067483",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/all-resize": "link:move",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/all-scroll": "link:move",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/arrow": "link:left_ptr",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bd_double_arrow": "link:nesw-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_left_corner": "link:nesw-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_right_corner": "link:nwse-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_side": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cell": "link:crosshair",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/closedhand": "link:grabbing",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/col-resize": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cross": "link:crosshair",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cross_reverse": "link:crosshair",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/crosshair": "66713c8229eb577c09da0d5ab75d231588dd25912ed6e9a4e4e0b47ccc19a0eb",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/default": "link:left_ptr",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/diamond_cross": "link:crosshair",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/dnd-move": "link:move",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/dnd-no-drop": "link:not-allowed",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/e-resize": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ew-resize": "f4c32afc1db633e4ca53e5aca12face7abf4e36090fa2f05cd582b9f47681635",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/fd_double_arrow": "link:nwse-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/fleur": "link:move",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/grab": "8a6f47a381339e66cea10943efdc5f7c379c0c319ba60f583c12fe2c0e3c70aa",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/grabbing": "f174dc23020a7b7432a6ee7ca04ee2d57b557ab76e954bff4c891f0dd47ae609",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/hand1": "link:hand2",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/hand2": "1adc0a708c9e074029be960591e6a28ae82cf377c3134ceefda7d539ea792aac",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_ptr": "1b00abb947a9e4f3d909906a9a974f0b380e869911f58181312342d1b0b049f4",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_ptr_watch": "link:progress",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_side": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/move": "242131cd5a03a0eef687c52dee9960f2b7160b82014a8b0489b365d38e22a474",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/n-resize": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ne-resize": "link:nesw-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nesw-resize": "d961a773010763053dd980ab5275172da6b4b7e9945574145db233d55c16f691",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/no-drop": "link:not-allowed",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/not-allowed": "15654bde3a6e0d1b538492ad058556748a1ce94205779c1b341c8d905720c0d0",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ns-resize": "612f09a0d0891d31a558f0144c131830af0c03d10752ba2a54041b48cb95b04c",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nw-resize": "link:nwse-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nwse-resize": "90b4120a58a897bff71a1ca7f101a3b272dfd4b8b5dd9dd54f878ce0d8663573",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/openhand": "link:grab",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/pointer": "link:hand2",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/progress": "3db350ba004385f9bbad72086321504433c6a57c6e1e71b62ea182c30afbbe69",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/right_side": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/row-resize": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/s-resize": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sb_h_double_arrow": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sb_v_double_arrow": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/se-resize": "link:nwse-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sw-resize": "link:nesw-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/tcross": "link:crosshair",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/text": "link:xterm",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_left_arrow": "link:left_ptr",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_left_corner": "link:nwse-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_right_corner": "link:nesw-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_side": "link:ns-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/w-resize": "link:ew-resize",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/wait": "6ffde1834c74cb9b96480c243f94dd9a87a86fb7639a520374c453adca44a6d5",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/watch": "link:wait",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/xterm": "bb1553eef23265443e079f62417bf492975d2365f1cd9fd9e65970ed28de0f48",
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/index.theme": "36c19abcf6e3f517f26702e60da142b34f1cda8147eedb0515de8e9fde8e3a43",
+    "themes/swirldesk-flightdeck/dunst/dunstrc": "0944c2dc734055087a009eb799ba6d9c40e2861731912f1c899c5d41d27e9982",
+    "themes/swirldesk-flightdeck/fastfetch/config.jsonc": "c74e7f231e17c7a28d0b1efcdd21620ce71773470d2809c69ed65846a9cf776f",
+    "themes/swirldesk-flightdeck/fastfetch/plain.jsonc": "6facc9901782155a9441790f157b94be10435907927771ae3a53bcf5e8541d4f",
+    "themes/swirldesk-flightdeck/fastfetch/wing.txt": "8c6e566c02ef869dbd079f3fd7b18c2692ff70a937d66f139f91b1caca2ebae2",
+    "themes/swirldesk-flightdeck/firefox/userChrome.css": "31e96e1d98f38aa067b623f89f2b872eed368238d917ba71035c8abaf988f77e",
+    "themes/swirldesk-flightdeck/fuzzel/fuzzel.ini": "553f671726014fa489ada2dff2535c70c54b0d60e516cf410c0abb2f016c0d02",
+    "themes/swirldesk-flightdeck/gtk/gtk-3.css": "689a033a40cf470a1234d5704663d1aea36a3f70c6f72c1d03d91ba4eb2a6369",
+    "themes/swirldesk-flightdeck/gtk/gtk-4.css": "c7e0c9501e48b78f5ea48f98b84d52f2bca7b869551d16db1c2ab9b45cb2eb6e",
+    "themes/swirldesk-flightdeck/gtk/settings.ini": "ec14703fcd0906caf990e732c39c6543ecd9e10bedaf403f1085a6259a073b1c",
+    "themes/swirldesk-flightdeck/hypr/appearance.conf": "f0de9438c5393e7af50288254b71b0ddb401ea58f145cf463e3a0be14bc98b5a",
+    "themes/swirldesk-flightdeck/hypr/colors.conf": "2c14c779bbff8db0c2da11b4af0c90b1218a2d2f76970dddda53309f4ac17899",
+    "themes/swirldesk-flightdeck/hypr/cursor.conf": "a8fd3cb21fd4bae75e48d5c91a292dad2497cf41e930364eff9ab09dc681c267",
+    "themes/swirldesk-flightdeck/hypr/gtk.conf": "60488dd5eff865a9741dbb9d15886655e702362142b5924ba206255f433d6b1e",
+    "themes/swirldesk-flightdeck/hyprlock/hyprlock.conf": "d1f729dae5c3510b55551e4a0a1b38605402443b33e7beaa7ac0a64b05246889",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/index.theme": "d156f9d058e4f9e89c57307678ddccefa52109fd6b67f391573968bf071ce7a8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-edit.svg": "7da513d740adb4957249ed5aee436a5eb2f1b16a2da63f72d6cacde2f64f6d46",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-new.svg": "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-save-as.svg": "be687f3711570e2fce388f367cb6e43287f011662b94697f1f768122218c4745",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-save.svg": "0f228439975d7b8f1c56b20bd335609c2c58e19874fe2ef0a84b244115495365",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-copy.svg": "3554317f868b3137321133e02b667db4ebd346d2db377b4520c718a23a1396a9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-delete.svg": "6dc353728f1667b8836581008fbd6ade0c3a2d6d8c221447707a5ac09d7709b2",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-find.svg": "9ab440807669b7848ebf83895fad62df87f3d6e1c3ac3f35c54df4e87ad825ee",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-paste.svg": "1c0655cf05e2b6c569cda4805a32bfa615790cd065426c0142851090713d10ba",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/insert-link.svg": "7d7a7c098672d9fc1876a2cf8e8d0bf0ffd65fd1e840d6c58c5989a442fe80e0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/tab-new.svg": "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/view-refresh.svg": "03395609667ba1a0e6030aaebac2fdc468d1d6a391d0446bb45cd9286083ee5c",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/window-close.svg": "362572282f8400f76e5bd2a32a66abff16e6251321c8bbf7deaf1f514f6550e1",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/window-new.svg": "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Alacritty.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Bitwarden.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/FreeRDP.svg": "56030808d06978e568882ffee0826fe76d3891f2d38fd54484bc006c037fae7d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Nextcloud.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Signal.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Thunar.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/applications-internet.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/bitwarden.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/blueman-device.svg": "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/blueman.svg": "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/bookmarks-organize.svg": "36ea793e4a55f20b896468cec80f5483aec41900d7ab9daefea2d91f7c78334b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/brave-browser.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/brave.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/btop.svg": "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/calendar.svg": "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/chromium-browser.svg": "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/chromium.svg": "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/code.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/codium.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.bitwarden.desktop.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.brave.Browser.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.mastermindzh.tidal-hifi.svg": "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.nextcloud.desktopclient.nextcloud.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.visualstudio.code.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/dev.zed.Zed.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/dialog-password.svg": "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/display-im7.q16.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/firefox-esr.svg": "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/firefox.svg": "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/foot.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/footclient.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/fuzzel.svg": "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/get-hot-new-stuff.svg": "be687f3711570e2fce388f367cb6e43287f011662b94697f1f768122218c4745",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/gimp.svg": "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/google-chrome.svg": "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/gvim.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/htop.svg": "0ea24c863123eadd592c0fdf6bb0414b14fdc43b83897afd0b818df8df0250e0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/info.mumble.Mumble.svg": "362501f1891240268c8dc37bdfcb424e4c2d83b7fa7d08a3b0b609028aa003a9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-clion.svg": "59d42ae03bc9efc4d51a96f6cbc94ed6e9a443c670f93c7cbcba60685e6ea2d0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-phpstorm.svg": "a4e0127cfd6c0de98cca60cfd1871f57a145d6af56fa72760fb9cc1fa838a845",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-pycharm.svg": "fdd99a3036baf57c21f636b992f4a78e051f8bd2572550aceb3f4a66fea2164d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-rider.svg": "2be4514f6a5e0f177971c8efda20865a02e1482739f24aeb143d0e9cefc04a9b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-toolbox.svg": "2db8dd3f9ca2098a06bdfdde78e490c8d208a6c27c19675fb0e9e4ab657128f3",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kitty.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kmymoney.svg": "0a95dc8567e1d6caac1e4cd1fa4b296a4233e083f49a32eecb6a2ef44d00f4ee",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kwalletmanager.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-base.svg": "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-calc.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-draw.svg": "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-impress.svg": "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-math.svg": "3201c38a811398affcd635585680ca4846d789f599cc3ec99b2bf1e8e8470799",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-startcenter.svg": "8d8531b3e58c9ac255778749a30da7eea91aa044c5401f53987147b97ed9d774",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-writer.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/lynis.svg": "7a37123f3d88c12bf632fda52710b8d2ac916f6397062ef63509ff8a16557e50",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/map-globe.svg": "6de8ad2064528c15b6f9ea994a646f7c64459682002afc2fc99a893999c9edda",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-brave.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-browser.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-chat.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-cloud.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-files.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-firefox.svg": "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-terminal.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-vault.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mini.xterm.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mpv.svg": "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/multimedia-player.svg": "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/multimedia-volume-control.svg": "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mumble.svg": "362501f1891240268c8dc37bdfcb424e4c2d83b7fa7d08a3b0b609028aa003a9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/nextcloud.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/nwg-displays.svg": "e9e31ea457ce19e71f13bf55a0d0a22d01ecf39e27e345ed6a8619a5a070e6dd",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/obsidian.svg": "03713be89136ad461fe4275b6a1ff2d92c6cf821f052642c0627652355133e86",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/office-calendar.svg": "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/onlinequoteseditor5.svg": "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/onlyoffice-desktopeditors.svg": "8d8531b3e58c9ac255778749a30da7eea91aa044c5401f53987147b97ed9d774",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Calendar.svg": "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.FileRoller.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Nautilus.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Settings.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.SystemMonitor.svg": "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Terminal.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Yelp.svg": "4d0b7e680251b8f7e91b0d5d8b0d3c4de07effea3fb9656a423d7080ac9b38de",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.seahorse.Application.svg": "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.dolphin.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.konsole.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.plasma-systemmonitor.svg": "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.spectacle.svg": "5eeeb30e59f623ffae61eb145aa4bf505e92a3214ccabcd7c898c70d340517aa",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.systemsettings.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.mozilla.Thunderbird.svg": "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.mozilla.firefox.svg": "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.pulseaudio.pavucontrol.svg": "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.pwmt.zathura.svg": "42b9d85d0f7dbf33f8305573b3913f6328de1fd47db1d1482e44b85952bc45ff",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.signal.Signal.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.videolan.VLC.svg": "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.wireshark.Wireshark.svg": "0ea24c863123eadd592c0fdf6bb0414b14fdc43b83897afd0b818df8df0250e0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.filemanager.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.mailreader.svg": "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.accessibility.svg": "a719ca9fed868b2aab3db966454aff9e9f573488c21a3d3b6978b3f2b095c8d4",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.appearance.svg": "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.color.svg": "64583ebce0d2bf8c85d30b51823f56047bf5b54f38ed535503a258c2aa964b51",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.default-applications.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.display.svg": "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.editor.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.keyboard.svg": "93dda8803cf683d1156fc329745901ca1ca7e4cb8a4c0e55ac3f06fb8fd8d051",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.manager.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.mouse.svg": "ea05ebcfb79d3d1b67a2170d6d8bc1dba789dc69f83692233c60ff4f4269d7e0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.terminalemulator.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.thunar.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.volman.svg": "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.webbrowser.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/pavucontrol.svg": "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/pcmanfm.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-display-randr.svg": "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-theme-global.svg": "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-theme.svg": "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-user-password.svg": "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-network.svg": "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-power-management.svg": "77bfabf0f30ba4c419326ed4bff475090991b1c110106b624d38b278b5838f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-users.svg": "c7a90cf851f5999eebda9ecd58b405039fc42e9ee9b6e6778f62dc071042d6e5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system.svg": "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/printer.svg": "2aecd59713897fb426d07204d4795001000c159612b6b166f9f73f17e31558e9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/qemu.svg": "e3d8729857908fcb905018d6b9986d3a90514197b142fdca70cf5817cb654e42",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/rofi.svg": "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/security-medium.svg": "7a37123f3d88c12bf632fda52710b8d2ac916f6397062ef63509ff8a16557e50",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/signal-desktop.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/signal.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/sone.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/spectacle.svg": "5eeeb30e59f623ffae61eb145aa4bf505e92a3214ccabcd7c898c70d340517aa",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/steam.svg": "7ff615bd7adfa9862c09b02abc0797fe0e88cfc69b96c44ad1db854245b8322c",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/swayimg.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/swirldesk-flightdeck.svg": "bc95a6f7b16e97baa5f51e31691e35c63af3e02b78883deca6c25d0a7e270801",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-file-manager.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-run.svg": "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-search.svg": "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-shutdown.svg": "77bfabf0f30ba4c419326ed4bff475090991b1c110106b624d38b278b5838f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/thunar.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/thunderbird.svg": "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/tidal.svg": "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/utilities-system-monitor.svg": "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/utilities-terminal.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/vim.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/virt-manager.svg": "e3d8729857908fcb905018d6b9986d3a90514197b142fdca70cf5817cb654e42",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/virt-viewer.svg": "56030808d06978e568882ffee0826fe76d3891f2d38fd54484bc006c037fae7d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/vlc.svg": "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/web-browser.svg": "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/xarchiver.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/xterm.svg": "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/yad.svg": "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/audio-card.svg": "479f67089bc3bac1ef7b41eaf44e3b36dbe6560af85b6e7c4b83565ea6b203a7",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/audio-headphones.svg": "1366d346c40657df2f4aa5a9f206168c385705dbaf9d542f8a037e6b9ed7aa66",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/bluetooth.svg": "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/computer.svg": "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk-solidstate.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk-system.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-removable-media-usb.svg": "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-removable-media.svg": "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/media-flash-usb.svg": "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/media-flash.svg": "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/video-display.svg": "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-gzip.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-javascript.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-json.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-msword.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-octet-stream.svg": "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-pdf.svg": "42b9d85d0f7dbf33f8305573b3913f6328de1fd47db1d1482e44b85952bc45ff",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.ms-excel.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.ms-powerpoint.svg": "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.presentation.svg": "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.spreadsheet.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.text.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.presentation.svg": "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.spreadsheetml.sheet.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.wordprocessingml.document.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.sqlite3.svg": "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-7z-compressed.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-cd-image.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-compressed-tar.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-generic.svg": "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-gzip.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-iso9660-image.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-rar.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-raw-disk-image.svg": "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-scientific.svg": "2de4228838d162f1a71c719b249fb36030c9edf520d7020f9df2e1cc5b9f86a5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-sqlite3.svg": "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-tar.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-xz.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-xml.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-yaml.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-zip.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-flac.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-mpeg.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-ogg.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-x-generic.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-x-wav.svg": "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-gif.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-jpeg.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-png.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-svg+xml.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-webp.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-x-generic.svg": "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/package-x-generic.svg": "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-css.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-csv.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-html.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-markdown.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-plain.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-c++src.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-csrc.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-generic.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-java.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-php.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-python.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-script.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-shellscript.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-yaml.svg": "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/unknown.svg": "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-mp4.svg": "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-webm.svg": "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-x-generic.svg": "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-x-matroska.svg": "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-database.svg": "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-document.svg": "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-drawing.svg": "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-presentation.svg": "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-spreadsheet.svg": "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-desktop.svg": "e3cdb80be0a5d41a087e291e27681227fedf6f100c09014883d765950c3b38d9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-documents.svg": "bd130899be49c28b11f0b01506b34a61c003c5615ea5b1bc7b4342b78701b52f",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-download.svg": "94af7301abb5e08920912b496aced51de7d24859c8c6c349d4d54aefeb470cec",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-downloads.svg": "94af7301abb5e08920912b496aced51de7d24859c8c6c349d4d54aefeb470cec",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-home.svg": "d7b3b580b2e75d3eca391edebae2b569e864f59bf5eeb8e8c89c73da6985c38a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-music.svg": "a1b421cd4ee6f86f36e079744e225cb14fff0c0c3cbc4d51717d1e24b9b39445",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-open.svg": "40e37f40e80e4e4cc97bca46386406bb0e928a45f684ed95dddb9cbfee44731e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-pictures.svg": "fc157570efcbc07a34a32f27caa9823e2adab8a9d1fa0ba9bce12d2b11e3a8b4",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-publicshare.svg": "357c23633a9e41f1b2f20b2be78f0e354b0b1394e7bdced8cc225a17dbf8f2ed",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-remote.svg": "543150a34c8daef8aac5c7eb2ed77e9155ccbd68043b51d77a63edc6b83624db",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-saved-search.svg": "9ab440807669b7848ebf83895fad62df87f3d6e1c3ac3f35c54df4e87ad825ee",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-templates.svg": "9d88dcf84a076ff92723985f21aa7d5e31b028f601fedf2acd12a3f724294ef7",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-videos.svg": "87e1f16c9ff492b9160ff841537c1cb1f90dceebf97da9805b463a71bf722844",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/inode-directory.svg": "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/network-server.svg": "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/network-workgroup.svg": "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-bookmarks.svg": "36ea793e4a55f20b896468cec80f5483aec41900d7ab9daefea2d91f7c78334b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-desktop.svg": "e3cdb80be0a5d41a087e291e27681227fedf6f100c09014883d765950c3b38d9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-home.svg": "d7b3b580b2e75d3eca391edebae2b569e864f59bf5eeb8e8c89c73da6985c38a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-trash-full.svg": "b4be7329bdf3ecc0d395e733975a4ead6b35d088c74c8ed0c18aa6c7ff0217a9",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-trash.svg": "6dc353728f1667b8836581008fbd6ade0c3a2d6d8c221447707a5ac09d7709b2",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/applications-system-symbolic.svg": "f842a0a64e596618ade8a3b6c60519b9c9717a71bfaa0934537cdc4b6abccc57",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/battery-good.svg": "20cdecdeac615027aa5f5594b1c36aa3ed021f7ec076e295a8900c058efc97e4",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/bitwarden-tray.svg": "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/bluetooth-active.svg": "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/changes-prevent.svg": "d893f5906db19fb4a817807e8e8e4a9c4473ce1d6a769824feb862dc90e132e8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/dialog-information.svg": "f63be47827dff30ed8675c8aafd1ec8f15b478b9c3511e2f496a624a6ff71292",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/dialog-warning.svg": "88a4e720209cc45f3cbe0b07689dd83d7f218ab02fb699bd455179d76595ed1b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/emblem-default.svg": "1b2a6222b3a38eba04d3a2757bd05d593038d5add393f9937cfed24158e9f3db",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/mark-location-symbolic.svg": "719ebd3e60fc70aa53bbd02e85e9b590eb92182adf08f5c163cee8882dc9d36a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/network-wireless.svg": "fcc133a8e56128e586323d4834f192fb54129d9eadb679398c0373de49327f39",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nextcloud-ok.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nextcloud-tray.svg": "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wired-secure.svg": "c608fdca7ea50babb6c54fbfb7579c3fc18a6fefddbd2be2cb430f3396728d5a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wired.svg": "6e6650fd9723fce96e548cf5503e0bdccf466e5a12d60e70a3e2dca29e0578bf",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wireless.svg": "adce0b5afa15a8856422f7af9185a32759cca1973eabc84a6306ac1abd9ebf80",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-no-connection.svg": "567b48284ae110fc5bf64463cce4cc93780bdc8da49cc8f8dad660e6d4e2fa8b",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-00-secure.svg": "fc7d7f1664475a310483797cbf59c2932a4e4cc965b108735f3ac0a6fd6997b1",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-00.svg": "64b25ca9d59bf050b1ece0766f495a399447a72c51b525d78543834140f77dbd",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-100-secure.svg": "d3cee7ddb3e508cebcdddc1dd7a93f0b4d791ae38a4dcbc4b42e58171703fccb",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-100.svg": "adce0b5afa15a8856422f7af9185a32759cca1973eabc84a6306ac1abd9ebf80",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-25-secure.svg": "3fc19d0d05d05e6fa44a7bfa8524603273e8ffa679fc0cd5f18f99151898e4bd",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-25.svg": "9350874cefd93484bffc19204077325ef1d8c3e3e5539e1114a83f3da2886289",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-50-secure.svg": "996bbcd024410783a082cbd062af92dd693ab017fa21c16dc54b77bc6e07be4e",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-50.svg": "c365ce9a5fe165127b948ce46031664a4e8069c58e107368242090541b1a4d8f",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-75-secure.svg": "501b9d9337c0907de86ea47f98a82feec62749f94e95e59834fd44ca101fa254",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-75.svg": "fa7717dd806c9f5b8a6ef170f3abc249f74a6aa2801502a3c595478ac71c200a",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/security-high.svg": "d893f5906db19fb4a817807e8e8e4a9c4473ce1d6a769824feb862dc90e132e8",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-desktop-tray.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-tray-icon.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-tray.svg": "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-chat.svg": "4d4dad490a9ab7e4250a9581ffd3082b055673aeff920c59c23e5e56c86c5bab",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-cloud.svg": "e6c0ede3c9b5d4b462f8013a035392e11aa6f407fe24f188a615f429e22ea133",
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-shield.svg": "5a27d61c0d69e39358526c59d7a2d0c3514b9e2cdadb0105c2a1ace50b8274e8",
+    "themes/swirldesk-flightdeck/kitty/kitty.conf": "42d41297058f61af061a1facbc18de8ef46f6fb7ef2048694a224bda5e4b7dac",
+    "themes/swirldesk-flightdeck/qt/qt5.conf": "33aeb1de6cdf1e036b2405ed4a4b3255bd5117d0bb567ce0bad496dd5e6d882e",
+    "themes/swirldesk-flightdeck/qt/qt6.conf": "e85dcfb009d296b9e95beb8f554cd17369d7c13dfeeb6396bef95c6378ae63ac",
+    "themes/swirldesk-flightdeck/starship/starship.toml": "14a1eeed94d7d7639b5f4fd43d3fd65e1cef15217a65dc87b9162f7d26586e0f",
+    "themes/swirldesk-flightdeck/theme.conf": "257ce001d5c4c6a5c765c8f356fe2eb9d7642ca1aac410e6a6986290c3c91b49",
+    "themes/swirldesk-flightdeck/waybar/config": "b81cf81c84de6b3a9f75d758d1111ac9534dad18c1d72b1d9bc5edb31dd55711",
+    "themes/swirldesk-flightdeck/waybar/style.css": "af7a410f0f927c467397e06b170613c632f4d934f315a660aa7d2ea2982037f9",
     "themes/swirldesk-graphite/dunst/dunstrc": "3ba68c6cdddd37aa164b0b3bedc968092a0a7dea7feb581c30a15cdfb5ab082e",
     "themes/swirldesk-graphite/firefox/userChrome.css": "7ce346b2beba689d60f1e74dcb841ca7e233807b4b4417fd0ab5ed09ff391bd8",
     "themes/swirldesk-graphite/fuzzel/fuzzel.ini": "8b643e877db6b99007d5a40f4cc07eb64a746224a1f10a6961c6810066d005ee",
@@ -2376,13 +2754,15 @@
     "themes/waybar/swirldesk-minimal/config": "10f683b0585bf0ed1a5f2b232c97fcb6f3830c8416c8bc31e30d7dec05fdcf1f",
     "themes/waybar/swirldesk-minimal/style.css": "e591099c705ffc3b3aaf02cc71a58d3038074f6449642f09cd117e20d622ea0c",
     "tools/asset-builder/generate-public-art.py": "a0457a32c5b8172ddfa2ef3b461e36a0807fb3f2e6774bc46fd3fd05e000be8c",
-    "tools/icon-builder/VERSION": "3468e2808311aeac59763743d0dba241a47cdfba114caca0ba7e3516ddff8fa9",
-    "tools/icon-builder/build-integrated.py": "505f94a06b91f722e27c58c6045710c0dff54591ad00f995c1d00dfed123f261",
-    "tools/icon-builder/build.py": "30ab459f78b4e9805a75433f0f87467e56fc8d2eaaf23bae9cce1204881f7498",
+    "tools/icon-builder/VERSION": "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed",
+    "tools/icon-builder/build-integrated.py": "de4dd3d09cb3a039b736b58027fcf5f3ccc547539336f3a79358589af9e2759b",
+    "tools/icon-builder/build.py": "9792904e976db3bd23092314da26b7074e795926ef6da6ca954e835383d6cc9d",
     "tools/icon-builder/catalog.json": "f274f0170dbd3f3583f00c1c30e7f36d274e47bfe20f01f85c039d7d957e6d6d",
+    "tools/icon-builder/flightdeck_wing.py": "37e6c1879c8d2200cb00a105a09146de888d28f7cbe0f64ae5413df4d6f8f181",
     "tools/icon-builder/glyphs.py": "2f4115d49f1c7826ba37efbf1366c0f66c9508063ac67dfe377ae8480179bb52",
     "tools/icon-builder/local-aliases.json": "0629d3d9bcb74ed83da60a0187cd5653ed9ccbf275bff694ff2510e7981dfa91",
     "tools/icon-builder/status-overlays.json": "26e48de1bb0f92c4e9c27268c9ee99a2c8a2eec69b529e278c99b5c6c4fc69da",
+    "wallpapers/Flightdeck/cruise-dawn.png": "e6a2f34608d44e19302ea6d208ee1ef6c4eed27e024bcd4437076e06b2f0d1d7",
     "wallpapers/Sandline/dune-horizon.jpg": "712f3c377eef7ad92ce4c7becf17d497da0ae393c1e9e0c57c7aa64fe70c71b3",
     "wallpapers/SwirlDeskFIELD/field-topo-aor1-ghost-1920x1200.png": "a6f92770db39e6a817f19fc223b1395495066276e667533549d269089a7764a3",
     "wallpapers/SwirlDeskFIELD/field-topo-aor1-ghost-2560x1600.png": "4687fe14954ba2011bf2bf397e9ff08b8a3c98334b67f13041e7b12618e3fa78",
@@ -2476,6 +2856,7 @@
     "README.md": [
       "0331433bdcdced21e171641c931250a9fbc36cd563118e9c290cfc5093f56f6a",
       "0aeb42127c6b7871cf98233357d5261631633e99eaea86b6e48ccb90fb1b899b",
+      "0b5624ae7fce8663b80ff46f2cb64c6e9a49d8b605598bc1631348263eeeb0bb",
       "0b991e3788c98b427fd4dc5b384a7a0472b9aeebfdaeaae65a5165b17f4e32cc",
       "0deb3e2c6f091f964cf508c38d6bec8636ec737113ab98341cd90688c059f23d",
       "137c24b0ff2b6f7308456e7d4792be0c0b3c77a4f2c16b4f382773718ebcd09a",
@@ -2547,6 +2928,7 @@
       "b3605b50fdff492a035fee82c6cc9489952cfd9eb79dc6f3578c22eaef239d84",
       "b904179e521539c2ef35196c1ef635ecfd84dc33576f7dff8e8da85e4a24c640",
       "b99b4c7cdf236f59bc9f65d963deaecae3b16a7dad87939cacb9057f7664daee",
+      "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed",
       "bccc3e5d2a022e82289a8c5978d384180828aedb1b67088e6130a6e0f84fbfa4",
       "c40277622a0ca2886567591316d3b239b3b196d4a4af5367b2c73fe79abe1651",
       "ca3478ec598edfa40ebecb833ccfc65b655a8541bd47c5dac8788399426d679d",
@@ -2605,7 +2987,8 @@
     "bin/swirl-firefox": [
       "88f6fd08a564672ebf984da5d062611b5149d96b8b3f443f7229edf4aac5f0d6",
       "9022c881808071a4f81098acbb9d43672fdcc96076c4d726aa21e2922230520b",
-      "b6881333608504980f96847e8dc82946d76b5005e82a937945a0c8dbf9975174"
+      "b6881333608504980f96847e8dc82946d76b5005e82a937945a0c8dbf9975174",
+      "dc3374bc6d30fc6a0ce2664b42fdfe222d3115a51b8ca096bd0592ee2dff2522"
     ],
     "bin/swirl-matrix": [
       "b824d092245052322727540d739b9dad9e8b75d4261bddc15655d3416ca7a992"
@@ -2629,6 +3012,7 @@
       "ff33a092615fcfc80c534a9b117f205c01a4c7cf22ddc1ccfd87d0bb40288b82"
     ],
     "bin/swirl-qt": [
+      "6774da2063eda990f3bd318d2d35959620d671d19865350cd4be69e2d2eedfd4",
       "69fcfe66691b222b074a3bf06bb2d35a47b06d28d55161646b4cf3556774697c",
       "92ea1355c16825334b4a43084d426955515abda6cbdd365e54c1d7946bf0892d"
     ],
@@ -2654,6 +3038,7 @@
       "39f2c9bc72ecc6b1e2639f6c6a22f4f9077035a01d54b5410e4a27fff4b11578",
       "52ed7057bbbfaa6d63b6dafaa47979c14f6d07804b9198ca4586e513bfa30105",
       "66cf9b794c68503108bb87c199b338e693ff07096fffcd3cbf73e5cc8611e06e",
+      "68e1e57a8f21e42668b9627fd825ff2576d8340e661dcb9165cbf9de56467f81",
       "8f3f88f78a0984615a706da3a07d4dfdbd20ecb293ae94471b96991f21c004ad",
       "8fea120417ec9c103cf445e9e09c7bd87c99570ee02565f1fc5b81b18eeed509",
       "914a893218294cc309f21382a3a8f46c21da5e0e73b75c030e10448e1eee5d18",
@@ -2662,6 +3047,7 @@
       "9a0a8efb0a6a8f52c94430885c40d3843b14660221a7d42a86ca403ee197375a"
     ],
     "docs/ASSET_REVIEW.md": [
+      "417b219e4ab9ce02b7902478c88e557a31482584081be05052c7c540e26901fd",
       "b0fb094b9830d3b0deefc41a5b3afb1004ff036d9c9507e9aa4d2d5bd0b1d386",
       "e20c3098953decacca2cd3f5f0eb57cdd64c3c51af42340da4e5fd3c6812d143",
       "e7491f427da7189b21460ad3c0bee0c9b2145a9e79b19a8acd3b6e2139d8c2b1",
@@ -2701,6 +3087,7 @@
       "9912a1b1285012ae32954b786ca1b613a01304f90dcc15c704163be195c3c25e",
       "9fccc379cef935f3cd2abc8d989b45de9cc68ba06f2e1f89be884eabc3897be6",
       "aa0b5ac2b201608a7432c59e41f154e7652886716fc806208dea3e6e58cb6e1f",
+      "aa7359efb472742e730f18024f9f98aa29a6d0d6e445e0fd7ebc72dc8e12c555",
       "ae6c1d01ead9f084ac3b6da893579a5233879818e979d1eaade3433b511a30ea",
       "bb75b4ee1ce24f1418cef2e1a80978e77a6b6e8ebcab0b5ec86d3c814d3c7f3e",
       "bd75c5f27b6aaaad2e2f8d4d8a89dca40f29adef99456b13501da8229113877d",
@@ -2779,11 +3166,16 @@
     ],
     "docs/FIREFOX.md": [
       "52893d6551085180049ea29696320302cd09515d0596c2c7c3c2c0ad8904ff16",
+      "6b48f7590b3f2779cac85f511a542337b6b4e4a53eaf99131811234ec3f302b2",
       "9de7787e3afe09d76780560a85645c9e4648c53360a366013c4bab3e644c02a4",
       "ca632a3ed10081eef01372e8fe549b64f2215b13004363b11b468078ca15ae54"
     ],
+    "docs/FLIGHTDECK.md": [
+      "f20fcd0bd203340acd8e7687e101d67c82ca057eb5c1484cca73ca3e88fe74c5"
+    ],
     "docs/GITHUB_RELEASE_NOTES.md": [
       "2f0cc9ca812d778edc3a87e3c535ad1b084a5e0d0ce72f82bb40ad359b20c5f3",
+      "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
       "3726686d552915818377f6d2c678581f76ca9d1680deb730fce5797071794e02",
       "57a1522b6bb3fae0a3e91d56e50d145ac9408444f6a8a7fdd0ae4ad71febc7f4",
       "5979e8d7d8a26c03b3111862cee0dc6756e95dcfba1ad083bb91e05d4b05175e",
@@ -2794,7 +3186,8 @@
     "docs/GREET.md": [
       "009d0f40776bb0f18a26e39e03da424539ff36ab4a4f158aa13d8191c0857c37",
       "666f9c61b3e2741bd0645779e98a2ab8bfff255905e20ca601beab3ebbe668cc",
-      "988b411a06b25a087dbe3d36c0802523c95b40e67cbedea50c791bd54cca0629"
+      "988b411a06b25a087dbe3d36c0802523c95b40e67cbedea50c791bd54cca0629",
+      "d276547c2daadf1e50926cbe1d663389ccc3043ef4d358d1bd32abc414e12257"
     ],
     "docs/HANDOFF.md": [
       "01151ea936ecb2f7ee435b9941bf6aea647e9c9a45d3c21c9e89e80912febad7",
@@ -2870,6 +3263,7 @@
       "9091716889c3cbb70ea38f80dd0c6f53dc58f324491c72337055a6972248d129",
       "964e0b8e28e24b983110021eb8625765ec1a07bf7df27e9d49b5155e492e342b",
       "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23",
+      "b863a4357f900ab13067977240c86e3fc31a92a8de6311771bd948d9f1eb3ec3",
       "ba9a5ed4a09db8c2e3f0631871db69b59dc0633beb9c2d22b14f618ca1a60204",
       "df276fda2a9136d8cadbfb91adf19134aa772fe3b50b063ff65a747f7849fb59",
       "f92ce2479d0d50b031f27d5989413d78add443f4b6aafd523e435c0671e75526"
@@ -2885,6 +3279,7 @@
       "0c6d04015f93523f25a1c787627db0e3e72f1fdfbefad76856ef7cc1b48f5daa",
       "0fb82d6114b66055e199738bf4a59cf9ece9fbe3da9c6ebcda4e388e2cfbf4b5",
       "18b3ec653382206626bf7ff866df85b81eaa130f9250d1caee0a6f30676e1d46",
+      "1ab7af039aabc73b881a9facc94b2d04414f7d4b42ad13aaf213ff06d778d586",
       "27c6d7f14d91cdc617a13580c3ccbab457353f5a51541fa933b25bc7fa856c85",
       "2ad6eca7048640e9b21bb1db558e2fb91eb90247c31af3c2343bc4b4217345b9",
       "2c18628209599c8139c450d2c0138bf06d3e75582105006459c55848f1c6c49d",
@@ -2956,6 +3351,7 @@
       "1fbfd355bf8215502ed99449b0bae84d95502fa1ec9f1892c6c07477cfe7f999",
       "20af72e778e861e6ef849c6299a706c8dafd7b62534130e363b84db1e3fa5d58",
       "21c9e678848ef63248efa81262d7d6e2da99c405d41194c331c3018af090bec2",
+      "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
       "3244e9e66062d905af5f96bac3577dad907f530d0dab5c16ae8a4f8eea34f7ce",
       "3726686d552915818377f6d2c678581f76ca9d1680deb730fce5797071794e02",
       "376566a0d79226b1160cb64b99d462b97af63eaeb5007b64d696f8b8883841d0",
@@ -3073,6 +3469,7 @@
     ],
     "docs/UNIFIED_ICONS.md": [
       "3408c7dce255b6426db1ab37b226016c3825203f6f93763bbdf799ab87920495",
+      "951b525cacea88400f1efbe93810d6d111a055dc0d27d1f8f0378a0c407b62ca",
       "cccd45cb7870d1f5ac47b48af08c8dcea1a79d9ae4a1b19684552845fe4a5888"
     ],
     "docs/VALIDATION.md": [
@@ -3131,6 +3528,7 @@
       "c430a918c62650b3b4d209d7aab2cd043171d82d8c761241ca0214f26c702e0c",
       "c4acf4495732daada4095153e98b5915ea18ecca9806fb335892a36d710b92c3",
       "cace6d63f350026bac3dd8d545a3643bad95429566f16ff414e2527b9d8e0bb0",
+      "cb821d5a479d8a25821fc76b950e818684015fa4ead35fae98c4039293bf5a2f",
       "d042901ea850e657bbc5325736367da24a566512ffa69cd1ad1dca9f0169df15",
       "db81728d134b21996c761307004465ac5b426b673346697a75862fc9d40c7d41",
       "dd323a72de2b3ae4bc53424589a0de5e99274f915eead0d8aa68ae95656e5f57",
@@ -3251,8 +3649,12 @@
       "04b93c3772ba5f7d4998ad031fca81bc09ea2541bddf25463a59b1d79fee5e94",
       "118b4a75bb913aa28b9b32a8a2d1ec6aa345e102bf0cc7ccb48347aa6bb64095",
       "b0bf70ba83b9310ebb9f1df9829b589792f3ed15385ae71244fb6d601d49ae70",
+      "eb99c7f322d1165d3b50178a9bf6c37522af25341cb8fa61b3304c224a27aa0d",
       "f0f304dbaf8aebe4d9af28b98d55e19af4b1e35ee64a8073163b8ea36db6a17e",
       "ff507bd641d66957d5c221c765754eb362da7bb27ac3d53b1635801ec1e91883"
+    ],
+    "master/generate_flightdeck_cursors.py": [
+      "6ed7a67f261a0db05f7ab349928ede9c0065a00b843251c79d723efba477f36a"
     ],
     "master/generate_sandline_cursors.py": [
       "607f7ec8997a1b92aed509406b0b9d3b5d9e28143aec430707f047e6843ac6f0",
@@ -3272,6 +3674,7 @@
       "20a9016528606e0cc0aa1b12181dd387b231e3fdd7a76474039e720685411ed5",
       "2b5e7d34c27ffac667f075f3b4dc8037bca45aba7e0473afc35ca446343ddd68",
       "5c6d06fc1e0930b9cb3afdd28a22a999ed32989ed741cda75a504d5a96de7727",
+      "6cd0a31818f2196a24cf8644a8f3169cbaaf0175e755863be0e0401f64541b9b",
       "7ce7640a35b5ec1e0e314259c89c57169d8c81f11891478b07d19ef104e34514",
       "87cb80e425c0f72c0489f52cc145a3e02578147e281f2cc2762ec44bacc69abe",
       "889cb324d29d6ced1c9a41f85f847770f38654c36b8ca3c4fe08e21e354aac11",
@@ -3287,7 +3690,8 @@
       "53fd557e14cdf18d5ffa5493e3d4fa86ac05f54a4e4734b126e2f3c463670935"
     ],
     "master/test_all_theme_widgets.py": [
-      "3614ab9b6f26ace7451e35237e21a7dc72d0ad84cd7565a702c8e4d21a97c56b"
+      "3614ab9b6f26ace7451e35237e21a7dc72d0ad84cd7565a702c8e4d21a97c56b",
+      "65c073a040b31cc3b0df48c6045e3cdbb23614b7181cba54bee8279c3ec6c453"
     ],
     "master/test_control_upgrade.py": [
       "a0addad4643e233804b051c54ab9b0eeb405060a46f06fc8a63994a3af42bcfa"
@@ -3308,6 +3712,9 @@
     ],
     "master/test_firefox_upgrade.py": [
       "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b"
+    ],
+    "master/test_flightdeck_upgrade.py": [
+      "793775736027b839d5bcf49752f01df20458c3099902b1accd2f787cc00d32b3"
     ],
     "master/test_greet.py": [
       "6a5d18905a0c560d0465b696f940b5450769e810641a8360410aa3243520218f",
@@ -4936,12 +5343,14 @@
       "311661f40ca705946ce52261b7a5d0092b01f8e9daea32627df4f84f1a09cb84",
       "35f4c5958cd31a7b56d8e092e7cb073715c4a30e10b90d1e1b42e79968b7682a",
       "58782b446fb1ec61a492b725f22b3e061da41d399d41e139da777a8614b286e7",
+      "6bcf957d29ec09c79bfe47a9328bb6f02d4f2532005dd8cc0df2ad663a4ea52b",
       "adbf7658421c8c975c5eeee0c274fffda911aaecf65b3073521cc65361b2e3c4",
       "b500bbcd895e1f90b4ad465c29e8d3f9a0525ecb797426d55fcc82a69714537c"
     ],
     "scripts/control-center.sh": [
       "1a0dfff5adf12ff961b2971401f8c6f5b7f3de0dd81d0c31354d2908aaa873be",
       "2ba5fbc403db88b274220298cf636ba328ee0c3b596ee1229fd2f73a8d3e01c4",
+      "99399d0dbb4807c9ff5a9ff165328b4a7d00ef99dd9e4f7817add9b5bd4be113",
       "d1c92f43a929b813323852925f5cadf3ed325e836a09679fe5714930fbba98ba",
       "f1f1e4614ba4519220bb5dd5588c74681b550a7928e91c40ac1c1ede00058999"
     ],
@@ -5044,6 +5453,13 @@
     "scripts/field-waybar-time.sh": [
       "6eef965f0bfcdc1fc1031848d6477c0d632635a645915909faacf0d8202e7687"
     ],
+    "scripts/flightdeck-control.py": [
+      "bd3122b4f615716614e21a30bebec039f3f8e78ac37b742fadd48a8301c522b9",
+      "e1a282be7118e9bb0de978725881857bb893de239ec696f42edb36961447e65d"
+    ],
+    "scripts/flightdeck-status.py": [
+      "ff8f423ad3635502d6b69a5e8b894aa113637f16982b810bebfc9761af38e010"
+    ],
     "scripts/greet-theme-install.sh": [
       "2e41070b15523d811486dc21addd125e50704ba4de5044ae05cf24b6ae4277e8",
       "3c1d915224518046c67b47324c9d665560d59223fd30c9d0d0d480db604ff202",
@@ -5061,6 +5477,7 @@
     ],
     "scripts/gtk-theme-sync.sh": [
       "198d401b84a3274967d27683f90eeee6014fde8b38b0ea71bacc0ab378e956b6",
+      "9c5ddef815cdd5505fafd5795a414236b0ff391472cd87b8bc339afa68f152c4",
       "dab781a1d969f01ae5053337a98c1f5f901717b28bbe4190944b4856c8468c49"
     ],
     "scripts/keybinds-help-fallback.sh": [
@@ -5068,6 +5485,7 @@
       "71943135f1f54cdcca91bdcb20ea93da937f095991fd4950b452b05e1551f735",
       "77100fa16d99391e5128ac742c1bb8c218738035dfea8090327c107f6d97f06e",
       "88a6541bc275bbf0ea284e22762dba0620ca334f5a477d0da6b04631458993b3",
+      "b26867e7006d6ce95beedd9f8810d291020a0fff4fee85f5ef913fa0772b695d",
       "b726a09f753430a740010603370c40dd765a82ab153e978c547f5b4ae0e52040"
     ],
     "scripts/keybinds-help.sh": [
@@ -5135,7 +5553,8 @@
       "06cdcd03d94753aee933ebe732beaf60b9d915a20f0fdbadcf4f0889811d6aea",
       "23a2c2b773daeaad6bc7e74229e5ed32de4d50593f4f7dbc59205a7af27fa32a",
       "56f5b18b6f8639d1adf8f1d849c48f21f563c06cbed41d5561bbc34999d88fd6",
-      "8d6a24880289143a757ea2d0195150f59947cc0b16367b888c6571f6ddf7e529"
+      "8d6a24880289143a757ea2d0195150f59947cc0b16367b888c6571f6ddf7e529",
+      "a2f1f7d64aa20d58a1fba119a4644f7715033e9da28055d78db7af7b2eaaea2c"
     ],
     "scripts/sandline-music.py": [
       "14007ac471cd2d89071364abaade900b2cd46c67f668c724781f1f89cb7e5f96",
@@ -5154,7 +5573,9 @@
     ],
     "scripts/sandline-system.py": [
       "40d2afd80fd027b4712ad2e4cb9ce87e411451f7ab2b3b810d3fd23b28e107a5",
-      "a015b7fd12f705eac14efdf7bcd71e16d53aa498ad27bcede07d0f2293015eae"
+      "7eff25287459e90195de1be55aede098855ef5a97a3a59b1c2e6efda3a62e9eb",
+      "a015b7fd12f705eac14efdf7bcd71e16d53aa498ad27bcede07d0f2293015eae",
+      "f40c72cc09b9fbec6544664af9c20d5a778f2a593b17f7cea1d16c2be111574d"
     ],
     "scripts/screenshot.sh": [
       "a2b80e45c17797731fb4fbf0eebba37efd6f5199242612e0e64651bc7bd4fc96"
@@ -5187,6 +5608,7 @@
       "c3096a7f97cedc4f718041e2bba2af2e66f97f331be99fef89c25f1b072f0c7e",
       "c66e0565ef9ee79e125fc9d3491d637fae1a45dfa5da62ae83ac0bbb6f2346f3",
       "c8dc835f0c79d9df3c2d038b05ec99534f33e49b45e7af16b7a0579888634b06",
+      "dcf6891adbc895df48f222c995bfded5bb4d888b1f4c242ab9c4adf5b36394e4",
       "e04e3ffbfac17b34d882cdc05f03753782ad15c42b79653a1440fbbf99580c4f"
     ],
     "scripts/toggle-notifications.sh": [
@@ -5201,12 +5623,14 @@
       "9e0ebec8d3c0b5990a8530776b34ba958840fec38d090cd4d2cb9dcfd4b667ca",
       "a978febc6e53eb51bdb55f2e2d12479c61b0eda4a884b8e77030352e82d998ec",
       "b55602d12c180f35b3f29c03bcee9cd16fab6910b81d1f30839245a5c75eb103",
-      "e1b802674efe225e6fe89d8112015b6b74b91751cbb5b8af4542dac92baf4416"
+      "e1b802674efe225e6fe89d8112015b6b74b91751cbb5b8af4542dac92baf4416",
+      "e5194a216108803cb82f29efa76b2fff63b0e647159211212506219b45e409df"
     ],
     "scripts/wallpaper-random.sh": [
       "c2d5bece4db719224d150346b41d7c78a49f594fabc85061b6fb246768309c45"
     ],
     "scripts/wallpaper-restore.sh": [
+      "37dff4c954fbdc00fffe76d1677dcd1c7c9adf14fab61e294b91d7f2f53192f9",
       "525cae4052ecd2e8ca3fa925dba718c6dda45323e81769a6f1d88cc84a89f303",
       "886a892312606c5fab83def009e1bea4584fa9ac90b35af0a129e7659c388d30",
       "f45ed4cd99f64d1e14cad38ad9b58f269fb329365d51d9b0371d9cb6fb525859",
@@ -5227,6 +5651,7 @@
       "98bcebe3eb7cc8f0546ce922f6fd24cc12ab61408761b3eca3a553e04b79c519"
     ],
     "scripts/widget-palettes.json": [
+      "66b6353734646f226b10b4cc05bb493943e22cfab1c38906c5f1c1f76b61bac6",
       "73eba85ce4a59c3335bd60b57f942733115d43af08c7de42a9b8a8d04ca5b23b"
     ],
     "scripts/wireguard-toggle.sh": [
@@ -7170,6 +7595,1131 @@
       "529817435aec4873350e1ca594611f972d0ef2a9a519ccea5470078714a86fd1",
       "c15974f0f5d4d0b753740ea554c311dabaefb878528e1fab4ccbef492a067483",
       "d88a3cd34eb9b5a51e78e5ae18f7fbe2579630aa7f05c56c62989e6fa58cd703"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/all-resize": [
+      "link:move"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/all-scroll": [
+      "link:move"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/arrow": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bd_double_arrow": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_left_corner": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_right_corner": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/bottom_side": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cell": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/closedhand": [
+      "link:grabbing"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/col-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/cross_reverse": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/crosshair": [
+      "66713c8229eb577c09da0d5ab75d231588dd25912ed6e9a4e4e0b47ccc19a0eb"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/default": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/diamond_cross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/dnd-move": [
+      "link:move"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/dnd-no-drop": [
+      "link:not-allowed"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/e-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ew-resize": [
+      "f4c32afc1db633e4ca53e5aca12face7abf4e36090fa2f05cd582b9f47681635"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/fd_double_arrow": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/fleur": [
+      "link:move"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/grab": [
+      "8a6f47a381339e66cea10943efdc5f7c379c0c319ba60f583c12fe2c0e3c70aa"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/grabbing": [
+      "f174dc23020a7b7432a6ee7ca04ee2d57b557ab76e954bff4c891f0dd47ae609"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/hand1": [
+      "link:hand2"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/hand2": [
+      "1adc0a708c9e074029be960591e6a28ae82cf377c3134ceefda7d539ea792aac"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_ptr": [
+      "1b00abb947a9e4f3d909906a9a974f0b380e869911f58181312342d1b0b049f4"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_ptr_watch": [
+      "link:progress"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/left_side": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/move": [
+      "242131cd5a03a0eef687c52dee9960f2b7160b82014a8b0489b365d38e22a474"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/n-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ne-resize": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nesw-resize": [
+      "d961a773010763053dd980ab5275172da6b4b7e9945574145db233d55c16f691"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/no-drop": [
+      "link:not-allowed"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/not-allowed": [
+      "15654bde3a6e0d1b538492ad058556748a1ce94205779c1b341c8d905720c0d0"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/ns-resize": [
+      "612f09a0d0891d31a558f0144c131830af0c03d10752ba2a54041b48cb95b04c"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nw-resize": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/nwse-resize": [
+      "90b4120a58a897bff71a1ca7f101a3b272dfd4b8b5dd9dd54f878ce0d8663573"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/openhand": [
+      "link:grab"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/pointer": [
+      "link:hand2"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/progress": [
+      "3db350ba004385f9bbad72086321504433c6a57c6e1e71b62ea182c30afbbe69"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/right_side": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/row-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/s-resize": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sb_h_double_arrow": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sb_v_double_arrow": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/se-resize": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/sw-resize": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/tcross": [
+      "link:crosshair"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/text": [
+      "link:xterm"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_left_arrow": [
+      "link:left_ptr"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_left_corner": [
+      "link:nwse-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_right_corner": [
+      "link:nesw-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/top_side": [
+      "link:ns-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/w-resize": [
+      "link:ew-resize"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/wait": [
+      "6ffde1834c74cb9b96480c243f94dd9a87a86fb7639a520374c453adca44a6d5"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/watch": [
+      "link:wait"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/cursors/xterm": [
+      "bb1553eef23265443e079f62417bf492975d2365f1cd9fd9e65970ed28de0f48"
+    ],
+    "themes/swirldesk-flightdeck/cursors/SwirlDesk-Flightdeck-Cursors/index.theme": [
+      "36c19abcf6e3f517f26702e60da142b34f1cda8147eedb0515de8e9fde8e3a43"
+    ],
+    "themes/swirldesk-flightdeck/dunst/dunstrc": [
+      "0944c2dc734055087a009eb799ba6d9c40e2861731912f1c899c5d41d27e9982"
+    ],
+    "themes/swirldesk-flightdeck/fastfetch/config.jsonc": [
+      "c74e7f231e17c7a28d0b1efcdd21620ce71773470d2809c69ed65846a9cf776f"
+    ],
+    "themes/swirldesk-flightdeck/fastfetch/plain.jsonc": [
+      "6facc9901782155a9441790f157b94be10435907927771ae3a53bcf5e8541d4f"
+    ],
+    "themes/swirldesk-flightdeck/fastfetch/wing.txt": [
+      "8c6e566c02ef869dbd079f3fd7b18c2692ff70a937d66f139f91b1caca2ebae2",
+      "e5db02ef5a68c83d00b43aeb054089cbd1d3069773562479b9081ea406ffcbf4"
+    ],
+    "themes/swirldesk-flightdeck/firefox/userChrome.css": [
+      "31e96e1d98f38aa067b623f89f2b872eed368238d917ba71035c8abaf988f77e"
+    ],
+    "themes/swirldesk-flightdeck/fuzzel/fuzzel.ini": [
+      "553f671726014fa489ada2dff2535c70c54b0d60e516cf410c0abb2f016c0d02"
+    ],
+    "themes/swirldesk-flightdeck/gtk/gtk-3.css": [
+      "689a033a40cf470a1234d5704663d1aea36a3f70c6f72c1d03d91ba4eb2a6369"
+    ],
+    "themes/swirldesk-flightdeck/gtk/gtk-4.css": [
+      "c7e0c9501e48b78f5ea48f98b84d52f2bca7b869551d16db1c2ab9b45cb2eb6e"
+    ],
+    "themes/swirldesk-flightdeck/gtk/settings.ini": [
+      "ec14703fcd0906caf990e732c39c6543ecd9e10bedaf403f1085a6259a073b1c"
+    ],
+    "themes/swirldesk-flightdeck/hypr/appearance.conf": [
+      "78b6314a2ce2f3c0fcf0c852bd63a0c54e26ec0d895130a3728fb02388e3a380",
+      "f0de9438c5393e7af50288254b71b0ddb401ea58f145cf463e3a0be14bc98b5a"
+    ],
+    "themes/swirldesk-flightdeck/hypr/colors.conf": [
+      "2c14c779bbff8db0c2da11b4af0c90b1218a2d2f76970dddda53309f4ac17899"
+    ],
+    "themes/swirldesk-flightdeck/hypr/cursor.conf": [
+      "a8fd3cb21fd4bae75e48d5c91a292dad2497cf41e930364eff9ab09dc681c267"
+    ],
+    "themes/swirldesk-flightdeck/hypr/gtk.conf": [
+      "60488dd5eff865a9741dbb9d15886655e702362142b5924ba206255f433d6b1e"
+    ],
+    "themes/swirldesk-flightdeck/hyprlock/hyprlock.conf": [
+      "d1f729dae5c3510b55551e4a0a1b38605402443b33e7beaa7ac0a64b05246889"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/index.theme": [
+      "152ea5db8785361b6d298495bbaa4b479ca279519f91576248f3f36cda0f39f4",
+      "d156f9d058e4f9e89c57307678ddccefa52109fd6b67f391573968bf071ce7a8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-edit.svg": [
+      "7da513d740adb4957249ed5aee436a5eb2f1b16a2da63f72d6cacde2f64f6d46"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-new.svg": [
+      "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-save-as.svg": [
+      "be687f3711570e2fce388f367cb6e43287f011662b94697f1f768122218c4745"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/document-save.svg": [
+      "0f228439975d7b8f1c56b20bd335609c2c58e19874fe2ef0a84b244115495365"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-copy.svg": [
+      "3554317f868b3137321133e02b667db4ebd346d2db377b4520c718a23a1396a9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-delete.svg": [
+      "6dc353728f1667b8836581008fbd6ade0c3a2d6d8c221447707a5ac09d7709b2"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-find.svg": [
+      "9ab440807669b7848ebf83895fad62df87f3d6e1c3ac3f35c54df4e87ad825ee"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/edit-paste.svg": [
+      "1c0655cf05e2b6c569cda4805a32bfa615790cd065426c0142851090713d10ba"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/insert-link.svg": [
+      "7d7a7c098672d9fc1876a2cf8e8d0bf0ffd65fd1e840d6c58c5989a442fe80e0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/tab-new.svg": [
+      "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/view-refresh.svg": [
+      "03395609667ba1a0e6030aaebac2fdc468d1d6a391d0446bb45cd9286083ee5c"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/window-close.svg": [
+      "362572282f8400f76e5bd2a32a66abff16e6251321c8bbf7deaf1f514f6550e1"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/actions/window-new.svg": [
+      "d2ec50acf6939881d3a9cef3d9af924f4645b3bb85bf550af3951a0e407546c5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Alacritty.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Bitwarden.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/FreeRDP.svg": [
+      "56030808d06978e568882ffee0826fe76d3891f2d38fd54484bc006c037fae7d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Nextcloud.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Signal.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/Thunar.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/applications-internet.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/bitwarden.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/blueman-device.svg": [
+      "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/blueman.svg": [
+      "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/bookmarks-organize.svg": [
+      "36ea793e4a55f20b896468cec80f5483aec41900d7ab9daefea2d91f7c78334b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/brave-browser.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/brave.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/btop.svg": [
+      "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/calendar.svg": [
+      "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/chromium-browser.svg": [
+      "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/chromium.svg": [
+      "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/code.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/codium.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.bitwarden.desktop.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.brave.Browser.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.mastermindzh.tidal-hifi.svg": [
+      "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.nextcloud.desktopclient.nextcloud.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/com.visualstudio.code.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/dev.zed.Zed.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/dialog-password.svg": [
+      "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/display-im7.q16.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/firefox-esr.svg": [
+      "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/firefox.svg": [
+      "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/foot.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/footclient.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/fuzzel.svg": [
+      "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/get-hot-new-stuff.svg": [
+      "be687f3711570e2fce388f367cb6e43287f011662b94697f1f768122218c4745"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/gimp.svg": [
+      "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/google-chrome.svg": [
+      "cce7586e1176e3ee9b86bba7fc1a7c00d5defb432138f7810d89fed2e9e6b5e8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/gvim.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/htop.svg": [
+      "0ea24c863123eadd592c0fdf6bb0414b14fdc43b83897afd0b818df8df0250e0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/info.mumble.Mumble.svg": [
+      "362501f1891240268c8dc37bdfcb424e4c2d83b7fa7d08a3b0b609028aa003a9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-clion.svg": [
+      "59d42ae03bc9efc4d51a96f6cbc94ed6e9a443c670f93c7cbcba60685e6ea2d0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-phpstorm.svg": [
+      "a4e0127cfd6c0de98cca60cfd1871f57a145d6af56fa72760fb9cc1fa838a845"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-pycharm.svg": [
+      "fdd99a3036baf57c21f636b992f4a78e051f8bd2572550aceb3f4a66fea2164d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-rider.svg": [
+      "2be4514f6a5e0f177971c8efda20865a02e1482739f24aeb143d0e9cefc04a9b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/jetbrains-toolbox.svg": [
+      "2db8dd3f9ca2098a06bdfdde78e490c8d208a6c27c19675fb0e9e4ab657128f3"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kitty.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kmymoney.svg": [
+      "0a95dc8567e1d6caac1e4cd1fa4b296a4233e083f49a32eecb6a2ef44d00f4ee"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/kwalletmanager.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-base.svg": [
+      "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-calc.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-draw.svg": [
+      "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-impress.svg": [
+      "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-math.svg": [
+      "3201c38a811398affcd635585680ca4846d789f599cc3ec99b2bf1e8e8470799"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-startcenter.svg": [
+      "8d8531b3e58c9ac255778749a30da7eea91aa044c5401f53987147b97ed9d774"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/libreoffice-writer.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/lynis.svg": [
+      "7a37123f3d88c12bf632fda52710b8d2ac916f6397062ef63509ff8a16557e50"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/map-globe.svg": [
+      "6de8ad2064528c15b6f9ea994a646f7c64459682002afc2fc99a893999c9edda"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-brave.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-browser.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-chat.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-cloud.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-files.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-firefox.svg": [
+      "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-terminal.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/matrix-vault.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mini.xterm.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mpv.svg": [
+      "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/multimedia-player.svg": [
+      "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/multimedia-volume-control.svg": [
+      "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/mumble.svg": [
+      "362501f1891240268c8dc37bdfcb424e4c2d83b7fa7d08a3b0b609028aa003a9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/nextcloud.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/nwg-displays.svg": [
+      "e9e31ea457ce19e71f13bf55a0d0a22d01ecf39e27e345ed6a8619a5a070e6dd"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/obsidian.svg": [
+      "03713be89136ad461fe4275b6a1ff2d92c6cf821f052642c0627652355133e86"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/office-calendar.svg": [
+      "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/onlinequoteseditor5.svg": [
+      "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/onlyoffice-desktopeditors.svg": [
+      "8d8531b3e58c9ac255778749a30da7eea91aa044c5401f53987147b97ed9d774"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Calendar.svg": [
+      "e6c249aed373686713ec9c86e1360dbb3d3837f4283879d833923048b3f287bc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.FileRoller.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Nautilus.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Settings.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.SystemMonitor.svg": [
+      "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Terminal.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.Yelp.svg": [
+      "4d0b7e680251b8f7e91b0d5d8b0d3c4de07effea3fb9656a423d7080ac9b38de"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.gnome.seahorse.Application.svg": [
+      "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.dolphin.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.konsole.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.plasma-systemmonitor.svg": [
+      "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.spectacle.svg": [
+      "5eeeb30e59f623ffae61eb145aa4bf505e92a3214ccabcd7c898c70d340517aa"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.kde.systemsettings.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.mozilla.Thunderbird.svg": [
+      "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.mozilla.firefox.svg": [
+      "13a203a90012c9cedd834a3c0839932f5a04595badaccf46ac0b6dad555b9c48"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.pulseaudio.pavucontrol.svg": [
+      "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.pwmt.zathura.svg": [
+      "42b9d85d0f7dbf33f8305573b3913f6328de1fd47db1d1482e44b85952bc45ff"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.signal.Signal.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.videolan.VLC.svg": [
+      "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.wireshark.Wireshark.svg": [
+      "0ea24c863123eadd592c0fdf6bb0414b14fdc43b83897afd0b818df8df0250e0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.filemanager.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.mailreader.svg": [
+      "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.accessibility.svg": [
+      "a719ca9fed868b2aab3db966454aff9e9f573488c21a3d3b6978b3f2b095c8d4"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.appearance.svg": [
+      "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.color.svg": [
+      "64583ebce0d2bf8c85d30b51823f56047bf5b54f38ed535503a258c2aa964b51"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.default-applications.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.display.svg": [
+      "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.editor.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.keyboard.svg": [
+      "93dda8803cf683d1156fc329745901ca1ca7e4cb8a4c0e55ac3f06fb8fd8d051"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.manager.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.settings.mouse.svg": [
+      "ea05ebcfb79d3d1b67a2170d6d8bc1dba789dc69f83692233c60ff4f4269d7e0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.terminalemulator.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.thunar.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.volman.svg": [
+      "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/org.xfce.webbrowser.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/pavucontrol.svg": [
+      "d27bf621cbdc93853594c7bc4229f22f4a7d06fba443e263479060c38b52afff"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/pcmanfm.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-display-randr.svg": [
+      "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-theme-global.svg": [
+      "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-theme.svg": [
+      "b13d4111f133d0bd448203b5f38849dbf25099b380d99c606c3e6701bbff8947"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-desktop-user-password.svg": [
+      "03ce174214015d8d45bb2737ad3b59d8bb7e66175794691b70082d22e421ac53"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-network.svg": [
+      "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-power-management.svg": [
+      "77bfabf0f30ba4c419326ed4bff475090991b1c110106b624d38b278b5838f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system-users.svg": [
+      "c7a90cf851f5999eebda9ecd58b405039fc42e9ee9b6e6778f62dc071042d6e5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/preferences-system.svg": [
+      "e4fba34e1fb9f90f2d6e15edebbefcfc0fcfae535c76344cb3a9257d771ff520"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/printer.svg": [
+      "2aecd59713897fb426d07204d4795001000c159612b6b166f9f73f17e31558e9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/qemu.svg": [
+      "e3d8729857908fcb905018d6b9986d3a90514197b142fdca70cf5817cb654e42"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/rofi.svg": [
+      "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/security-medium.svg": [
+      "7a37123f3d88c12bf632fda52710b8d2ac916f6397062ef63509ff8a16557e50"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/signal-desktop.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/signal.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/sone.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/spectacle.svg": [
+      "5eeeb30e59f623ffae61eb145aa4bf505e92a3214ccabcd7c898c70d340517aa"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/steam.svg": [
+      "7ff615bd7adfa9862c09b02abc0797fe0e88cfc69b96c44ad1db854245b8322c"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/swayimg.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/swirldesk-flightdeck.svg": [
+      "bc95a6f7b16e97baa5f51e31691e35c63af3e02b78883deca6c25d0a7e270801",
+      "d725d6e71e30f9341ae4eb497ca22c27abc5ad6b4fec32d1d1fb4ce065a187c8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-file-manager.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-run.svg": [
+      "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-search.svg": [
+      "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/system-shutdown.svg": [
+      "77bfabf0f30ba4c419326ed4bff475090991b1c110106b624d38b278b5838f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/thunar.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/thunderbird.svg": [
+      "39c2fdbf6fce596ad216690a3c510d5f2f6defe436e6518e7676af69419a285a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/tidal.svg": [
+      "ab17432cb3fb26aba8b984fe3a906fb1233d411305265814d99e04e54fc04537"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/utilities-system-monitor.svg": [
+      "725458ace42b9c6ee07bc7c55c5d90fb1f1eb98d95cfdb1cbf6521e4127b2de5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/utilities-terminal.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/vim.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/virt-manager.svg": [
+      "e3d8729857908fcb905018d6b9986d3a90514197b142fdca70cf5817cb654e42"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/virt-viewer.svg": [
+      "56030808d06978e568882ffee0826fe76d3891f2d38fd54484bc006c037fae7d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/vlc.svg": [
+      "a993d60338a366555b1210aafdb1ebcf78c055469dcf52c9817f8843ad452516"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/web-browser.svg": [
+      "a9ffd92ad7de2bd33dbdbc0262dea216883f8c8c810fad35665e745ccf916267"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/xarchiver.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/xterm.svg": [
+      "3326b072e0521992cf728366dde34e7805709a879162fb3a0e68f6b5254cbd59"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/apps/yad.svg": [
+      "d3e62ce58320e1903e407f4d8b7c2f905f50220b05386e9003f18c0f24417720"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/audio-card.svg": [
+      "479f67089bc3bac1ef7b41eaf44e3b36dbe6560af85b6e7c4b83565ea6b203a7"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/audio-headphones.svg": [
+      "1366d346c40657df2f4aa5a9f206168c385705dbaf9d542f8a037e6b9ed7aa66"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/bluetooth.svg": [
+      "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/computer.svg": [
+      "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk-solidstate.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk-system.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-harddisk.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-removable-media-usb.svg": [
+      "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/drive-removable-media.svg": [
+      "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/media-flash-usb.svg": [
+      "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/media-flash.svg": [
+      "569d7a88ef40e2a9a62c12773d7a04c668f08563628e56a98b2f26aae7dfc028"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/devices/video-display.svg": [
+      "e03073523daa624db84c8924ad57a853188ca8d99674a54a88104c8927b9e512"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-gzip.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-javascript.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-json.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-msword.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-octet-stream.svg": [
+      "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-pdf.svg": [
+      "42b9d85d0f7dbf33f8305573b3913f6328de1fd47db1d1482e44b85952bc45ff"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.ms-excel.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.ms-powerpoint.svg": [
+      "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.presentation.svg": [
+      "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.spreadsheet.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.oasis.opendocument.text.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.presentationml.presentation.svg": [
+      "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.spreadsheetml.sheet.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.openxmlformats-officedocument.wordprocessingml.document.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-vnd.sqlite3.svg": [
+      "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-7z-compressed.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-cd-image.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-compressed-tar.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-generic.svg": [
+      "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-gzip.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-iso9660-image.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-rar.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-raw-disk-image.svg": [
+      "585eac8589aea6a4bff55ccf30ad08f4812fa1fe1b60ad8f8429a147b950398b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-scientific.svg": [
+      "2de4228838d162f1a71c719b249fb36030c9edf520d7020f9df2e1cc5b9f86a5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-sqlite3.svg": [
+      "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-tar.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-x-xz.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-xml.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-yaml.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/application-zip.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-flac.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-mpeg.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-ogg.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-x-generic.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/audio-x-wav.svg": [
+      "0a40de9c83a51eb623ac07943301161ec612b7ad2987a634eae15de9186b8f78"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-gif.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-jpeg.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-png.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-svg+xml.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-webp.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/image-x-generic.svg": [
+      "f3b15c52335f7ffdf2e3ac481b9c6c186397cf399099c75ece55cb2602f6368e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/package-x-generic.svg": [
+      "891d7eb2be36400c01ff5f220aca5a7bcefe1336cd63b5008a8ad6ee9690f968"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-css.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-csv.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-html.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-markdown.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-plain.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-c++src.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-csrc.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-generic.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-java.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-php.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-python.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-script.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-shellscript.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/text-x-yaml.svg": [
+      "4bc1cbb1841095a6da51a14daccb36fde1d3b8fe6fccffc60b619eaf2afac704"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/unknown.svg": [
+      "41cd9a0501e8bae6224d546d36804e4e30f5266780f0a998358c633d7cf34f67"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-mp4.svg": [
+      "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-webm.svg": [
+      "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-x-generic.svg": [
+      "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/video-x-matroska.svg": [
+      "a390ee99f7943b3ec520fc70c9b77cad3c12201aeb439cfb6a1b9292152777a6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-database.svg": [
+      "f2f2377633ab80b8391f2790b131aeebeba7471247ea637266137d94f70d526d"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-document.svg": [
+      "32a1cadac022b99d2f9b8bc49de3f3889297b96b851d944a484f1bb29527a7dc"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-drawing.svg": [
+      "44fd3cd8019bc1b80161c95408c931f684114f7c175d90017c5e1ae6ab646f03"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-presentation.svg": [
+      "716bf0cb87124a90ca4a0b2a26e68ae3102c490fb227ff9e0f1d7ac0d14c6a35"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/mimetypes/x-office-spreadsheet.svg": [
+      "8e1dd6f9909491a62358ebaf5dc088013b824f4298140a727ba42f1ee3c24ba0"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-desktop.svg": [
+      "e3cdb80be0a5d41a087e291e27681227fedf6f100c09014883d765950c3b38d9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-documents.svg": [
+      "bd130899be49c28b11f0b01506b34a61c003c5615ea5b1bc7b4342b78701b52f"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-download.svg": [
+      "94af7301abb5e08920912b496aced51de7d24859c8c6c349d4d54aefeb470cec"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-downloads.svg": [
+      "94af7301abb5e08920912b496aced51de7d24859c8c6c349d4d54aefeb470cec"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-home.svg": [
+      "d7b3b580b2e75d3eca391edebae2b569e864f59bf5eeb8e8c89c73da6985c38a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-music.svg": [
+      "a1b421cd4ee6f86f36e079744e225cb14fff0c0c3cbc4d51717d1e24b9b39445"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-open.svg": [
+      "40e37f40e80e4e4cc97bca46386406bb0e928a45f684ed95dddb9cbfee44731e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-pictures.svg": [
+      "fc157570efcbc07a34a32f27caa9823e2adab8a9d1fa0ba9bce12d2b11e3a8b4"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-publicshare.svg": [
+      "357c23633a9e41f1b2f20b2be78f0e354b0b1394e7bdced8cc225a17dbf8f2ed"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-remote.svg": [
+      "543150a34c8daef8aac5c7eb2ed77e9155ccbd68043b51d77a63edc6b83624db"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-saved-search.svg": [
+      "9ab440807669b7848ebf83895fad62df87f3d6e1c3ac3f35c54df4e87ad825ee"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-templates.svg": [
+      "9d88dcf84a076ff92723985f21aa7d5e31b028f601fedf2acd12a3f724294ef7"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder-videos.svg": [
+      "87e1f16c9ff492b9160ff841537c1cb1f90dceebf97da9805b463a71bf722844"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/folder.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/inode-directory.svg": [
+      "c67b1928006b6fe3fc69232a00c2a575a6749a3843322d4b6847bb6b4a84ece5"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/network-server.svg": [
+      "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/network-workgroup.svg": [
+      "2d39e89de786b03b8f112966801c6518e5179dc0f480f7543bc3a7cfd94fb84e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-bookmarks.svg": [
+      "36ea793e4a55f20b896468cec80f5483aec41900d7ab9daefea2d91f7c78334b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-desktop.svg": [
+      "e3cdb80be0a5d41a087e291e27681227fedf6f100c09014883d765950c3b38d9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-home.svg": [
+      "d7b3b580b2e75d3eca391edebae2b569e864f59bf5eeb8e8c89c73da6985c38a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-trash-full.svg": [
+      "b4be7329bdf3ecc0d395e733975a4ead6b35d088c74c8ed0c18aa6c7ff0217a9"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/places/user-trash.svg": [
+      "6dc353728f1667b8836581008fbd6ade0c3a2d6d8c221447707a5ac09d7709b2"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/applications-system-symbolic.svg": [
+      "f842a0a64e596618ade8a3b6c60519b9c9717a71bfaa0934537cdc4b6abccc57"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/battery-good.svg": [
+      "20cdecdeac615027aa5f5594b1c36aa3ed021f7ec076e295a8900c058efc97e4"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/bitwarden-tray.svg": [
+      "f7b034326098838db0d6bf2ce3fcf5cb288542e35da4a3293983f119cb2649b6"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/bluetooth-active.svg": [
+      "b49efb13fca3e75ed8d18231ff6a4a93594bc9cbf124f15d7b3eff9d98283856"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/changes-prevent.svg": [
+      "d893f5906db19fb4a817807e8e8e4a9c4473ce1d6a769824feb862dc90e132e8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/dialog-information.svg": [
+      "f63be47827dff30ed8675c8aafd1ec8f15b478b9c3511e2f496a624a6ff71292"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/dialog-warning.svg": [
+      "88a4e720209cc45f3cbe0b07689dd83d7f218ab02fb699bd455179d76595ed1b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/emblem-default.svg": [
+      "1b2a6222b3a38eba04d3a2757bd05d593038d5add393f9937cfed24158e9f3db"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/mark-location-symbolic.svg": [
+      "719ebd3e60fc70aa53bbd02e85e9b590eb92182adf08f5c163cee8882dc9d36a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/network-wireless.svg": [
+      "fcc133a8e56128e586323d4834f192fb54129d9eadb679398c0373de49327f39"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nextcloud-ok.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nextcloud-tray.svg": [
+      "da262df3aefc06a0e155d8ecc2c1ff0d3a783d068262215b871361dc95bc5bbe"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wired-secure.svg": [
+      "c608fdca7ea50babb6c54fbfb7579c3fc18a6fefddbd2be2cb430f3396728d5a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wired.svg": [
+      "6e6650fd9723fce96e548cf5503e0bdccf466e5a12d60e70a3e2dca29e0578bf"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-device-wireless.svg": [
+      "adce0b5afa15a8856422f7af9185a32759cca1973eabc84a6306ac1abd9ebf80"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-no-connection.svg": [
+      "567b48284ae110fc5bf64463cce4cc93780bdc8da49cc8f8dad660e6d4e2fa8b"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-00-secure.svg": [
+      "fc7d7f1664475a310483797cbf59c2932a4e4cc965b108735f3ac0a6fd6997b1"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-00.svg": [
+      "64b25ca9d59bf050b1ece0766f495a399447a72c51b525d78543834140f77dbd"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-100-secure.svg": [
+      "d3cee7ddb3e508cebcdddc1dd7a93f0b4d791ae38a4dcbc4b42e58171703fccb"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-100.svg": [
+      "adce0b5afa15a8856422f7af9185a32759cca1973eabc84a6306ac1abd9ebf80"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-25-secure.svg": [
+      "3fc19d0d05d05e6fa44a7bfa8524603273e8ffa679fc0cd5f18f99151898e4bd"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-25.svg": [
+      "9350874cefd93484bffc19204077325ef1d8c3e3e5539e1114a83f3da2886289"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-50-secure.svg": [
+      "996bbcd024410783a082cbd062af92dd693ab017fa21c16dc54b77bc6e07be4e"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-50.svg": [
+      "c365ce9a5fe165127b948ce46031664a4e8069c58e107368242090541b1a4d8f"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-75-secure.svg": [
+      "501b9d9337c0907de86ea47f98a82feec62749f94e95e59834fd44ca101fa254"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/nm-signal-75.svg": [
+      "fa7717dd806c9f5b8a6ef170f3abc249f74a6aa2801502a3c595478ac71c200a"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/security-high.svg": [
+      "d893f5906db19fb4a817807e8e8e4a9c4473ce1d6a769824feb862dc90e132e8"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-desktop-tray.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-tray-icon.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/signal-tray.svg": [
+      "9644ed1ffc9f622c7ecb7a2ea9800940c0c40ad30459ee84b369f902f05d7781"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-chat.svg": [
+      "4d4dad490a9ab7e4250a9581ffd3082b055673aeff920c59c23e5e56c86c5bab"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-cloud.svg": [
+      "e6c0ede3c9b5d4b462f8013a035392e11aa6f407fe24f188a615f429e22ea133"
+    ],
+    "themes/swirldesk-flightdeck/icons/SwirlDesk-FLIGHTDECK/scalable/status/swirldesk-tray-shield.svg": [
+      "5a27d61c0d69e39358526c59d7a2d0c3514b9e2cdadb0105c2a1ace50b8274e8"
+    ],
+    "themes/swirldesk-flightdeck/kitty/kitty.conf": [
+      "42d41297058f61af061a1facbc18de8ef46f6fb7ef2048694a224bda5e4b7dac"
+    ],
+    "themes/swirldesk-flightdeck/qt/qt5.conf": [
+      "33aeb1de6cdf1e036b2405ed4a4b3255bd5117d0bb567ce0bad496dd5e6d882e"
+    ],
+    "themes/swirldesk-flightdeck/qt/qt6.conf": [
+      "e85dcfb009d296b9e95beb8f554cd17369d7c13dfeeb6396bef95c6378ae63ac"
+    ],
+    "themes/swirldesk-flightdeck/starship/starship.toml": [
+      "14a1eeed94d7d7639b5f4fd43d3fd65e1cef15217a65dc87b9162f7d26586e0f"
+    ],
+    "themes/swirldesk-flightdeck/theme.conf": [
+      "257ce001d5c4c6a5c765c8f356fe2eb9d7642ca1aac410e6a6986290c3c91b49"
+    ],
+    "themes/swirldesk-flightdeck/waybar/config": [
+      "04c945f64077db3316a482e31d8b72cf78b8721f66add9dce4dbb2cc96d4a100",
+      "b81cf81c84de6b3a9f75d758d1111ac9534dad18c1d72b1d9bc5edb31dd55711"
+    ],
+    "themes/swirldesk-flightdeck/waybar/style.css": [
+      "af7a410f0f927c467397e06b170613c632f4d934f315a660aa7d2ea2982037f9",
+      "dfada007a47a62dc7a66001eae4202a5d32e41901dd445b92c6578deef8e18e7"
     ],
     "themes/swirldesk-graphite/dunst/dunstrc": [
       "3ba68c6cdddd37aa164b0b3bedc968092a0a7dea7feb581c30a15cdfb5ab082e"
@@ -11680,17 +13230,23 @@
       "a0457a32c5b8172ddfa2ef3b461e36a0807fb3f2e6774bc46fd3fd05e000be8c"
     ],
     "tools/icon-builder/VERSION": [
-      "3468e2808311aeac59763743d0dba241a47cdfba114caca0ba7e3516ddff8fa9"
+      "3468e2808311aeac59763743d0dba241a47cdfba114caca0ba7e3516ddff8fa9",
+      "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed"
     ],
     "tools/icon-builder/build-integrated.py": [
       "505f94a06b91f722e27c58c6045710c0dff54591ad00f995c1d00dfed123f261",
+      "de4dd3d09cb3a039b736b58027fcf5f3ccc547539336f3a79358589af9e2759b",
       "f2fdc4954e531ddc45b67d10f595adfc79e9fe74d30c288ff177be05e1551dc1"
     ],
     "tools/icon-builder/build.py": [
-      "30ab459f78b4e9805a75433f0f87467e56fc8d2eaaf23bae9cce1204881f7498"
+      "30ab459f78b4e9805a75433f0f87467e56fc8d2eaaf23bae9cce1204881f7498",
+      "9792904e976db3bd23092314da26b7074e795926ef6da6ca954e835383d6cc9d"
     ],
     "tools/icon-builder/catalog.json": [
       "f274f0170dbd3f3583f00c1c30e7f36d274e47bfe20f01f85c039d7d957e6d6d"
+    ],
+    "tools/icon-builder/flightdeck_wing.py": [
+      "37e6c1879c8d2200cb00a105a09146de888d28f7cbe0f64ae5413df4d6f8f181"
     ],
     "tools/icon-builder/glyphs.py": [
       "2f4115d49f1c7826ba37efbf1366c0f66c9508063ac67dfe377ae8480179bb52"
@@ -11701,6 +13257,9 @@
     ],
     "tools/icon-builder/status-overlays.json": [
       "26e48de1bb0f92c4e9c27268c9ee99a2c8a2eec69b529e278c99b5c6c4fc69da"
+    ],
+    "wallpapers/Flightdeck/cruise-dawn.png": [
+      "e6a2f34608d44e19302ea6d208ee1ef6c4eed27e024bcd4437076e06b2f0d1d7"
     ],
     "wallpapers/Sandline/dune-horizon.jpg": [
       "2d752218a8c18a43add7d187383682ece2bf6b0210d5d9a2ff46ee61c2310126",
@@ -12126,5 +13685,5 @@
     "plasma/matrix/tray/StatusNotifierItem.qml",
     "plasma/matrix/tray/original-field-StatusNotifierItem.qml"
   ],
-  "version": "1.6.0"
+  "version": "1.7.0"
 }

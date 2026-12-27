@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""All six utility profiles, Waybar integration, control actions and data preservation."""
+"""All seven utility profiles, Waybar integration, control actions and data preservation."""
 import importlib.util
 import json
 import os
@@ -11,7 +11,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
-THEMES={'field':'FIELD','matrix':'MATRIX','debian':'DEBIAN','graphite':'GRAPHITE','sandline':'SANDLINE','tseries':'T-SERIES'}
+THEMES={'field':'FIELD','matrix':'MATRIX','debian':'DEBIAN','graphite':'GRAPHITE','sandline':'SANDLINE','tseries':'T-SERIES','flightdeck':'FLIGHTDECK'}
 
 def load(app):
     spec=importlib.util.spec_from_file_location(app,ROOT/'scripts'/f'sandline-{app}.py')
@@ -46,10 +46,16 @@ class Integration(unittest.TestCase):
             base=ROOT/'themes'/('swirldesk-'+t);c=json.loads((base/'waybar/config').read_text())
             groups=[c['modules-'+s] for s in ('left','center','right')]
             group=next(g for g in groups if 'hyprland/workspaces' in g);i=group.index('hyprland/workspaces')
-            self.assertEqual(group[i-2:i],['custom/music','custom/notes']);self.assertFalse(c['fixed-center'])
-            self.assertLessEqual(c['hyprland/window']['max-length'],22)
             css=(base/'waybar/style.css').read_text()
-            self.assertRegex(css,r'#custom-music,\s*#custom-notes\s*\{[^}]*min-width:')
+            if t=='flightdeck':
+                self.assertEqual(c['modules-left'][-2:],['custom/music','custom/notes'])
+                self.assertEqual(c['modules-center'],['hyprland/workspaces']);self.assertTrue(c['fixed-center'])
+                self.assertIn('image#flightdeck-wing',c['modules-left'])
+                self.assertIn('#image.flightdeck-wing',css)
+            else:
+                self.assertEqual(group[i-2:i],['custom/music','custom/notes']);self.assertFalse(c['fixed-center'])
+                self.assertLessEqual(c['hyprland/window']['max-length'],22)
+                self.assertRegex(css,r'#custom-music,\s*#custom-notes\s*\{[^}]*min-width:')
             rules=(base/'hypr/appearance.conf').read_text()
             for app,key in [('music','M'),('notes','N')]:
                 module='custom/'+app
@@ -59,11 +65,11 @@ class Integration(unittest.TestCase):
                 self.assertEqual(rules.count(f'bind = SUPER, {key}, exec, ~/.config/swirldesk/bin/swirl-{app}'),1)
 
     def test_wireguard(self):
-        for t in ('sandline','graphite','tseries','debian','matrix'):
+        for t in ('sandline','graphite','tseries','debian','matrix','flightdeck'):
             base=ROOT/'themes'/('swirldesk-'+t)/'waybar';c=json.loads((base/'config').read_text())
             self.assertEqual(c['modules-right'].count('custom/wireguard'),1)
             w=c['custom/wireguard'];self.assertIn('wg-status.sh',w['exec']);self.assertIn('wireguard-toggle.sh',w['on-click']);self.assertEqual(w['return-type'],'json')
-            if t in ('sandline','graphite','tseries'):
+            if t in ('sandline','graphite','tseries','flightdeck'):
                 self.assertEqual(c['modules-right'][c['modules-right'].index('network')+1],'custom/wireguard')
                 self.assertIn('#custom-wireguard.connected',(base/'style.css').read_text())
         self.assertIn('wireguard-toggle.sh',json.loads((ROOT/'themes/swirldesk-field/waybar/config').read_text())['custom/field-comms']['on-click-right'])

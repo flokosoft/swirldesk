@@ -18,7 +18,7 @@ fi
 if [ ! -f "$WALLPAPER" ]; then
     theme="$(cat "$ROOT/state/current_theme_name" 2>/dev/null || true)"
     case "$theme" in
-        swirldesk-debian|swirldesk-graphite|swirldesk-sandline|swirldesk-tseries)
+        swirldesk-debian|swirldesk-graphite|swirldesk-sandline|swirldesk-tseries|swirldesk-flightdeck)
             if [ -f "$ROOT/themes/$theme/theme.conf" ]; then
                 unset THEME_WALLPAPER
                 . "$ROOT/themes/$theme/theme.conf"

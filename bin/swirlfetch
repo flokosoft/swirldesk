@@ -17,6 +17,9 @@ if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-sandline 
     fi
     exec fastfetch --config "$fetchdir/config.jsonc" "$@"
 fi
+if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-flightdeck ]]; then
+    exec fastfetch --config "$ROOT/themes/swirldesk-flightdeck/fastfetch/config.jsonc" "$@"
+fi
 if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null) == swirldesk-tseries ]]; then
     fetchdir="$ROOT/themes/swirldesk-tseries/fastfetch"
     if [[ $# == 0 && -t 0 && -t 1 && -n ${KITTY_WINDOW_ID:-} && ${TERM:-} == xterm-kitty && -z ${TMUX:-}${STY:-}${SSH_CONNECTION:-} && -r "$fetchdir/industrial.png" && ${SWIRLDESK_FETCH_TEXT:-0} != 1 ]]; then

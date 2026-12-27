@@ -1,6 +1,6 @@
 # Unified icons
 
-Six themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE and T-SERIES. The public icon builder contains 276 portable base names per theme, three legacy MATRIX path duplicates, 14 named NM status glyphs per theme (one replaces a base name) and three tray glyphs per theme: 1,755 SVGs total.
+Seven themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE, T-SERIES and FLIGHTDECK. The public icon builder contains 276 portable base names per theme, three legacy MATRIX path duplicates, 14 named NM status glyphs per theme (one replaces a base name) and three tray glyphs per theme: 2,048 SVGs total, including the original FLIGHTDECK wing. Existing six icon trees are unchanged.
 
 Build into a new empty directory, never directly over an installation:
 

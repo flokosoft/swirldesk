@@ -31,3 +31,7 @@ FIELD: LOGIN; MATRIX: login theme; DEBIAN/GRAPHITE: SESSION login theme. All use
 ## 1.5.0-test.1 — T-SERIES
 
 1.5.0-test.1 adds auto:tseries/fixed:tseries (red VGA). The optional installer recognizes the previous exact wrapper, no restart.
+
+## 1.7.0 — FLIGHTDECK desktop
+
+FLIGHTDECK intentionally does not write the existing optional greetd preference on selection; no seventh greeter palette is installed. Other six greeter themes and any fixed preference stay as before.

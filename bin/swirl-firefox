@@ -10,7 +10,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-THEMES = {'swirldesk-' + n for n in ('field', 'matrix', 'debian', 'graphite', 'sandline', 'tseries')}
+THEMES = {'swirldesk-' + n for n in ('field', 'matrix', 'debian', 'graphite', 'sandline', 'tseries', 'flightdeck')}
 HOME = Path.home().resolve()
 ROOT = HOME / '.config/swirldesk'
 STATE = ROOT / 'state'

@@ -16,7 +16,8 @@ PALETTES={
  "DEBIAN": ("#151116","#30212b","#694054","#ff4f8b","#f4e8ef",7,1.65),
  "GRAPHITE": ("#1f2228","#303946","#495367","#7aa2f7","#dce0e8",6,1.65),
  "SANDLINE": ("#272825","#35352f","#78634b","#d2b48c","#e8e4da",5,1.65),
- "T-SERIES": ("#141516","#25272b","#55575b","#ff7777","#e6e6e6",2,1.65)
+ "T-SERIES": ("#141516","#25272b","#55575b","#ff7777","#e6e6e6",2,1.65),
+ "FLIGHTDECK": ("#161f2a","#263647","#506577","#55dde5","#ecf3f6",4,1.65)
 }
 CONTEXT={"apps":"Applications","places":"Places","devices":"Devices","mimetypes":"MimeTypes","actions":"Actions","status":"Status"}
 SAFE=re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.+@-]{0,179}$")
@@ -96,7 +97,7 @@ def make_gallery(path,names):
             items.append(f'<figure>{svg(theme,name,glyph)}<figcaption>{html.escape(label)}</figcaption></figure>')
         rows.append(f'<section id="{theme}" style="--bg:{bg};--fg:{fg};--accent:{accent}"><h2>{theme}</h2><div class="grid">'+"".join(items)+"</div></section>")
     nav=" ".join(f'<a href="#{t}">{t}</a>' for t in PALETTES)
-    path.write_text('<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SwirlDesk Icon Pilot</title><style>body{margin:0;background:#111;color:#ddd;font:14px system-ui}header{padding:24px}nav{display:flex;gap:12px;flex-wrap:wrap}a{color:#ddd}section{margin:12px;padding:20px;background:var(--bg);color:var(--fg);border:1px solid var(--accent);border-radius:8px}h2{color:var(--accent);margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:10px}figure{padding:10px 4px;margin:0;text-align:center;min-height:84px}svg{width:48px;height:48px}figcaption{overflow-wrap:anywhere;font-size:12px;line-height:1.4}</style><header><h1>SwirlDesk · Icon Pilot</h1><p>1.6.0-test.1 · generierte SVG-Vorschau · sechs Farbprofile</p><nav>'+nav+'</nav></header>'+"".join(rows)+'</html>',encoding="utf-8")
+    path.write_text('<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SwirlDesk Icon Pilot</title><style>body{margin:0;background:#111;color:#ddd;font:14px system-ui}header{padding:24px}nav{display:flex;gap:12px;flex-wrap:wrap}a{color:#ddd}section{margin:12px;padding:20px;background:var(--bg);color:var(--fg);border:1px solid var(--accent);border-radius:8px}h2{color:var(--accent);margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:10px}figure{padding:10px 4px;margin:0;text-align:center;min-height:84px}svg{width:48px;height:48px}figcaption{overflow-wrap:anywhere;font-size:12px;line-height:1.4}</style><header><h1>SwirlDesk · Icon Pilot</h1><p>1.7.0 · generierte SVG-Vorschau · sieben Farbprofile</p><nav>'+nav+'</nav></header>'+"".join(rows)+'</html>',encoding="utf-8")
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--dest",type=Path,default=HERE/"themes");p.add_argument("--gallery",type=Path,default=HERE/"preview.html")

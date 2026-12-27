@@ -53,8 +53,23 @@ for req in hypr/colors.conf hypr/appearance.conf hypr/cursor.conf hypr/gtk.conf 
     fi
 done
 
+# FLIGHTDECK pilot: do not replace personal desktop configs on selection.
+if [[ "$choice" == swirldesk-flightdeck || "$previous_theme" == swirldesk-flightdeck ]]; then
+    root="$HOME/.config/swirldesk"
+    for rel in waybar/config waybar/style.css fuzzel/fuzzel.ini dunst/dunstrc kitty/kitty.conf hypr/hyprlock.conf gtk-3.0/settings.ini gtk-3.0/gtk.css gtk-4.0/settings.ini gtk-4.0/gtk.css; do
+        dest="$HOME/.config/$rel"
+        if [[ -e "$dest" || -L "$dest" ]]; then
+            resolved=$(readlink -f -- "$dest" 2>/dev/null || true)
+            if [[ ! -L "$dest" || ( "$resolved" != "$root/themes/"* && "$resolved" != "$root/hypr/hyprlock.conf" ) ]]; then
+                notify-send 'SwirlDesk FLIGHTDECK' "Private Konfiguration bleibt geschützt: $rel" || true
+                exit 1
+            fi
+        fi
+    done
+fi
+
 # Register custom cursor before selecting it. Do not overwrite private icons.
-if [[ "$choice" == swirldesk-sandline || "$choice" == swirldesk-tseries ]]; then
+if [[ "$choice" == swirldesk-sandline || "$choice" == swirldesk-tseries || "$choice" == swirldesk-flightdeck ]]; then
     if ! "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" register "$choice"; then
         notify-send 'SwirlDesk' 'Theme-Cursor fehlt oder ist lokal angepasst' || true
         exit 1
@@ -69,7 +84,7 @@ mv -Tf "$tmp_link" "$CURRENT_THEME_LINK"
 echo "$choice" > "$STATE_DIR/current_theme_name"
 
 # Optional login theme: never request privileges or block desktop switching.
-if [ -f "$HOME/.config/swirldesk/scripts/greet-theme.py" ]; then
+if [ -f "$HOME/.config/swirldesk/scripts/greet-theme.py" ] && [ "$choice" != swirldesk-flightdeck ]; then
     python3 "$HOME/.config/swirldesk/scripts/greet-theme.py" sync >/dev/null 2>&1 || true
 fi
 
@@ -78,14 +93,16 @@ fetch_link="$HOME/.config/fastfetch/config.jsonc"
 fetch_default="$HOME/.config/swirldesk/fastfetch/config.jsonc"
 fetch_sandline="$THEMES_DIR/swirldesk-sandline/fastfetch/config.jsonc"
 fetch_tseries="$THEMES_DIR/swirldesk-tseries/fastfetch/config.jsonc"
+fetch_flightdeck="$THEMES_DIR/swirldesk-flightdeck/fastfetch/config.jsonc"
 fetch_target="$fetch_default"
 case "$choice" in
     swirldesk-sandline) fetch_target="$fetch_sandline" ;;
     swirldesk-tseries) fetch_target="$fetch_tseries" ;;
+    swirldesk-flightdeck) fetch_target="$fetch_flightdeck" ;;
 esac
 if [ -L "$fetch_link" ]; then
     fetch_current="$(readlink -f "$fetch_link")"
-    if [[ "$fetch_current" == "$fetch_default" || "$fetch_current" == "$fetch_sandline" || "$fetch_current" == "$fetch_tseries" || $(readlink -- "$fetch_link") == "$CURRENT_THEME_LINK/fastfetch/config.jsonc" ]]; then
+    if [[ "$fetch_current" == "$fetch_default" || "$fetch_current" == "$fetch_sandline" || "$fetch_current" == "$fetch_tseries" || "$fetch_current" == "$fetch_flightdeck" || $(readlink -- "$fetch_link") == "$CURRENT_THEME_LINK/fastfetch/config.jsonc" ]]; then
         ln -sfn "$fetch_target" "$fetch_link"
     fi
 elif [ ! -e "$fetch_link" ]; then
@@ -130,7 +147,7 @@ fi
 # Register selected overlay without deleting other themes or private icons.
 icon_theme="$(sed -n 's/^gtk-icon-theme-name=//p' "$selected/gtk/settings.ini" | head -n1)"
 icon_ready=1
-if [[ "$icon_theme" =~ ^SwirlDesk-(FIELD|MATRIX|DEBIAN|GRAPHITE|SANDLINE|T-SERIES)$ ]]; then
+if [[ "$icon_theme" =~ ^SwirlDesk-(FIELD|MATRIX|DEBIAN|GRAPHITE|SANDLINE|T-SERIES|FLIGHTDECK)$ ]]; then
     icon_source="$selected/icons/$icon_theme"
     icon_link="$HOME/.local/share/icons/$icon_theme"
     if [ ! -f "$icon_source/index.theme" ]; then
@@ -186,7 +203,7 @@ starship_managed=0
 if [ -L "$starship_link" ]; then
     starship_target=$(readlink -f -- "$starship_link")
     if [[ $(readlink -- "$starship_link") == "$CURRENT_THEME_LINK/starship/starship.toml" ]]; then starship_managed=1; fi
-    for t in field matrix sandline debian graphite tseries; do
+    for t in field matrix sandline debian graphite tseries flightdeck; do
         if [[ "$starship_target" == "$THEMES_DIR/swirldesk-$t/starship/starship.toml" ]]; then starship_managed=1; fi
     done
 fi
@@ -200,6 +217,18 @@ if [ -f "$selected/starship/starship.toml" ]; then
     fi
 elif [[ "$starship_managed" == 1 ]]; then
     rm -f -- "$starship_link"
+fi
+
+# FLIGHTDECK: remember the prior wallpaper without touching other profile state.
+if [[ "$choice" == swirldesk-flightdeck && "$previous_theme" != swirldesk-flightdeck ]]; then
+    if [[ -r "$STATE_DIR/current_wallpaper" ]]; then
+        prev_wall=$(cat "$STATE_DIR/current_wallpaper")
+        if [[ -f "$prev_wall" ]]; then
+            fd_tmp=$(mktemp "$STATE_DIR/.flightdeck-wall.XXXXXX") || exit 1
+            printf '%s\n%s\n' "$previous_theme" "$prev_wall" > "$fd_tmp"
+            mv -Tf -- "$fd_tmp" "$STATE_DIR/flightdeck_previous_wallpaper"
+        fi
+    fi
 fi
 
 # MATRIX wallpaper transition: keep the pre-MATRIX wallpaper for themes without a default.
@@ -255,6 +284,16 @@ if [ "$choice" = "swirldesk-field" ] && [ -x "$HOME/.config/swirldesk/scripts/fi
     "$HOME/.config/swirldesk/scripts/field-wallpaper-profile.sh" --quiet --apply "$profile" 2>/dev/null || true
 fi
 
+# Restore the exact previous choice when returning straight from FLIGHTDECK.
+if [[ "$previous_theme" == swirldesk-flightdeck && "$choice" != swirldesk-flightdeck && -f "$STATE_DIR/flightdeck_previous_wallpaper" ]]; then
+    mapfile -t fd_prev < "$STATE_DIR/flightdeck_previous_wallpaper"
+    if [[ "${fd_prev[0]:-}" == "$choice" && -f "${fd_prev[1]:-}" ]] && command -v swaybg >/dev/null 2>&1; then
+        pkill swaybg 2>/dev/null || true
+        swaybg -i "${fd_prev[1]}" -m fill &
+        printf '%s\n' "${fd_prev[1]}" > "$STATE_DIR/current_wallpaper"
+    fi
+fi
+
 # Cursor
 if [ -f "$selected/hypr/cursor.conf" ]; then
     if grep -q "XCURSOR_THEME" "$selected/hypr/cursor.conf"; then
@@ -279,7 +318,7 @@ fi
 
 hyprctl reload 2>/dev/null
 # Explicit runtime application after reload, including restoring the next theme.
-if [[ "$choice" == swirldesk-sandline || "$previous_theme" == swirldesk-sandline || "$choice" == swirldesk-tseries || "$previous_theme" == swirldesk-tseries ]]; then
+if [[ "$choice" == swirldesk-sandline || "$previous_theme" == swirldesk-sandline || "$choice" == swirldesk-tseries || "$previous_theme" == swirldesk-tseries || "$choice" == swirldesk-flightdeck || "$previous_theme" == swirldesk-flightdeck ]]; then
     if [[ -x "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" ]]; then
         "$HOME/.config/swirldesk/scripts/sandline-cursor.sh" apply >/dev/null 2>&1 || notify-send 'SwirlDesk' 'Cursor-Anwendung nicht bestätigt' || true
     fi

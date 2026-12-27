@@ -1,0 +1,56 @@
+{
+  "logo": {
+    "type": "file",
+    "color": {
+      "1": "38;2;85;221;229",
+      "2": "38;2;236;243;246",
+      "3": "38;2;145;223;121"
+    },
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 3
+    },
+    "source": "~/.config/swirldesk/themes/swirldesk-flightdeck/fastfetch/wing.txt"
+  },
+  "display": {
+    "separator": ": ",
+    "color": {
+      "keys": "38;2;140;232;238",
+      "title": "38;2;140;232;238",
+      "output": "38;2;236;243;246",
+      "separator": "38;2;168;190;205"
+    }
+  },
+  "modules": [
+    "title",
+    {
+      "type": "separator",
+      "string": "─"
+    },
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "host",
+      "key": "Model"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU"
+    },
+    {
+      "type": "memory",
+      "key": "RAM"
+    },
+    {
+      "type": "disk",
+      "key": "Disk"
+    }
+  ]
+}

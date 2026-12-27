@@ -1,3 +1,3 @@
-# Project state — 1.6.0 candidate
+# Project state — SwirlDesk 1.7.0
 
-Six selectable themes; unified icon and native tray mapping; all-theme Music and Notes access; optional Debian 13 amd64 Waybar 0.16.0 backport. The source candidate is distinct from a live desktop. See release notes and validation for tested scope. Further work: maintainer review, actual GitHub base reconciliation, public edition live validation, publication. Preserve local configurations and data.
+Seven selectable themes; accepted FLIGHTDECK design consolidated from the two private pilots. Public 1.6.0 is the baseline; no private artwork or local files copied. Waybar 0.16 optional package unchanged. Live acceptance is limited to maintainer-reported design on the previous pilots, not an exhaustive public release installation. Exact GitHub base verification and publication remain pending. See FLIGHTDECK.md and VALIDATION.md.

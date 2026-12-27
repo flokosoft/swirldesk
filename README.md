@@ -1,7 +1,8 @@
-# SwirlDesk 1.6.0
+# SwirlDesk 1.7.0
 
-A configurable Debian 13 / Hyprland desktop environment, with six coordinated themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE and T-SERIES.
+A configurable Debian 13 / Hyprland desktop environment, with seven coordinated themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE, T-SERIES and FLIGHTDECK.
 
+- FLIGHTDECK: aviation-inspired slate and cyan, original generated aircraft wallpaper, coordinated wing emblem, compact floating Control Center.
 - Unified application, folder, device and status icons in every theme.
 - Native Waybar tray, with theme-matched Signal, Nextcloud and Bitwarden symbols on Waybar 0.16.
 - Dynamic NetworkManager LAN/Wi-Fi status and consistent Waybar status colours.
@@ -32,7 +33,9 @@ Never overwrite a running installation with an archive. Unknown edits require a 
 
 ## Waybar
 
-Debian 13's Waybar 0.12.0 remains usable; it does not support the tray icon overrides. An optional separately built Debian 13 amd64 Waybar 0.16.0 package, with corresponding Debian source and build metadata, is supplied as release attachments. See [Waybar](docs/WAYBAR_BACKPORT.md). SwirlDesk does not install this package automatically or add testing/unstable binary repositories.
+Debian 13's Waybar 0.12.0 remains usable with its supported modules; FLIGHTDECK’s full tray styling is designed for Waybar 0.16; it does not support the tray icon overrides. An optional separately built Debian 13 amd64 Waybar 0.16.0 package, with corresponding Debian source and build metadata, is supplied as release attachments. See [Waybar](docs/WAYBAR_BACKPORT.md). SwirlDesk does not install this package automatically or add testing/unstable binary repositories.
+
+FLIGHTDECK is a desktop theme, not a simulator or an official aircraft-manufacturer product. Its greeter remains unchanged. Fully restart Firefox after a theme switch; existing registered, unmodified profile CSS is synchronized.
 
 ## Daily use
 
@@ -40,10 +43,10 @@ Debian 13's Waybar 0.12.0 remains usable; it does not support the tray icon over
 - Super+Space: Control Center.
 - Super+M: Music; Super+N: Notes & Tasks.
 - Click the adjacent Music and Notes buttons in Waybar; the workspace group remains central in MATRIX.
-- `swirlfetch`: original terminal artwork in SANDLINE and T-SERIES, text fallback elsewhere.
+- `swirlfetch`: original terminal artwork in SANDLINE, T-SERIES and FLIGHTDECK, text fallback elsewhere.
 - Super+Shift+E: ordered logout.
 
-[Installation and recovery](docs/INSTALLATION.md) · [Unified icons](docs/UNIFIED_ICONS.md) · [Notes](docs/SANDLINE_NOTES.md) · [Music](docs/SANDLINE_MUSIC.md) · [Monitors](docs/MONITORS.md) · [Firefox](docs/FIREFOX.md) · [Qt/cursor](docs/SANDLINE_DESIGN.md) · [Greeter](docs/GREET.md) · [Release notes](docs/RELEASE_NOTES.md)
+[FLIGHTDECK](docs/FLIGHTDECK.md) · [Installation and recovery](docs/INSTALLATION.md) · [Unified icons](docs/UNIFIED_ICONS.md) · [Notes](docs/SANDLINE_NOTES.md) · [Music](docs/SANDLINE_MUSIC.md) · [Monitors](docs/MONITORS.md) · [Firefox](docs/FIREFOX.md) · [Qt/cursor](docs/SANDLINE_DESIGN.md) · [Greeter](docs/GREET.md) · [Release notes](docs/RELEASE_NOTES.md)
 
 ## License
 

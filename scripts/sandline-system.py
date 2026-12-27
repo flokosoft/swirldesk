@@ -224,6 +224,16 @@ PROFILES = {
 }
 
 
+# FLIGHTDECK uses the existing monitor and sampler, with its own scoped palette.
+_flightdeck_colors = {'#141516': '#161f2a', '#e6e6e6': '#ecf3f6', '#ff7777': '#8ce8ee', '#b7b7ba': '#a8becd', '#1b1d20': '#202d3b', '#414348': '#506577', '#2b2d31': '#2c3c4c', '#602529': '#274a56', '#8c252c': '#2b6774', '#ffffff': '#f8fcff', '#35373b': '#354756', '#d32f2f': '#55dde5', '#55575b': '#506577', '#a52830': '#327788'}
+_flightdeck_css = TSERIES_CSS.replace('tseries-system', 'flightdeck-system')
+import re as _flightdeck_re
+_flightdeck_css = _flightdeck_re.sub(r'#[0-9a-f]{6}\b', lambda m: _flightdeck_colors.get(m.group(0), m.group(0)), _flightdeck_css)
+PROFILES['swirldesk-flightdeck'] = dict(name='FLIGHTDECK', brand='SYSTEM',
+    css=_flightdeck_css, style='flightdeck-system', app_id='de.swirldesk.FlightdeckSystem',
+    grid=(.31,.40,.47), cpu=(.33,.87,.90), ram=(.57,.87,.47),
+    rx=(.55,.72,.88), tx=(.86,.53,.76))
+
 def system_profile(theme):
     return PROFILES.get(theme)
 
@@ -236,7 +246,7 @@ def main():
     theme = read(ROOT/'state/current_theme_name')
     profile = system_profile(theme)
     if profile is None:
-        print('Systemmonitor ist nur in SANDLINE und T-SERIES verfügbar.',file=sys.stderr);return 1
+        print('Systemmonitor ist für dieses Theme nicht verfügbar.',file=sys.stderr);return 1
     try:
         import gi
         gi.require_version('Gtk','3.0')

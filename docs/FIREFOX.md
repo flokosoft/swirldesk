@@ -20,3 +20,7 @@ Test actual ESR startup in the SSC sandbox; switch all five themes and restart F
 ## 1.5.0-test.1 — T-SERIES
 
 1.5.0-test.1 adds a sixth palette T-SERIES through the existing registered-profile CSS synchronization. No additional profile registration needed, restart Firefox.
+
+## 1.7.0 — FLIGHTDECK
+
+FLIGHTDECK uses the same registered-profile sync. Fully quit and reopen Firefox. If the old accent remains, run `~/.config/swirldesk/bin/swirl-firefox sync`; private or edited CSS is refused, not adopted automatically. No SSC configuration or browser prefs are changed.

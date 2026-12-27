@@ -14,7 +14,7 @@ if [[ $MODE == login ]]; then
     STATE="${XDG_STATE_HOME:-$HOME/.local/state}/swirldesk"
     mkdir -p "$STATE"
     # Reapply SANDLINE or T-SERIES cursor on a new session, without changing local env files.
-    if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null || true) =~ ^swirldesk-(sandline|tseries)$ ]]; then
+    if [[ $(cat "$ROOT/state/current_theme_name" 2>/dev/null || true) =~ ^swirldesk-(sandline|tseries|flightdeck)$ ]]; then
         if ! "$ROOT/scripts/sandline-cursor.sh" apply >>"$STATE/startup.log" 2>&1; then
             printf '[%s] Theme cursor activation failed (check links)\n' "$(date -Is)" >>"$STATE/startup.log"
         fi

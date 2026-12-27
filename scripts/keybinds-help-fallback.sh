@@ -15,6 +15,7 @@ fi
 theme="$(cat "$HOME/.config/swirldesk/state/current_theme_name" 2>/dev/null)"
 case "$theme" in
     swirldesk-tseries) widget_label=T-SERIES ;;
+    swirldesk-flightdeck) widget_label=FLIGHTDECK ;;
     swirldesk-field) widget_label=FIELD ;;
     swirldesk-matrix) widget_label=MATRIX ;;
     swirldesk-debian) widget_label=DEBIAN ;;
@@ -159,7 +160,7 @@ done < <(
     # Only advertise the theme-specific binding when its theme is active.
     root="$HOME/.config/swirldesk"
     case "$theme" in
-        swirldesk-field|swirldesk-matrix|swirldesk-debian|swirldesk-graphite|swirldesk-sandline|swirldesk-tseries)
+        swirldesk-field|swirldesk-matrix|swirldesk-debian|swirldesk-graphite|swirldesk-sandline|swirldesk-tseries|swirldesk-flightdeck)
             printf '\n'
             cat "$root/themes/$theme/hypr/appearance.conf" ;;
     esac

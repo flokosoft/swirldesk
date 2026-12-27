@@ -137,9 +137,9 @@ def links():
     for p in (t/'hypr/conf').glob('*.conf'): out[HOME/'.config/hypr/conf'/p.name]=p
     if (current/'fastfetch/config.jsonc').is_file(): out[HOME/'.config/fastfetch/config.jsonc']=current/'fastfetch/config.jsonc'
     out[HOME/'.zshrc']=t/'zsh/.zshrc'
-    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field'),('SwirlDesk-SANDLINE','swirldesk-sandline'),('SwirlDesk-DEBIAN','swirldesk-debian'),('SwirlDesk-GRAPHITE','swirldesk-graphite'),('SwirlDesk-T-SERIES','swirldesk-tseries')]:
+    for name,theme in [('SwirlDesk-MATRIX','swirldesk-matrix'),('SwirlDesk-FIELD','swirldesk-field'),('SwirlDesk-SANDLINE','swirldesk-sandline'),('SwirlDesk-DEBIAN','swirldesk-debian'),('SwirlDesk-GRAPHITE','swirldesk-graphite'),('SwirlDesk-T-SERIES','swirldesk-tseries'),('SwirlDesk-FLIGHTDECK','swirldesk-flightdeck')]:
         out[HOME/'.local/share/icons'/name]=t/'themes'/theme/'icons'/name
-    for theme,cursor in [('swirldesk-sandline','SwirlDesk-Sandline-Cursors'),('swirldesk-tseries','SwirlDesk-TSeries-Cursors')]:
+    for theme,cursor in [('swirldesk-sandline','SwirlDesk-Sandline-Cursors'),('swirldesk-tseries','SwirlDesk-TSeries-Cursors'),('swirldesk-flightdeck','SwirlDesk-Flightdeck-Cursors')]:
         out[HOME/'.local/share/icons'/cursor]=t/'themes'/theme/'cursors'/cursor
         out[HOME/'.icons'/cursor]=t/'themes'/theme/'cursors'/cursor
     return out
@@ -265,7 +265,7 @@ def main():
         if not src.exists(): print('WARN Quelle fehlt',src);continue
         if exists(dst):
             if dst.is_symlink() and dst.resolve()==src.resolve(): continue
-            if a.upgrade or dst.is_dir() or dst.is_symlink() or dst in (HOME/'.config/starship.toml', HOME/'.local/share/icons/SwirlDesk-Sandline-Cursors', HOME/'.icons/SwirlDesk-Sandline-Cursors', HOME/'.local/share/icons/SwirlDesk-TSeries-Cursors', HOME/'.icons/SwirlDesk-TSeries-Cursors'): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
+            if a.upgrade or dst.is_dir() or dst.is_symlink() or dst in (HOME/'.config/starship.toml', HOME/'.local/share/icons/SwirlDesk-Sandline-Cursors', HOME/'.icons/SwirlDesk-Sandline-Cursors', HOME/'.local/share/icons/SwirlDesk-TSeries-Cursors', HOME/'.icons/SwirlDesk-TSeries-Cursors', HOME/'.local/share/icons/SwirlDesk-FLIGHTDECK', HOME/'.local/share/icons/SwirlDesk-Flightdeck-Cursors', HOME/'.icons/SwirlDesk-Flightdeck-Cursors'): print('KEEP bestehende Verknüpfung/Konfiguration',dst);continue
             b=backup/'home'/dst.relative_to(HOME);b.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(dst,b);dst.unlink()
         dst.parent.mkdir(parents=True,exist_ok=True);dst.symlink_to(src)
     wall=HOME/'Bilder/Wallpapers';wall.mkdir(parents=True,exist_ok=True)

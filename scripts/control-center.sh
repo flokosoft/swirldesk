@@ -10,6 +10,9 @@ fi
 if [ "$THEME" = "swirldesk-matrix" ]; then
     exec bash "$ROOT/themes/swirldesk-matrix/control/open.sh"
 fi
+if [ "$THEME" = "swirldesk-flightdeck" ]; then
+    exec /usr/bin/python3 "$ROOT/scripts/flightdeck-control.py"
+fi
 if [ "$THEME" = "swirldesk-sandline" ] || [ "$THEME" = "swirldesk-tseries" ]; then
     exec "$ROOT/scripts/sandline-control-open.sh"
 fi

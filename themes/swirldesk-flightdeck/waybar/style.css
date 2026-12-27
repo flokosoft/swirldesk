@@ -1,0 +1,55 @@
+/* SwirlDesk FLIGHTDECK — cockpit slate, avionics cyan, live status green. */
+@define-color bg #161f2a;
+@define-color panel #202d3b;
+@define-color fg #ecf3f6;
+@define-color muted #a8becd;
+@define-color accent #55dde5;
+@define-color ok #91df79;
+@define-color caution #e6c17e;
+@define-color alert #ff8588;
+@define-color edge #506577;
+* {
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Noto Sans", sans-serif;
+    font-size: 12px;
+    min-height: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+window#waybar { background: @bg; color: @fg; border-bottom: 1px solid #354756; }
+tooltip { background: @panel; border: 1px solid @edge; border-radius: 6px; padding: 8px; }
+tooltip label { color: @fg; }
+#custom-appmenuicon { color: @fg; font-weight: 600; padding: 0 7px 0 12px; }
+#image.flightdeck-wing { padding: 0 13px 0 3px; border-right: 1px solid @edge; }
+#image.flightdeck-wing:hover { background: @panel; }
+#custom-music, #custom-notes { color: @fg; padding: 0 8px; }
+#custom-music { margin-left: 4px; }
+#custom-music:hover, #custom-notes:hover, #custom-appmenuicon:hover { color: @accent; background: @panel; }
+#workspaces { margin: 0 4px; padding: 0; }
+#workspaces button { color: @fg; background: transparent; padding: 0 7px; margin: 0 1px; border-bottom: 2px solid transparent; }
+#workspaces button.empty { color: #a8becd; }
+#workspaces button.active { color: @accent; font-weight: 600; border-bottom-color: @accent; }
+#workspaces button:hover { color: @accent; background: @panel; }
+#workspaces button.urgent { color: @alert; border-bottom-color: @alert; }
+#cpu, #memory, #network, #custom-wireguard, #custom-battery, #clock,
+#pulseaudio, #custom-notifications, #tray, #custom-exit {
+    background: transparent; color: @fg; padding: 0 6px; margin: 0;
+}
+#cpu { border-left: 1px solid @edge; padding-left: 10px; }
+#network { border-right: 1px solid @edge; padding-right: 10px; }
+#custom-battery { color: @ok; }
+#custom-battery.warning { color: @caution; }
+#custom-battery.critical { color: @alert; }
+#custom-battery.missing { color: @muted; }
+#custom-wireguard { color: @muted; }
+#custom-wireguard.connected, #custom-wireguard.active { color: @ok; }
+#custom-wireguard.disconnected, #custom-wireguard.inactive { color: @muted; }
+#clock { border-left: 1px solid @edge; border-right: 1px solid @edge; padding: 0 10px; }
+#network.disconnected, #network.disabled, #pulseaudio.muted { color: @caution; }
+#custom-notifications.paused { color: @caution; }
+#custom-notifications.offline { color: @muted; }
+#tray > .active { color: @accent; }
+#tray > .needs-attention { background: #593343; }
+#custom-exit { font-size: 15px; padding-right: 10px; }
+#cpu:hover, #memory:hover, #network:hover, #custom-wireguard:hover, #pulseaudio:hover, #custom-notifications:hover, #custom-exit:hover { color: @accent; }
