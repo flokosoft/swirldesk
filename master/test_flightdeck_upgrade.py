@@ -71,7 +71,7 @@ def upgrade(n):
             before=snap(r);assert 'DRY RUN' in run(h,ROOT/'master/install.py','--upgrade','--no-packages','--dry-run')
             assert snap(r)==before
             run(h,ROOT/'master/install.py','--upgrade','--no-packages')
-            assert (r/'VERSION').read_text().strip()=='1.7.0'
+            assert (r/'VERSION').read_text().strip()==(ROOT/'VERSION').read_text().strip()
             assert (s/'current_theme').resolve()==r/'themes'/t
             assert all(p.read_bytes()==data for p,data in old.items())
             assert all(snap(r/p)==data for p,data in prior_themes.items())

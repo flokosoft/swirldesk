@@ -235,3 +235,65 @@ scale:disabled { opacity: 0.55; }
 button:focus, checkbutton:focus check, radiobutton:focus radio, switch:focus, scale:focus slider { outline-color: #8ce8ee; }
 entry selection, textview text selection { background-color: #274a56; color: #ecf3f6; }
 row:selected { background-color: #263f4c; color: #ecf3f6; }
+
+/* 1.7.1-test.1: GTK3/Thunar popup surfaces and interactive states. */
+menu, .menu, .context-menu, popover, popover.background {
+    background-image: none;
+    background-color: @FLIGHTDECK_surface;
+    color: @FLIGHTDECK_text;
+    border-color: alpha(@FLIGHTDECK_coyote, 0.38);
+}
+menu menuitem, .menu menuitem, .context-menu menuitem, popover modelbutton {
+    background-image: none;
+    background-color: transparent;
+    color: @FLIGHTDECK_text;
+    box-shadow: none;
+}
+menu menuitem:hover, menu menuitem:selected, menu menuitem:active,
+menu menuitem:focus, .menu menuitem:hover, .menu menuitem:selected,
+.context-menu menuitem:hover, .context-menu menuitem:selected,
+popover modelbutton:hover, popover modelbutton:selected, popover modelbutton:focus {
+    background-image: none;
+    background-color: #274a56;
+    color: @FLIGHTDECK_khaki;
+    border-color: transparent;
+    box-shadow: none;
+}
+menu menuitem:disabled, .menu menuitem:disabled,
+.context-menu menuitem:disabled, popover modelbutton:disabled {
+    background-image: none;
+    background-color: transparent;
+    color: #8197a8;
+}
+menu menuitem arrow, menu menuitem accelerator {
+    color: @FLIGHTDECK_muted;
+}
+menu menuitem:hover arrow, menu menuitem:selected arrow,
+menu menuitem:hover accelerator, menu menuitem:selected accelerator {
+    color: @FLIGHTDECK_khaki;
+}
+menu separator, .menu separator, popover separator {
+    background-image: none;
+    background-color: alpha(@FLIGHTDECK_coyote, 0.20);
+}
+menu menuitem check, menu menuitem radio,
+popover modelbutton check, popover modelbutton radio {
+    background-image: none;
+    background-color: transparent;
+    color: @FLIGHTDECK_muted;
+    border-color: @FLIGHTDECK_ranger;
+    box-shadow: none;
+}
+menu menuitem check:checked, menu menuitem check:indeterminate,
+menu menuitem radio:checked, popover modelbutton check:checked,
+popover modelbutton radio:checked {
+    background-image: none;
+    background-color: @FLIGHTDECK_khaki;
+    border-color: @FLIGHTDECK_khaki;
+    color: #101923;
+}
+menu menuitem check:disabled, menu menuitem radio:disabled,
+popover modelbutton check:disabled, popover modelbutton radio:disabled {
+    color: #8197a8;
+    border-color: #597184;
+}

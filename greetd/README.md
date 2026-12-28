@@ -1,6 +1,6 @@
-# 1.2.0 optional themed migration
+# Optional themed migration (1.7.1)
 
-For an already installed FIELD greeter, use `scripts/greet-theme-install.sh check|install|restore` and see `docs/GREET.md`. The original instructions below apply to the legacy FIELD setup only.
+For an already installed FIELD greeter, use `scripts/greet-theme-install.sh check|install|rollback-flightdeck|restore` and see `docs/GREET.md`. The original instructions below apply to the legacy FIELD setup only.
 
 # SwirlDesk FIELD // GREET
 

@@ -33,7 +33,7 @@ Upgrade: separate extracted source, normal user, `./bin/swirldesk-doctor --sourc
 
 ---
 
-# SwirlDesk 1.7.0 — Installation, upgrade and recovery
+# SwirlDesk 1.7.1 — Installation, upgrade and recovery
 
 Run the central installer as the desktop user, not sudo, from a separate clean checkout or extracted archive. Never copy release files directly over the running tree. Back up your installed tree and personal configurations separately and privately. The installer uses sudo only for optional package operations.
 
@@ -58,7 +58,7 @@ Run the third command only after a conflict-free dry run. The accepted FLIGHTDEC
 
 ## Optional login theme
 
-Existing supported FIELD greetd installations can be migrated separately using `~/.config/swirldesk/scripts/greet-theme-install.sh check` and, if supported, `install`. See GREET.md for scope and rollback. Do not rerun this system migration if already working. No PAM changes or automatic greetd restart.
+Existing supported FIELD greetd installations can be migrated separately using `~/.config/swirldesk/scripts/greet-theme-install.sh check` and, if supported, `install`. See GREET.md for scope and rollback. For 1.7.0 users who want the new FLIGHTDECK login palette, run the explicit check/install once after the desktop upgrade. If the seven-theme greeter is already working (including the accepted HF1), no system migration is needed. No PAM changes or automatic greetd restart. For Thunar, close and reopen after file operations finish; if the GTK process still runs, quit it before reopening.
 
 ## Personal backup and recovery
 

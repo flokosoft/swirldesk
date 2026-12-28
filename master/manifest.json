@@ -17,8 +17,8 @@
     "FIELD-v1.1.txt": "17f416a247fd7bc47ec3bca8308d58157a15f8f81de0ab29839a81ab62d87ab0",
     "FIELD-v1.2.txt": "2267ec4a0d53b7c5e3932599a45aaac6a03c61a999d432bf0be09bff7d159867",
     "LICENSE": "2af0f45a8910d964122c734246752108987c54d96198c57ec7d01a8342bb1b10",
-    "README.md": "0b5624ae7fce8663b80ff46f2cb64c6e9a49d8b605598bc1631348263eeeb0bb",
-    "VERSION": "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed",
+    "README.md": "78a1fad82f5e8abd3cd3037afc3bc5b94661e078379df6497924f37aecb3f9cf",
+    "VERSION": "249182a01164b81a5f7af87e5c5cdbd3344a80a7a66dfca624cecfb1501b2420",
     "addons/kvm_windows11/README.md": "1c022b23b6784b03d67818ba1330389aa655a3d7854f5a5798af3737fcc77170",
     "addons/kvm_windows11/config.example": "25d1a84c2b669496764c0ee009f5f68b721e0ef5fa052a4365963768a0dbba4c",
     "addons/kvm_windows11/install.sh": "56179b2587a50ddd327bbada397827f3bc21d59e11ae53e6f3b06a7f99e5415c",
@@ -44,21 +44,21 @@
     "bin/swirldesk-session": "30ac65cfc01229b6ffe27d5fe075be0996cb2c277c7d61dcec26881debc8321b",
     "bin/swirlfetch": "68e1e57a8f21e42668b9627fd825ff2576d8340e661dcb9165cbf9de56467f81",
     "docs/ASSET_REVIEW.md": "417b219e4ab9ce02b7902478c88e557a31482584081be05052c7c540e26901fd",
-    "docs/CHANGELOG.md": "aa7359efb472742e730f18024f9f98aa29a6d0d6e445e0fd7ebc72dc8e12c555",
+    "docs/CHANGELOG.md": "c14aa5ef5771806ecd577c123e530141c670db585904ca7feb4778269a7f6f56",
     "docs/DECISIONS.md": "2fb0937e22f601b4cb15db777815499752ed41018006e872c575a8249fc9a13e",
     "docs/DEVELOPMENT.md": "f7d80f88f130c6d15f444e7aace8a7d1ff8f43c3ef025325de0522dfc1fbbd54",
     "docs/FIREFOX.md": "6b48f7590b3f2779cac85f511a542337b6b4e4a53eaf99131811234ec3f302b2",
-    "docs/FLIGHTDECK.md": "f20fcd0bd203340acd8e7687e101d67c82ca057eb5c1484cca73ca3e88fe74c5",
-    "docs/GITHUB_RELEASE_NOTES.md": "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
-    "docs/GREET.md": "d276547c2daadf1e50926cbe1d663389ccc3043ef4d358d1bd32abc414e12257",
+    "docs/FLIGHTDECK.md": "629884424f51cb843c021910cafb4e0e560478bb2f68e0105a72262d4d172063",
+    "docs/GITHUB_RELEASE_NOTES.md": "d2650499d11300b4d46db56f75639d07d2e62df3de410b47bde147090b8a5364",
+    "docs/GREET.md": "ecbf06c1d80786b1dfab1fb1a56bf6203bbaa65db30a5f08a6095a6086a91051",
     "docs/HANDOFF.md": "f258c6b74bb6de899be8a2f1a4b674dcd4c14d78627adea57210905d89e2a039",
     "docs/HYPRLAND_ONLY.md": "436873d13f159941f58d351f43b4ce6cb6848de1dde0d6f7dac30a3fcd4a071b",
-    "docs/INSTALLATION.md": "b863a4357f900ab13067977240c86e3fc31a92a8de6311771bd948d9f1eb3ec3",
+    "docs/INSTALLATION.md": "c6fd7ff58033bf425350f22f0eff4bb5eecafc7768a4337b36036b5b7c90643f",
     "docs/MONITORS.md": "319cb99c1c06bff3b12d18ab606b06472bcecfaf7c4eb11d2628e0c610f65f71",
-    "docs/PROJECT_STATE.md": "1ab7af039aabc73b881a9facc94b2d04414f7d4b42ad13aaf213ff06d778d586",
+    "docs/PROJECT_STATE.md": "7b2a52f29e7d0e44232719fe79eabc3a37b1517ce03ee4044a995e9d160602b0",
     "docs/PUBLICATION.md": "e45bf2a48898ac0b9f69a00a0a12060834e8238ad0b06c43cfd1385d2bb6536a",
     "docs/RC1_AUDIT.md": "f2a8e7816bb7e44dafbdeb8459fdcd1bab01cdd0704dba3580f8a2365ab9dabc",
-    "docs/RELEASE_NOTES.md": "2fc6cff28459c19d2b62d33ea7ebd77acc815d80b4f7aea76f0cb651f7689e82",
+    "docs/RELEASE_NOTES.md": "d2650499d11300b4d46db56f75639d07d2e62df3de410b47bde147090b8a5364",
     "docs/SANDLINE.md": "f89bec7e978338ea3b3490e1338e4f883c617c33c9f9a89e7d8e2d81285f630d",
     "docs/SANDLINE_DESIGN.md": "3a72ddf340c8a51b056a51abd48578c3d36a2d4b28188b2c58e44f22e746d8b2",
     "docs/SANDLINE_MUSIC.md": "698a405cbd42170cdf9f5429d4f8bb5258674f9176cfde58d760266854d36906",
@@ -69,20 +69,22 @@
     "docs/TSERIES.md": "e8a7d6db95a026daf644fc8b017391de4bc9d22558a106158c2959692be7b61b",
     "docs/TSERIES_DESIGN.md": "4a57e89a4066426357bcc6a65a0e05b17b4ed8d653d04cf4d9314d2b59f0c6f6",
     "docs/UNIFIED_ICONS.md": "951b525cacea88400f1efbe93810d6d111a055dc0d27d1f8f0378a0c407b62ca",
-    "docs/VALIDATION.md": "cb821d5a479d8a25821fc76b950e818684015fa4ead35fae98c4039293bf5a2f",
+    "docs/VALIDATION.md": "c4fa4dd59d422acb87d595418488fe73828c317611cdb2fd1fd0fb236a614da3",
     "docs/WAYBAR_BACKPORT.md": "530929fcdc81c90987538eecc73de01495385f4754125d290f4352fcb5547239",
     "docs/WAYBAR_UTILITIES_AUDIT.md": "cdd23de71aca3b4f69d02f9085cf76977bfa96ba3f7a9db4544817aa917990a6",
     "fastfetch/config.jsonc": "567a071ee6fd5e2b4508bebaf6a826c4d80ad1bc2fc2595c12a0a6f8eada3093",
-    "greetd/README.md": "6092e0faf143c4246e550cfa2217f9a8ce99e194c9f4daeaaae4d3b9551a1732",
+    "greetd/README.md": "9e99ec7cf2f441c6d981a74e5d42228ac0cceeb3ca5bec1a523291a2b5d804ca",
     "greetd/config.toml": "72468a83e116553c2cae3536cf50afd0c136eca234d65139ad15da9f6a8a331c",
     "greetd/field-vt-palette": "06390ab53fc42ee6bb2073874e1c71664d43ddccdcdf7b1dded7d0da734ad4b6",
+    "greetd/flightdeck-vt-palette": "ba5c827cbb2275f1d5d209e77990d4bef49da1770e809c1707e53d2ba0dee6af",
     "greetd/sandline-vt-palette": "5905d528481ff1c5e5499e0fe6471193834be2314fbfb3456225cd1cecd793e1",
     "greetd/swirldesk-field-greet": "aa5e691b23b7bebf3d5518d482a5e372cbc32f5e4be960a9ce22c0b25c9f30e6",
     "greetd/swirldesk-field.desktop": "4b5d684a0cc69a435ae5ba3fa98fca8c5f710373203aa4a570f0c51bf15e31f1",
     "greetd/swirldesk-session": "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8",
-    "greetd/swirldesk-themed-greet": "8a49e977dd936824a4dac03020ed650cab6d960770e54c0058f3b1b6f3f2775f",
+    "greetd/swirldesk-themed-greet": "679ed4677d39ded32bef3e6a68c01ddcb7f8471298ea8a122f5a59c33cf8906c",
     "greetd/swirldesk-themed-greet-v1": "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0",
     "greetd/swirldesk-themed-greet-v2": "cce03afd0aea5e56b5251c70431521163906c14e1be3d9f1563398148895e2d9",
+    "greetd/swirldesk-themed-greet-v3": "8a49e977dd936824a4dac03020ed650cab6d960770e54c0058f3b1b6f3f2775f",
     "hypr/conf/autostart.conf": "93eb79ce1e3dd73e32a764d033401e0e575abe9deb528681f13d334f354b34bb",
     "hypr/conf/environment.conf": "8625fa212a0917f02526cddaf9e06f088e2c880ebf2a1fc8c25ddc6406bbbf59",
     "hypr/conf/input.conf": "b94276198c536ae4e4caa2635ad6845cf70784f2e1efbf44e9292e1e87bd906d",
@@ -108,8 +110,10 @@
     "master/test_design_upgrade.py": "f953e7f24b8d92babab3632b5f5261429b62ca02c17f3cb96e529414cddc4ee6",
     "master/test_firefox.py": "f2e777fcc4a722707b88b9ed80b4732d1725315d2cd2bf2cf6d99c24ed011284",
     "master/test_firefox_upgrade.py": "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b",
-    "master/test_flightdeck_upgrade.py": "793775736027b839d5bcf49752f01df20458c3099902b1accd2f787cc00d32b3",
-    "master/test_greet.py": "6a5d18905a0c560d0465b696f940b5450769e810641a8360410aa3243520218f",
+    "master/test_flightdeck_hf1_upgrade.py": "cea217da04bb56b7fe8f239a6dd2017adf51acce6a2166483c812a7dec3ddfeb",
+    "master/test_flightdeck_upgrade.py": "28576e22447ba498ab1abd811fc0c8f76ea1e526f1fd30daadf15158cf92bba3",
+    "master/test_greet.py": "27555a32e9079c6002ac006154b0faeed18b377e22457a84b4a32e96124873ec",
+    "master/test_greet_install.py": "d60dc39883a313daab02c0ff819e9210bc43004e080d765b6bedc69aa4d5a8ee",
     "master/test_greet_upgrade.py": "c18018706d9b635e021a30168997e179cb5af053dc9f76dab036eec84c9a6298",
     "master/test_hf3_upgrade.py": "a7443c880e8c03371880f2cfb52f323a6cc658484546391364de6942986a2695",
     "master/test_hyprland_only.py": "bfa119a409afcdf8e323beff538bbdc76fa2883ad6a560d17fb3a55ea4d4f6e5",
@@ -323,9 +327,9 @@
     "scripts/field-waybar-time.sh": "6eef965f0bfcdc1fc1031848d6477c0d632635a645915909faacf0d8202e7687",
     "scripts/flightdeck-control.py": "e1a282be7118e9bb0de978725881857bb893de239ec696f42edb36961447e65d",
     "scripts/flightdeck-status.py": "ff8f423ad3635502d6b69a5e8b894aa113637f16982b810bebfc9761af38e010",
-    "scripts/greet-theme-install.sh": "2e41070b15523d811486dc21addd125e50704ba4de5044ae05cf24b6ae4277e8",
-    "scripts/greet-theme-menu.sh": "67ea37fbc50c846cd501091e5c3042952df47a1f6018d5b74b22f134a7f09f06",
-    "scripts/greet-theme.py": "f1aa4340d0c5852343ad54de6a9e12f74f0882f32a6d7a1525840233ce6b63b8",
+    "scripts/greet-theme-install.sh": "eee0cd90e72bca8da3fc8dce7c5503554277f1985304ae9df5fb15595b700c22",
+    "scripts/greet-theme-menu.sh": "ca5c6b717eaa20373be9e8cf56253cab28159d9d8ddf62a695fd1ee0f7bbddc7",
+    "scripts/greet-theme.py": "9b3abb2152e455416882ba618bdea1b2e517303a558f9a58a020db10998de864",
     "scripts/gtk-theme-sync.sh": "9c5ddef815cdd5505fafd5795a414236b0ff391472cd87b8bc339afa68f152c4",
     "scripts/keybinds-help-fallback.sh": "b26867e7006d6ce95beedd9f8810d291020a0fff4fee85f5ef913fa0772b695d",
     "scripts/keybinds-help.sh": "35247ff5c1ba7ad3bc99d0a70c4ad7caf767e2c7a9450cce1b09555af6f3ce51",
@@ -351,7 +355,7 @@
     "scripts/session-portal.sh": "3310d48cf612ab8d32044794a8843590fd0ad14255dcd86f44add8676823a8d9",
     "scripts/set-display-name.sh": "2ed8965f2ba411df3217e2cb5e5d05b09ebbba38083731f96eedf9959bc642ef",
     "scripts/system-info.sh": "7fc52eae353485ff3dcba88aa97f294c709a35500622e99ccaf1183158068b50",
-    "scripts/theme-switcher.sh": "dcf6891adbc895df48f222c995bfded5bb4d888b1f4c242ab9c4adf5b36394e4",
+    "scripts/theme-switcher.sh": "5abba444407f74099f297319b06ff29eea8dfedce291adf0f0a06defa6edd7fe",
     "scripts/toggle-notifications.sh": "513bd7f1f881f7beaf7c27827c3dc25be15aff2f98ed4aa4866bd0faf42809bb",
     "scripts/ui-start.sh": "e5194a216108803cb82f29efa76b2fff63b0e647159211212506219b45e409df",
     "scripts/wallpaper-random.sh": "c2d5bece4db719224d150346b41d7c78a49f594fabc85061b6fb246768309c45",
@@ -1046,8 +1050,8 @@
     "themes/swirldesk-flightdeck/fastfetch/wing.txt": "8c6e566c02ef869dbd079f3fd7b18c2692ff70a937d66f139f91b1caca2ebae2",
     "themes/swirldesk-flightdeck/firefox/userChrome.css": "31e96e1d98f38aa067b623f89f2b872eed368238d917ba71035c8abaf988f77e",
     "themes/swirldesk-flightdeck/fuzzel/fuzzel.ini": "553f671726014fa489ada2dff2535c70c54b0d60e516cf410c0abb2f016c0d02",
-    "themes/swirldesk-flightdeck/gtk/gtk-3.css": "689a033a40cf470a1234d5704663d1aea36a3f70c6f72c1d03d91ba4eb2a6369",
-    "themes/swirldesk-flightdeck/gtk/gtk-4.css": "c7e0c9501e48b78f5ea48f98b84d52f2bca7b869551d16db1c2ab9b45cb2eb6e",
+    "themes/swirldesk-flightdeck/gtk/gtk-3.css": "ea85cb408532002d2412e8532b95cfd79554dc0d52caa1cddd928bd7d0564258",
+    "themes/swirldesk-flightdeck/gtk/gtk-4.css": "407644012a8cedf0ebb38f71fd3ef7ab15fb3b8f4a3b033b90ad5bad952c5968",
     "themes/swirldesk-flightdeck/gtk/settings.ini": "ec14703fcd0906caf990e732c39c6543ecd9e10bedaf403f1085a6259a073b1c",
     "themes/swirldesk-flightdeck/hypr/appearance.conf": "f0de9438c5393e7af50288254b71b0ddb401ea58f145cf463e3a0be14bc98b5a",
     "themes/swirldesk-flightdeck/hypr/colors.conf": "2c14c779bbff8db0c2da11b4af0c90b1218a2d2f76970dddda53309f4ac17899",
@@ -2876,6 +2880,7 @@
       "69bf5b8770c8df0a9e7ba4ae109eb4d70a78c90a4d4dad0f42f11ba36e5eedd8",
       "6fddf2cede57972d879024b9153674dfac665578057027059797e1e6ad8d9cb9",
       "7873ff38a4eb2507a68b7f3e13d1be0ae639b794073cc5602de32e67c328cba4",
+      "78a1fad82f5e8abd3cd3037afc3bc5b94661e078379df6497924f37aecb3f9cf",
       "79a2fed693bfb88b801bfb0c7ded7072cc636c2012fea540cdab2c99a074e8d3",
       "7a767ff642d829b1892eeeb41b89ad608773c609c471ba233557476bd67d8766",
       "8417fc35cb39f2b9fa642084c2f5f6626dff350cf2169669433c5c10905ba0e4",
@@ -2906,6 +2911,7 @@
       "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d",
       "21ef32173c9a1e1e3349b3d3bfb6d5fad7c08f920f186e72c4d59867f70d93cd",
       "2288b743fc620abab5864eed37dcb4da154aa8edb357879581415d35075a4737",
+      "249182a01164b81a5f7af87e5c5cdbd3344a80a7a66dfca624cecfb1501b2420",
       "3321899aacafa6074b56ef534b478545623d1cabbabafebcc8d579bfa4bdf666",
       "3dc2a42bd228679e67c4db535934e56119d0ef7f473fa0ea45595c10a9e7998b",
       "452eb37dd6fb5db402a98e29d2233a81277928c952cd7c1c3a6a44b0bba7cc13",
@@ -3091,6 +3097,7 @@
       "ae6c1d01ead9f084ac3b6da893579a5233879818e979d1eaade3433b511a30ea",
       "bb75b4ee1ce24f1418cef2e1a80978e77a6b6e8ebcab0b5ec86d3c814d3c7f3e",
       "bd75c5f27b6aaaad2e2f8d4d8a89dca40f29adef99456b13501da8229113877d",
+      "c14aa5ef5771806ecd577c123e530141c670db585904ca7feb4778269a7f6f56",
       "cba4d9a9a81583255b270e24be9a0ae018e07c967a5874f101230a0ae438421c",
       "ce48824967674270d252e50376b6d38287744803f55320110439a18b37b05376",
       "cffad1ea0584b206749a5cb1d0bdaf8142939bf32d7ce27d9f368d956100da9a",
@@ -3171,6 +3178,7 @@
       "ca632a3ed10081eef01372e8fe549b64f2215b13004363b11b468078ca15ae54"
     ],
     "docs/FLIGHTDECK.md": [
+      "629884424f51cb843c021910cafb4e0e560478bb2f68e0105a72262d4d172063",
       "f20fcd0bd203340acd8e7687e101d67c82ca057eb5c1484cca73ca3e88fe74c5"
     ],
     "docs/GITHUB_RELEASE_NOTES.md": [
@@ -3181,13 +3189,15 @@
       "5979e8d7d8a26c03b3111862cee0dc6756e95dcfba1ad083bb91e05d4b05175e",
       "a6b30439518d21cf6b5afbe61b63d0a6fdeaaa65ad855740ae34b4ce4acc34c6",
       "b7667b6b7c0dc6013dd0387788d30213480d5b330ffb8eacaabad3d1464a38b5",
+      "d2650499d11300b4d46db56f75639d07d2e62df3de410b47bde147090b8a5364",
       "f904248cde12c2530b2fa3700ded5acad366d5b31b4b87e48ade738e999dc6e2"
     ],
     "docs/GREET.md": [
       "009d0f40776bb0f18a26e39e03da424539ff36ab4a4f158aa13d8191c0857c37",
       "666f9c61b3e2741bd0645779e98a2ab8bfff255905e20ca601beab3ebbe668cc",
       "988b411a06b25a087dbe3d36c0802523c95b40e67cbedea50c791bd54cca0629",
-      "d276547c2daadf1e50926cbe1d663389ccc3043ef4d358d1bd32abc414e12257"
+      "d276547c2daadf1e50926cbe1d663389ccc3043ef4d358d1bd32abc414e12257",
+      "ecbf06c1d80786b1dfab1fb1a56bf6203bbaa65db30a5f08a6095a6086a91051"
     ],
     "docs/HANDOFF.md": [
       "01151ea936ecb2f7ee435b9941bf6aea647e9c9a45d3c21c9e89e80912febad7",
@@ -3265,6 +3275,7 @@
       "995d06ecbe36f58c70c2bda024d57d41bffd84d8cb38d93b9a68882d602a2a23",
       "b863a4357f900ab13067977240c86e3fc31a92a8de6311771bd948d9f1eb3ec3",
       "ba9a5ed4a09db8c2e3f0631871db69b59dc0633beb9c2d22b14f618ca1a60204",
+      "c6fd7ff58033bf425350f22f0eff4bb5eecafc7768a4337b36036b5b7c90643f",
       "df276fda2a9136d8cadbfb91adf19134aa772fe3b50b063ff65a747f7849fb59",
       "f92ce2479d0d50b031f27d5989413d78add443f4b6aafd523e435c0671e75526"
     ],
@@ -3301,6 +3312,7 @@
       "6c1a0ff51cef9f9887f7ccfc894f273614c455bd394d3ac31ee5628c9b043b66",
       "6e9ae4abbeb070537c29aa9d0ffb820b940ea6c013e3f7b510f5e9c3d736f4b7",
       "7349a48921af0c4d3505324f1e674c6903c638d3e7064c4428a62819b366b792",
+      "7b2a52f29e7d0e44232719fe79eabc3a37b1517ce03ee4044a995e9d160602b0",
       "800b6561ba165f2637549b1ca58e57e7dee8dcf3437456b41600527a33a678e3",
       "8bed9f8415eb9f514d0fb568ed4fdb91bac546dff18bb98ca3995ac4e8fc16cb",
       "8d4d5bce6e47f1fac219e02c1173bcedbcce31fa0c32b4febc9b50da754d0069",
@@ -3386,6 +3398,7 @@
       "cc1491f2fea69f557f2869fbbf3c18f7d4a62775f0c2abb8ad094a08153df189",
       "cd0ba1e2a6bc02915db03d2222db74e1f0c9dec592ce448c8354092c21f3513a",
       "d1460001c56bf9ff6c9db48fbd9359323138739684864697b5411fd0c835ed79",
+      "d2650499d11300b4d46db56f75639d07d2e62df3de410b47bde147090b8a5364",
       "d852caa6407c6829639caba7e8b5af14bf1afd1c3fa429304eda06dd18e6ff45",
       "e1fbe720370ceabd1e57d3589a56b8696c28c6d1a51ac9530b6c180c8f726141",
       "e325fe845e94b9671d0a31892643966c9c2245e44c6035c410dc4d38c9995f86",
@@ -3527,6 +3540,7 @@
       "bae858df3074b7605a2ab2cfc065b34b66f1ca5dd2e95546b61f9a368fcdaa61",
       "c430a918c62650b3b4d209d7aab2cd043171d82d8c761241ca0214f26c702e0c",
       "c4acf4495732daada4095153e98b5915ea18ecca9806fb335892a36d710b92c3",
+      "c4fa4dd59d422acb87d595418488fe73828c317611cdb2fd1fd0fb236a614da3",
       "cace6d63f350026bac3dd8d545a3643bad95429566f16ff414e2527b9d8e0bb0",
       "cb821d5a479d8a25821fc76b950e818684015fa4ead35fae98c4039293bf5a2f",
       "d042901ea850e657bbc5325736367da24a566512ffa69cd1ad1dca9f0169df15",
@@ -3560,6 +3574,7 @@
     ],
     "greetd/README.md": [
       "6092e0faf143c4246e550cfa2217f9a8ce99e194c9f4daeaaae4d3b9551a1732",
+      "9e99ec7cf2f441c6d981a74e5d42228ac0cceeb3ca5bec1a523291a2b5d804ca",
       "e45103f9e836e6442fde79e12c22d2641a38d55abf82101376c68db0d86cb625"
     ],
     "greetd/config.toml": [
@@ -3567,6 +3582,9 @@
     ],
     "greetd/field-vt-palette": [
       "06390ab53fc42ee6bb2073874e1c71664d43ddccdcdf7b1dded7d0da734ad4b6"
+    ],
+    "greetd/flightdeck-vt-palette": [
+      "ba5c827cbb2275f1d5d209e77990d4bef49da1770e809c1707e53d2ba0dee6af"
     ],
     "greetd/sandline-vt-palette": [
       "5905d528481ff1c5e5499e0fe6471193834be2314fbfb3456225cd1cecd793e1"
@@ -3581,6 +3599,7 @@
       "119338394a411d8cc8a7826cc11226c5a37afe2608070091244e68e0fe58edb8"
     ],
     "greetd/swirldesk-themed-greet": [
+      "679ed4677d39ded32bef3e6a68c01ddcb7f8471298ea8a122f5a59c33cf8906c",
       "6f871fba1569952d6f45d09a5b6faf81d3ef8ee4c79e3d73802ab04e1b8798d0",
       "8a49e977dd936824a4dac03020ed650cab6d960770e54c0058f3b1b6f3f2775f",
       "cce03afd0aea5e56b5251c70431521163906c14e1be3d9f1563398148895e2d9"
@@ -3590,6 +3609,9 @@
     ],
     "greetd/swirldesk-themed-greet-v2": [
       "cce03afd0aea5e56b5251c70431521163906c14e1be3d9f1563398148895e2d9"
+    ],
+    "greetd/swirldesk-themed-greet-v3": [
+      "8a49e977dd936824a4dac03020ed650cab6d960770e54c0058f3b1b6f3f2775f"
     ],
     "hypr/conf/autostart.conf": [
       "4974b535f912a9030e7c1f3729d313fe95733ecc616cce6fdaf5b23993b4901d",
@@ -3713,13 +3735,21 @@
     "master/test_firefox_upgrade.py": [
       "e7f7f7ae75718236e5bcd561bb1ffd18aa2badbcee5d53aac2b063d5e1c9e10b"
     ],
+    "master/test_flightdeck_hf1_upgrade.py": [
+      "cea217da04bb56b7fe8f239a6dd2017adf51acce6a2166483c812a7dec3ddfeb"
+    ],
     "master/test_flightdeck_upgrade.py": [
+      "28576e22447ba498ab1abd811fc0c8f76ea1e526f1fd30daadf15158cf92bba3",
       "793775736027b839d5bcf49752f01df20458c3099902b1accd2f787cc00d32b3"
     ],
     "master/test_greet.py": [
+      "27555a32e9079c6002ac006154b0faeed18b377e22457a84b4a32e96124873ec",
       "6a5d18905a0c560d0465b696f940b5450769e810641a8360410aa3243520218f",
       "bc9767af93c2dcc0591dc964d6d106f8d35fce51cdd1e27dd62c13705152a5b2",
       "daa77f047e44898b79e7e114e6baa0239b90bde5b9f0213a41198d292b172ecb"
+    ],
+    "master/test_greet_install.py": [
+      "d60dc39883a313daab02c0ff819e9210bc43004e080d765b6bedc69aa4d5a8ee"
     ],
     "master/test_greet_upgrade.py": [
       "c18018706d9b635e021a30168997e179cb5af053dc9f76dab036eec84c9a6298"
@@ -5463,15 +5493,18 @@
     "scripts/greet-theme-install.sh": [
       "2e41070b15523d811486dc21addd125e50704ba4de5044ae05cf24b6ae4277e8",
       "3c1d915224518046c67b47324c9d665560d59223fd30c9d0d0d480db604ff202",
-      "96cbe06cb9adcd007145293d35e8282c38307398379d7d6ac0277919a939c482"
+      "96cbe06cb9adcd007145293d35e8282c38307398379d7d6ac0277919a939c482",
+      "eee0cd90e72bca8da3fc8dce7c5503554277f1985304ae9df5fb15595b700c22"
     ],
     "scripts/greet-theme-menu.sh": [
       "67ea37fbc50c846cd501091e5c3042952df47a1f6018d5b74b22f134a7f09f06",
       "94eb90a5ae0534d23aaa6451d2626f671b1161e0287b576879d5c772cba6f2c1",
-      "a9e6bdf6775db570133b77e0d4bb28a8ecd45fc7085c5ba364834460830a76ec"
+      "a9e6bdf6775db570133b77e0d4bb28a8ecd45fc7085c5ba364834460830a76ec",
+      "ca5c6b717eaa20373be9e8cf56253cab28159d9d8ddf62a695fd1ee0f7bbddc7"
     ],
     "scripts/greet-theme.py": [
       "2e4fc6b172b3e11f05965563a7d62fff21dce21c8cb1524e3f5875392ac3e9fa",
+      "9b3abb2152e455416882ba618bdea1b2e517303a558f9a58a020db10998de864",
       "c4871924abe9071af93cff3aae19d9b3a7c43f27c18c0122979cc3afef4776fb",
       "f1aa4340d0c5852343ad54de6a9e12f74f0882f32a6d7a1525840233ce6b63b8"
     ],
@@ -5598,6 +5631,7 @@
       "001d8f1838ac57ac44ddca6449fb3e6af67c998a0a701a333dcd80bfdf88c24d",
       "29d32c5a81d065c29e64d771403fa885672057cf4ee8359c0cbd2cd571b58fe3",
       "302898d4119509eb6439723f2aa0939d85cd4d40e5bfd3ee5302df46f3cea0e2",
+      "5abba444407f74099f297319b06ff29eea8dfedce291adf0f0a06defa6edd7fe",
       "60a195eb39ef7fdc5415cf1b759982f980846f9c0b2b3593cad9c23b033b4ddd",
       "6d3af7922a9c52fd7cf31266f1b15d5a8105ec14f58b7b94a6cbda527de953bf",
       "732358082523edff2eaf6a83ef784505e7b106dbee04e0ecf67889271de1e210",
@@ -7790,9 +7824,11 @@
       "553f671726014fa489ada2dff2535c70c54b0d60e516cf410c0abb2f016c0d02"
     ],
     "themes/swirldesk-flightdeck/gtk/gtk-3.css": [
-      "689a033a40cf470a1234d5704663d1aea36a3f70c6f72c1d03d91ba4eb2a6369"
+      "689a033a40cf470a1234d5704663d1aea36a3f70c6f72c1d03d91ba4eb2a6369",
+      "ea85cb408532002d2412e8532b95cfd79554dc0d52caa1cddd928bd7d0564258"
     ],
     "themes/swirldesk-flightdeck/gtk/gtk-4.css": [
+      "407644012a8cedf0ebb38f71fd3ef7ab15fb3b8f4a3b033b90ad5bad952c5968",
       "c7e0c9501e48b78f5ea48f98b84d52f2bca7b869551d16db1c2ab9b45cb2eb6e"
     ],
     "themes/swirldesk-flightdeck/gtk/settings.ini": [
@@ -13685,5 +13721,5 @@
     "plasma/matrix/tray/StatusNotifierItem.qml",
     "plasma/matrix/tray/original-field-StatusNotifierItem.qml"
   ],
-  "version": "1.7.0"
+  "version": "1.7.1"
 }

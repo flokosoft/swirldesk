@@ -68,3 +68,34 @@ scale:disabled { opacity: 0.55; }
 button:focus, checkbutton:focus check, radiobutton:focus radio, switch:focus, scale:focus slider { outline-color: #8ce8ee; }
 entry selection, textview text selection { background-color: #274a56; color: #ecf3f6; }
 row:selected { background-color: #263f4c; color: #ecf3f6; }
+
+/* 1.7.1-test.1: GTK4 popovers/menu models match the GTK3 palette. */
+popover.background, popover > contents {
+    background-image: none;
+    background-color: @FLIGHTDECK_surface;
+    color: @FLIGHTDECK_text;
+    border-color: alpha(@FLIGHTDECK_coyote, 0.38);
+}
+popover modelbutton {
+    background-image: none;
+    background-color: transparent;
+    color: @FLIGHTDECK_text;
+    box-shadow: none;
+}
+popover modelbutton:hover, popover modelbutton:selected,
+popover modelbutton:active, popover modelbutton:focus {
+    background-image: none;
+    background-color: #274a56;
+    color: @FLIGHTDECK_khaki;
+    border-color: transparent;
+    box-shadow: none;
+}
+popover modelbutton:disabled {
+    background-image: none;
+    background-color: transparent;
+    color: #8197a8;
+}
+popover separator {
+    background-image: none;
+    background-color: alpha(@FLIGHTDECK_coyote, 0.20);
+}

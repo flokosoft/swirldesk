@@ -1,4 +1,4 @@
-# SwirlDesk 1.7.0
+# SwirlDesk 1.7.1
 
 A configurable Debian 13 / Hyprland desktop environment, with seven coordinated themes: FIELD, MATRIX, DEBIAN, GRAPHITE, SANDLINE, T-SERIES and FLIGHTDECK.
 
@@ -33,9 +33,9 @@ Never overwrite a running installation with an archive. Unknown edits require a 
 
 ## Waybar
 
-Debian 13's Waybar 0.12.0 remains usable with its supported modules; FLIGHTDECK’s full tray styling is designed for Waybar 0.16; it does not support the tray icon overrides. An optional separately built Debian 13 amd64 Waybar 0.16.0 package, with corresponding Debian source and build metadata, is supplied as release attachments. See [Waybar](docs/WAYBAR_BACKPORT.md). SwirlDesk does not install this package automatically or add testing/unstable binary repositories.
+Debian 13's Waybar 0.12.0 remains usable with its supported modules but does not support tray icon overrides; FLIGHTDECK’s full tray styling is designed for Waybar 0.16. An optional separately built Debian 13 amd64 Waybar 0.16.0 package, with corresponding Debian source and build metadata, is supplied as release attachments. See [Waybar](docs/WAYBAR_BACKPORT.md). SwirlDesk does not install this package automatically or add testing/unstable binary repositories.
 
-FLIGHTDECK is a desktop theme, not a simulator or an official aircraft-manufacturer product. Its greeter remains unchanged. Fully restart Firefox after a theme switch; existing registered, unmodified profile CSS is synchronized.
+FLIGHTDECK is a desktop theme, not a simulator or an official aircraft-manufacturer product. Since 1.7.1, the optional SwirlDesk greetd/tuigreet integration also supports FLIGHTDECK, and GTK popup/context-menu states match the desktop palette. See [Greeter](docs/GREET.md) for a separate, explicit system migration; the desktop installer does not change the system greeter. Fully restart Firefox after a theme switch; existing registered, unmodified profile CSS is synchronized.
 
 ## Daily use
 

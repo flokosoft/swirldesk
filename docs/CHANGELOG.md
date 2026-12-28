@@ -1,3 +1,15 @@
+## 1.7.1 — FLIGHTDECK consistency (2026-12-28)
+
+Promotes the exact maintainer-accepted FLIGHTDECK HF1 runtime files. GTK3
+context-menu states (including Thunar), GTK4 popovers, selection, indicators
+and hover follow the slate/cyan palette. The optional greetd/tuigreet
+integration supports seven themes; AUTO follows FLIGHTDECK and FIXED stays
+unchanged. Explicit opt-in system migration recognizes the previous launcher,
+backs it up separately, installs the palette, and provides rollback. No
+PAM, service, session, Waybar, package, artwork or other theme changes.
+Maintainer confirmed the requested live corrections; no independent full
+public GUI/APT/console validation is claimed. See GREET.md and VALIDATION.md.
+
 ## 1.7.0 — FLIGHTDECK (2026-12-27)
 
 Seventh desktop theme; shared original wing mark, aviation wallpaper, compact native Control Center, full palette and icon integration. Accepted design from test.1/test.2 consolidated in the release tree. Optional Waybar backport remains byte-identical. Earlier entries are historical.

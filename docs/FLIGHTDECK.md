@@ -11,7 +11,11 @@ the concept's unsupported Night Light/Dark Mode controls; DND remains
 functional. Gtk user stylesheet collisions are handled inside the app.
 Music and Notes share existing code and data. Firefox may need a full
 quit/restart; profile sync is explicitly registered and hash-guarded.
-The optional login greeter remains unchanged.
+The 1.7.1 patch adds the optional FLIGHTDECK greetd/tuigreet palette
+(see [GREET](GREET.md)) and GTK3/GTK4 menu and popover state styling.
+Restart Thunar when no file operations are running if a previous GTK
+palette remains visible. Existing fixed login-theme preferences are
+retained; AUTO follows the desktop after explicit greeter migration.
 
 The Waybar wing SVG and Fastfetch character art derive from the same
 geometry. Braille character appearance depends on terminal font fallback;
